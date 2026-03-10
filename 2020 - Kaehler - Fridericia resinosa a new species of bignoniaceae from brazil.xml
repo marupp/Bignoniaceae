@@ -1,0 +1,992 @@
+<document IM.bibliography_requiresApprovalFor="$userName" IM.illustrations_requiresApprovalFor="$userName" IM.materialsCitations_requiresApprovalFor="$userName" IM.metadata_requiresApprovalFor="$userName" IM.taxonomicNames_requiresApprovalFor="$userName" IM.treatments_requiresApprovalFor="$userName" docAuthor="Kaehler, M." docDate="2020" docId="FFADFFAA0A4DFFD6FFD4FFAAA11D3030" docName="2020 - Kaehler - Fridericia resinosa a new species of bignoniaceae from brazil.pdf.imf" docOrigin="Phytotaxa 461 (2)" docTitle="Fridericia resinosa: a new species of Bignoniaceae from Brazil" lastPageNumber="135" mods:ID="10.11646/phytotaxa.461.2.5" mods:ID-DOI="10.11646/phytotaxa.461.2.5" mods:ID-ISSN="1179-3163" mods:author="Kaehler, M." mods:issue="2" mods:journal="Phytotaxa" mods:pagination="131-135" mods:pubDate="2020-10-02" mods:title="Fridericia resinosa: a new species of Bignoniaceae from Brazil" mods:type="journal article" mods:volume="461" mods:year="2020" pageNumber="131">
+<paragraph blockId="0.[217,1744,531,585]" box="[217,1744,531,585]" pageId="0" pageNumber="131">
+<heading bold="true" box="[217,1744,531,585]" fontSize="12" level="0" pageId="0" pageNumber="131" reason="0">
+<emphasis bold="true" box="[217,1744,531,585]" pageId="0" pageNumber="131">
+<docTitle box="[217,1744,531,585]" pageId="0" pageNumber="131">
+<emphasis bold="true" box="[217,685,531,585]" italics="true" pageId="0" pageNumber="131">
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[217,678,531,585]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="species" species="resinosa">Fridericia resinosa</taxonomicName>
+:
+</emphasis>
+a new species of 
+<taxonomicName _evidence="catalogs" _step="family" box="[1115,1443,531,585]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+from 
+<collectingCountry box="[1597,1744,531,585]" name="Brazil" pageId="0" pageNumber="131">Brazil</collectingCountry>
+</docTitle>
+</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="0.[215,1544,651,784]" box="[215,628,651,693]" pageId="0" pageNumber="131">MIRIAM KAEHLER1,2</paragraph>
+<paragraph blockId="0.[215,1544,651,784]" box="[215,1544,702,737]" pageId="0" pageNumber="131">
+<emphasis bold="true" box="[215,1544,702,737]" italics="true" pageId="0" pageNumber="131">
+1 Independent Scholar, Rua Humberto Morona, 26, Curitiba, 
+<collectingRegion box="[1125,1173,702,737]" country="Brazil" name="Para" pageId="0" pageNumber="131">PR</collectingRegion>
+, 
+<collectingCountry box="[1189,1280,702,737]" name="Brazil" pageId="0" pageNumber="131">Brazil</collectingCountry>
+. CEP 80050-420.
+</emphasis>
+</paragraph>
+<paragraph blockId="0.[215,1544,651,784]" box="[215,1273,748,784]" pageId="0" pageNumber="131">
+2 
+<emphasis bold="true" box="[242,1273,748,784]" italics="true" pageId="0" pageNumber="131">mikaehler@gmail.com; https://orcid.org/0000-0001-7851-8764</emphasis>
+</paragraph>
+<paragraph blockId="0.[212,2268,919,1260]" box="[214,382,919,961]" pageId="0" pageNumber="131">
+<heading bold="true" box="[214,382,919,961]" fontSize="9" level="1" pageId="0" pageNumber="131" reason="0">
+<emphasis bold="true" box="[214,382,919,961]" pageId="0" pageNumber="131">Abstract</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="0.[212,2268,919,1260]" pageId="0" pageNumber="131">
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[212,534,1021,1059]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[212,534,1021,1059]" italics="true" pageId="0" pageNumber="131">Fridericia resinosa</emphasis>
+</taxonomicName>
+is a new species from ecotones bordering the Brazilian savannas and Amazon and 
+<emphasis box="[1940,2265,1021,1059]" italics="true" pageId="0" pageNumber="131">savannas-Caatinga.</emphasis>
+The conspicuous petioles and petiolules length, vernicose adaxial surface of the leaflets, and the dark purple to bordeaux corolla, can be used to distinguish this liana species from morphologically close species. A complete description, diagnosis, a line drawing, distribution map, and notes on phenology, conservation status, and comparison to the morphologically related species are provided.
+</paragraph>
+<paragraph blockId="0.[212,2268,1369,1810]" box="[215,369,1369,1411]" pageId="0" pageNumber="131">
+<heading bold="true" box="[215,369,1369,1411]" fontSize="9" level="1" pageId="0" pageNumber="131" reason="0">
+<emphasis bold="true" box="[215,369,1369,1411]" pageId="0" pageNumber="131">Resumo</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="0.[212,2268,1369,1810]" pageId="0" pageNumber="131">
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[212,532,1468,1511]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[212,532,1468,1511]" italics="true" pageId="0" pageNumber="131">Fridericia resinosa</emphasis>
+</taxonomicName>
+e uma nova especie de liana que ocorre em areas de ecotono entre as savanas do 
+<collectingCountry box="[1870,1970,1468,1511]" name="Brazil" pageId="0" pageNumber="131">Brasil</collectingCountry>
+e Amazonia, bem como entre as savanas e Caatinga. Essa especie pode ser diferenciada das especies morfologicamente similares pelos peciolos e peciolulos evidentes, a superficie adaxial das follias vemicosas e a corola variando entre roxo e vermelho escuro. Sao apresentados aqui a dcscricao completa e ilustracao da especie, bem como mapa de distribuicao geografica e comentarios acerca da fenologia, estado de conscrvacao e comparacao com as especies morfologicamente relacionadas.
+</paragraph>
+<paragraph blockId="0.[212,2268,1369,1810]" box="[215,1635,1771,1810]" pageId="0" pageNumber="131">
+<emphasis bold="true" box="[215,403,1771,1810]" pageId="0" pageNumber="131">Keywords:</emphasis>
+Bignonieae, 
+<emphasis box="[628,921,1771,1810]" italics="true" pageId="0" pageNumber="131">Amazon-Cerrado</emphasis>
+ecotone, 
+<emphasis box="[1085,1391,1771,1810]" italics="true" pageId="0" pageNumber="131">Caatinga-Cerrado</emphasis>
+ecotone, liana
+</paragraph>
+<paragraph blockId="0.[212,2268,1968,2800]" box="[215,459,1968,2011]" pageId="0" pageNumber="131">
+<emphasis bold="true" box="[215,459,1968,2011]" pageId="0" pageNumber="131">Introduction</emphasis>
+</paragraph>
+<paragraph blockId="0.[212,2268,1968,2800]" pageId="0" pageNumber="131">
+<taxonomicName _authorityPlausibility="0.9665724" _evidence="catalogs" _step="genera" authority="Martius (1827: 7)" authorityName="Martius" authorityPageNumber="7" authorityYear="1827" box="[212,709,2083,2122]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="genus">
+<emphasis box="[212,393,2083,2122]" italics="true" pageId="0" pageNumber="131">Fridericia</emphasis>
+<bibRefCitation author="Martius, C. F." box="[405,709,2083,2122]" journalOrPublisher="Nova Acta Physico-medica Academiae Caesareae Leopoldino-Carolinae Naturae Curiosorum Exhibentia Ephemerides sive Observationes Historias et Experimenta" pageId="0" pageNumber="131" pagination="7 - 12" part="13" refId="ref2942" refString="Martius, C. F. (1827) Fridericia, novum plantarum genus. Nova Acta Physico-medica Academiae Caesareae Leopoldino-Carolinae Naturae Curiosorum Exhibentia Ephemerides sive Observationes Historias et Experimenta 13 (2): 7 - 12." title="Fridericia, novum plantarum genus" type="journal article" year="1827">Martius (1827:7)</bibRefCitation>
+</taxonomicName>
+<emphasis box="[722,901,2083,2122]" italics="true" pageId="0" pageNumber="131">emendavit</emphasis>
+L.G. Lohmann in 
+<bibRefCitation author="Lohmann, L. G. &amp; Taylor, C. M." box="[1226,1775,2083,2122]" journalOrPublisher="Annals of the Missouri Botanical Garden" pageId="0" pageNumber="131" pagination="348 - 489" part="99" publicationUrl="https://doi.org/10.3417/2003187" refId="ref2846" refString="Lohmann, L. G. &amp; Taylor, C. M. (2014) A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies. Annals of the Missouri Botanical Garden 99: 348 - 489. https: // doi. org / 10.3417 / 2003187" title="A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies" type="journal article" year="2014">Lohmann &amp; Taylor (2014: 431)</bibRefCitation>
+is a taxonomically complex genus of 
+<taxonomicName _evidence="catalogs" _step="family" box="[372,608,2139,2179]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+characterized by usually minute, triangular prophylls disposed in two rows, ternate leaves with a simple tendril replacing the terminal leaflet or sometimes 1 -foliolate or simple without a tendril, corolla externally pubescent and usually in several shades of pink, ovary lepidote and set over a plate-shaped disk, and fruits flat (
+<bibRefCitation author="Lohmann, L. G. &amp; Taylor, C. M." journalOrPublisher="Annals of the Missouri Botanical Garden" pageId="0" pageNumber="131" pagination="348 - 489" part="99" publicationUrl="https://doi.org/10.3417/2003187" refId="ref2846" refString="Lohmann, L. G. &amp; Taylor, C. M. (2014) A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies. Annals of the Missouri Botanical Garden 99: 348 - 489. https: // doi. org / 10.3417 / 2003187" title="A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies" type="journal article" year="2014">Lohmann &amp; Taylor 2014</bibRefCitation>
+). However, all these features are not seen in a single species, except for the simple tendrils and lepidote ovaries (
+<bibRefCitation author="Kaehler, M. &amp; Michelangeli, F. A. &amp; Lohmann, L. G." box="[364,700,2364,2404]" journalOrPublisher="Taxon" pageId="0" pageNumber="131" pagination="751 - 770" part="68" publicationUrl="https://doi.org/l0.1002/tax.12121" refId="ref2792" refString="Kaehler, M., Michelangeli, F. A. &amp; Lohmann, L. G. (2019) Fine tuning the circumscription of Fridericia (Bignonieae, Bignoniaceae). Taxon 68: 751 - 770. https: // doi. org / l 0.1 002 / tax. 12121" title="Fine tuning the circumscription of Fridericia (Bignonieae, Bignoniaceae)" type="journal article" year="2019">
+Kaehler 
+<emphasis box="[512,592,2364,2404]" italics="true" pageId="0" pageNumber="131">et al.</emphasis>
+2019
+</bibRefCitation>
+). The genus encompasses 60 species widely distributed in the Neotropical region (
+<bibRefCitation author="Kaehler, M. &amp; Michelangeli, F. A. &amp; Lohmann, L. G." journalOrPublisher="Taxon" pageId="0" pageNumber="131" pagination="751 - 770" part="68" publicationUrl="https://doi.org/l0.1002/tax.12121" refId="ref2792" refString="Kaehler, M., Michelangeli, F. A. &amp; Lohmann, L. G. (2019) Fine tuning the circumscription of Fridericia (Bignonieae, Bignoniaceae). Taxon 68: 751 - 770. https: // doi. org / l 0.1 002 / tax. 12121" title="Fine tuning the circumscription of Fridericia (Bignonieae, Bignoniaceae)" type="journal article" year="2019">
+Kaehler 
+<emphasis box="[214,296,2420,2460]" italics="true" pageId="0" pageNumber="131">et al.</emphasis>
+2019
+</bibRefCitation>
+; 
+<bibRefCitation accessDate="2020-04-20" author="Lohmann, L. G. &amp; Ulloa Ulloa, C." box="[425,959,2420,2460]" journalOrPublisher="Available from: http: // www. iplants. org" pageId="0" pageNumber="131" refId="ref2902" refString="Lohmann, L. G. &amp; Ulloa Ulloa, C. (2020) Bignoniaceae. In iPlants prototype Checklist. Available from: http: // www. iplants. org / (accessed 20 April 2020)" title="Bignoniaceae" type="book" volumeTitle="iPlants prototype Checklist" year="2020">Lohmann &amp; Ulloa Ulloa 2020</bibRefCitation>
+), and 31 species are distributed in Brazilian dry areas, from which five are endemic to 
+<emphasis box="[419,564,2476,2516]" italics="true" pageId="0" pageNumber="131">Cerrado</emphasis>
+and three to 
+<emphasis box="[796,957,2476,2516]" italics="true" pageId="0" pageNumber="131">Caatinga</emphasis>
+(
+<bibRefCitation accessDate="2020-04-20" author="Kaehler, M." box="[984,1223,2476,2516]" journalOrPublisher="Jardim Botanico do Rio de Janeiro" pageId="0" pageNumber="131" publicationUrl="http://reflora.jbrj.gov.br/reflora/floradobrasil/FB113348" refId="ref2697" refString="Kaehler, M. (2020) Fridericia. In: Flora do Brasil 2020 em construcao. Jardim Botanico do Rio de Janeiro. Available from: http: // reflora. jbrj. gov. br / reflora / floradobrasil / FB 113348 (accessed 20 April 2020)" title="Fridericia" type="url" volumeTitle="Flora do Brasil 2020 em construcao" year="2020">Kaehler 2020</bibRefCitation>
+).
+</paragraph>
+<paragraph blockId="0.[212,2268,1968,2800]" pageId="0" pageNumber="131">
+Recently the most important researcher in 
+<taxonomicName _evidence="catalogs" _step="family" box="[1065,1301,2532,2574]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+was Alwyn H. Gentry (1945 - 1993), who contributed with a significant number of papers dealing with cytology, ecology, palynology, and above all, the systematics of the family (
+<bibRefCitation author="Miller, J. S." box="[354,558,2644,2686]" journalOrPublisher="Annals of the Missouri Botanical Garden" pageId="0" pageNumber="131" pagination="433 - 460" part="83" publicationUrl="https://www.jstor.org/stable/2399988" refId="ref2981" refString="Miller, J. S. (1996) Alwyn Howard Gentry, 1945 - 1993: a tribute. Annals of the Missouri Botanical Garden 83: 433 - 460. https: // www. jstor. org / stable / 2399988" title="Alwyn Howard Gentry, 1945 - 1993: a tribute" type="journal article" year="1996">Miller 1996</bibRefCitation>
+). Gentry worked intensively in herbarium and left some new species annotated but not described. Unfortunately, he died prematurely in an air crash in 1993. Here, a Brazilian species of 
+<emphasis box="[1761,1951,2700,2742]" italics="true" pageId="0" pageNumber="131">
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Martius" authorityYear="1827" box="[1761,1945,2700,2742]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="131" phylum="Tracheophyta" rank="genus">Fridericia</taxonomicName>
+,
+</emphasis>
+annotated as new by Gentry on herbarium sheets is described and illustrated.
+</paragraph>
+<paragraph blockId="0.[215,2267,2968,3234]" box="[215,644,2968,3011]" pageId="0" pageNumber="131">
+<heading bold="true" box="[215,644,2968,3011]" fontSize="9" level="1" pageId="0" pageNumber="131" reason="0">
+<emphasis bold="true" box="[215,644,2968,3011]" pageId="0" pageNumber="131">Material and methods</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="0.[215,2267,2968,3234]" pageId="0" pageNumber="131">
+Herbarium sheets or digital images of specimens from CEPEC, HUEFS, MBM, MO, NY, P, RB, TEPB, UB, VIES (herbarium acronyms following 
+<bibRefCitation accessDate="2020-03-31" author="Thiers, B." box="[809,1031,3139,3178]" journalOrPublisher="New York Botanical Garden's Virtual Herbarium" pageId="0" pageNumber="131" publicationUrl="http://sweetgum.nybg.org/science/ih/" refId="ref3282" refString="Thiers, B. (2020 [continuously updated]) Index Herbariorum: A global directory of public herbaria and associated staff. New York Botanical Garden's Virtual Herbarium. Available from: http: // sweetgum. nybg. org / science / ih / (accessed 31 March 2020)" title="Index Herbariorum: A global directory of public herbaria and associated staff." type="url" year="2020">Thiers 2020</bibRefCitation>
+) were consulted. The description configuration follows 
+<bibRefCitation author="Kaehler, M. &amp; Lohmann, L. G." journalOrPublisher="Systematic Botany" pageId="0" pageNumber="131" pagination="620 - 637" part="45" publicationUrl="https://doi.org/10.1600/036364420X15935295449899" refId="ref2748" refString="Kaehler, M. &amp; Lohmann, L. G. (2020) Taxonomic revision of Xylophragma (Bignonieae, Bignoniaceae). Systematic Botany 45: 620 - 637. https: // doi. org / 10.1600 / 036364420 X 15935295449899" title="Taxonomic revision of Xylophragma (Bignonieae, Bignoniaceae)" type="journal article" year="2020">Kaehler &amp; Lohmann (2020)</bibRefCitation>
+. The terminology of the venation pattern follows 
+<bibRefCitation author="Ellis, B. &amp; Daly, D. C. &amp; Hickey, L. J. &amp; Johnson, K. R. &amp; Mitchell, J. D. &amp; Wilf, P. &amp; Wing, S. L." bookContentInfo="190 pp." box="[1391,1701,3195,3234]" journalOrPublisher="Cornell University Press, Ithaca" pageId="0" pageNumber="131" refId="ref2590" refString="Ellis, B., Daly, D. C., Hickey, L. J., Johnson, K. R., Mitchell, J. D., Wilf, P. &amp; Wing, S. L. (2009) Manual of leafarchitecture. Cornell University Press, Ithaca, 190 pp." title="Manual of leafarchitecture" type="book" year="2009">
+Ellis 
+<emphasis box="[1482,1564,3195,3234]" italics="true" pageId="0" pageNumber="131">et al.</emphasis>
+(2009)
+</bibRefCitation>
+, trichome nomenclature follows
+</paragraph>
+<paragraph lastBlockId="1.[183,1944,212,489]" lastPageId="1" lastPageNumber="132" pageId="0" pageNumber="131">
+<pageTitle box="[211,2265,3316,3353]" pageId="0" pageNumber="131">
+<emphasis box="[211,1342,3316,3353]" italics="true" pageId="0" pageNumber="131">
+Accepted by Carla Bruniera: 
+<date box="[709,839,3316,3353]" pageId="0" pageNumber="131" value="2020-09-24">24 Sept.</date>
+2020; published: 
+<date box="[1149,1167,3316,3353]" pageId="0" pageNumber="131" value="2020-10-02">2</date>
+Oct. 2020
+</emphasis>
+<emphasis bold="true" box="[2209,2265,3316,3353]" pageId="0" pageNumber="131">131</emphasis>
+</pageTitle>
+<bibRefCitation author="Nogueira, A. &amp; El Ottra, J. H. L. &amp; Guimaraes, E. &amp; Machado, S. R. &amp; Lohmann, L. G." box="[184,518,212,246]" journalOrPublisher="Annals ofBotany" pageId="1" pageNumber="132" pagination="1331 - 1350" part="112" publicationUrl="https://doi.org/10.1093/aob/mct201" refId="ref3025" refString="Nogueira, A., El Ottra, J. H. L., Guimaraes, E., Machado, S. R. &amp; Lohmann, L. G. (2013) Trichome structure and evolution in Neotropical lianas. Annals ofBotany 112: 1331 - 1350. https: // doi. org / 10.1093 / aob / mct 201" title="Trichome structure and evolution in Neotropical lianas" type="journal article" year="2013">
+Nogueira 
+<emphasis box="[332,402,212,246]" italics="true" pageId="1" pageNumber="132">et al.</emphasis>
+(2013)
+</bibRefCitation>
+, and inflorescence morphology follows 
+<bibRefCitation author="Weberling, F." bookContentInfo="423 pp" box="[1117,1378,212,246]" journalOrPublisher="Cambridge University Press, Cambridge" pageId="1" pageNumber="132" refId="ref3335" refString="Weberling, F. (1981) Morphology of flowers and inflorescences. Cambridge University Press, Cambridge, 423 pp" title="Morphology of flowers and inflorescences" type="book" year="1981">Weberling (1981)</bibRefCitation>
+. All remaining terms follows 
+<bibRefCitation author="Kaehler, M. &amp; Lohmann, L. G." journalOrPublisher="Systematic Botany" pageId="1" pageNumber="132" pagination="620 - 637" part="45" publicationUrl="https://doi.org/10.1600/036364420X15935295449899" refId="ref2748" refString="Kaehler, M. &amp; Lohmann, L. G. (2020) Taxonomic revision of Xylophragma (Bignonieae, Bignoniaceae). Systematic Botany 45: 620 - 637. https: // doi. org / 10.1600 / 036364420 X 15935295449899" title="Taxonomic revision of Xylophragma (Bignonieae, Bignoniaceae)" type="journal article" year="2020">Kaehler &amp; Lohmann (2020)</bibRefCitation>
+.
+</paragraph>
+<paragraph blockId="1.[183,1944,212,489]" pageId="1" pageNumber="132">
+The distribution map was made with QGis 2.6 Brighton (
+<bibRefCitation author="QGis Development Team" box="[1143,1620,309,343]" journalOrPublisher="Open SourceGeospatial Foundation Project" pageId="1" pageNumber="132" refId="ref3260" refString="QGis Development Team (2014) QGIS - Geographic Information System, v. 2.6 Brighton. Open SourceGeospatial Foundation Project." title="QGIS - Geographic Information System, v. 2.6 Brighton" type="url" year="2014">QGis Development Team 2014</bibRefCitation>
+) using the shapefiles &quot;Terrestrial Ecoregions of the World&quot; (
+<bibRefCitation author="Olson, D. M. &amp; Dinerstein, E. &amp; Wikramanayake, E. D. &amp; Burgess, N. D. &amp; Powell, G. V. N. &amp; Underwood, E. C. &amp; D ' Amico, J. A. &amp; Itoua, I. &amp; Strand, H. E. &amp; Morrison, J. C. &amp; Loucks, C. J. &amp; Allnutt, T. F. &amp; Ricketts, T. H. &amp; Kura, Y &amp; Lamoreux, J. F. &amp; Wettengel, W. W. &amp; Hedao, P. &amp; Kassem, K. R." box="[770,1031,357,391]" journalOrPublisher="Bioscience" pageId="1" pageNumber="132" pagination="933 - 938" part="51" publicationUrl="https://doi.org/10.1641/0006-3568(2001)051[0933:TEOTWA]2.0.CO;2" refId="ref3090" refString="Olson, D. M., Dinerstein, E., Wikramanayake, E. D., Burgess, N. D., Powell, G. V. N., Underwood, E. C., D ' Amico, J. A., Itoua, I., Strand, H. E., Morrison, J. C., Loucks, C. J., Allnutt, T. F., Ricketts, T. H., Kura, Y, Lamoreux, J. F., Wettengel, W. W., Hedao, P. &amp; Kassem, K. R. (2001) Terrestrial ecoregions of the world: a new map of life on Earth. Bioscience 51: 933 - 938. https: // doi. org / 10.1641 / 0006 - 3568 (2001) 051 [0933: TEOTWA] 2.0. CO; 2" title="Terrestrial ecoregions of the world: a new map of life on Earth" type="journal article" year="2001">
+Olson 
+<emphasis box="[868,939,357,391]" italics="true" pageId="1" pageNumber="132">et al.</emphasis>
+2001
+</bibRefCitation>
+) and the &quot;Americas Base Map&quot; (
+<bibRefCitation author="Bletter, N. &amp; Janovec, J. &amp; Brosi, B. &amp; Daly, D. C." box="[1531,1808,357,391]" journalOrPublisher="Taxon" pageId="1" pageNumber="132" pagination="469 - 477" part="53" publicationUrl="https://doi.org/10.2307/4135624" refId="ref2539" refString="Bletter, N., Janovec, J., Brosi, B. &amp; Daly, D. C. (2004) A digital Base Map for studying the Neotropical Flora. Taxon 53: 469 - 477. https: // doi. org / 10.2307 / 4135624" title="A digital Base Map for studying the Neotropical Flora" type="journal article" year="2004">
+Bletter 
+<emphasis box="[1643,1714,357,391]" italics="true" pageId="1" pageNumber="132">et al.</emphasis>
+2004
+</bibRefCitation>
+), and the localities provided in the labels or the municipality coordinates. The conservation status follows the IUCN guidelines (2019), with the Extent of Occurrence and Area of Occupancy estimated through GeoCat (
+<bibRefCitation author="Bachman, S. &amp; Moat, J. &amp; Hill, A. W. &amp; de la Torre, J. &amp; Scott, B." box="[1541,1845,453,489]" journalOrPublisher="ZooKeys" pageId="1" pageNumber="132" pagination="117 - 126" part="150" publicationUrl="https://doi.org/10.3897/zookeys.150.2109" refId="ref2476" refString="Bachman, S., Moat, J., Hill, A. W., de la Torre, J. &amp; Scott, B. (2011) Supporting Red List threat assessments with GeoCAT: geospatial conservation assessment tool. ZooKeys 150: 117 - 126. https: // doi. org / 10.3897 / zookeys. 150.2109" title="Supporting Red List threat assessments with GeoCAT: geospatial conservation assessment tool" type="journal article" year="2011">
+Bachman 
+<emphasis box="[1692,1764,453,489]" italics="true" pageId="1" pageNumber="132">et al.</emphasis>
+2011
+</bibRefCitation>
+).
+</paragraph>
+<paragraph blockId="1.[183,1944,615,988]" box="[184,540,615,653]" pageId="1" pageNumber="132">
+<heading bold="true" box="[184,540,615,653]" fontSize="9" level="1" pageId="1" pageNumber="132" reason="0">
+<emphasis bold="true" box="[184,540,615,653]" pageId="1" pageNumber="132">Taxonomic treatment</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="1.[183,1944,615,988]" box="[184,1095,713,748]" pageId="1" pageNumber="132">
+<taxonomicName _authorityPlausibility="0.89090204" _evidence="statusLabel" _step="species1" authority="AH. Gentry ex Kaehler" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[184,846,713,748]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="resinosa" status="sp. nov.">
+<emphasis bold="true" box="[184,477,713,748]" italics="true" pageId="1" pageNumber="132">Fridericia resinosa</emphasis>
+AH. Gentry ex Kaehler
+</taxonomicName>
+, 
+<emphasis box="[864,970,713,748]" italics="true" pageId="1" pageNumber="132">
+<taxonomicNameLabel box="[864,970,713,748]" pageId="1" pageNumber="132" rank="species">sp. nov.</taxonomicNameLabel>
+</emphasis>
+(
+<figureCitation box="[996,1079,713,748]" captionStart="FIGURE 1" captionStartId="2.[214,356,2994,3029]" captionTargetBox="[424,2054,527,2941]" captionTargetPageId="2" captionText="FIGURE 1. Fridericia resinosa. A. Habit and details showing the lenticellate branch (bottom detail) and the raised venation on abaxial surface of a 1 -foliolate leaf (upper detail). B. Branch showing a 2-foliolate leaf with a simple tendril between two lateral leaflets. C. Old thyreoid inflorescence and detail showing the calyx rim with patelliform glandular trichomes. D. Flower with detail showing the corolla pubescent. E. Bud in longitudinal section with detail of the glandular capitate trichomes in the inner surface of the corolla. A from Queiroz s.n. (VIES- 13149); B, D, and E from Queiroz 4067 (NY); C from Emperaire 220 (RB). Artist: Diana Cameiro." pageId="1" pageNumber="132">Fig. 1</figureCitation>
+)
+</paragraph>
+<paragraph blockId="1.[183,1944,615,988]" pageId="1" pageNumber="132">
+<materialsCitation collectingDate="1994-10-11" collectorName="Queiroz, L. P. &amp; Nascimento, N. S." country="Brazil" latitude="-12.2" location="Barra" longLatPrecision="1293" longitude="-43.6" municipality="Type" pageId="1" pageNumber="132" specimenCount="2" stateProvince="Bahia" typeStatus="holotype">
+<collectingMunicipality box="[183,245,813,844]" pageId="1" pageNumber="132">Type</collectingMunicipality>
+:-
+<collectingCountry box="[287,401,813,844]" name="Brazil" pageId="1" pageNumber="132">BRAZIL</collectingCountry>
+. 
+<collectingRegion box="[424,498,813,844]" country="Brazil" name="Bahia" pageId="1" pageNumber="132">Bahia</collectingRegion>
+: 
+<location box="[520,594,813,844]" country="Brazil" latitude="-12.2" longLatPrecision="1293" longitude="-43.6" municipality="Type" name="Barra" pageId="1" pageNumber="132" stateProvince="Bahia">Barra</location>
+, ca 
+<locationDeviation box="[653,960,813,844]" location="Ibotirama" pageId="1" pageNumber="132">
+<quantity box="[653,736,813,844]" metricMagnitude="4" metricUnit="m" metricValue="5.8" pageId="1" pageNumber="132" unit="km" value="58.0">58 km</quantity>
+W de Ibotirama
+</locationDeviation>
+, na BR-242, 
+<geoCoordinate box="[1145,1243,813,844]" degrees="12" direction="south" minutes="12" orientation="latitude" pageId="1" pageNumber="132" precision="925" value="-12.2">12° 12 ' S</geoCoordinate>
+, 
+<geoCoordinate box="[1264,1380,813,844]" degrees="43" direction="west" minutes="36" orientation="longitude" pageId="1" pageNumber="132" precision="925" value="-43.6">43° 36 ' W</geoCoordinate>
+, 
+<date box="[1400,1618,813,844]" pageId="1" pageNumber="132" value="1994-10-11">
+<collectingDate box="[1400,1618,813,844]" pageId="1" pageNumber="132" value="1994-10-11">11 October 1994</collectingDate>
+</date>
+[fl], 
+<emphasis bold="true" italics="true" pageId="1" pageNumber="132">
+<collectorName box="[1694,1861,813,844]" pageId="1" pageNumber="132">Queiroz, L.P.</collectorName>
+de &amp; 
+<collectorName box="[253,474,861,891]" pageId="1" pageNumber="132">Nascimento, N.S.</collectorName>
+4067
+</emphasis>
+(
+<typeStatus box="[567,686,861,891]" pageId="1" pageNumber="132" type="holotype">Holotype</typeStatus>
+HUEFS-018496 [barcode HUEFS000024996] n. v. web image!, 
+<typeStatus box="[1520,1624,861,891]" pageId="1" pageNumber="132" type="isotype">isotypes</typeStatus>
+BAH- 10335 n.v., FLOR [barcode FLOR0041323] n. v.,HUNEB-7635 n.v.,NY [barcode NY00412107]!, TEPB-17.852!, UB- 118325!, VIES- 13149 [barcode VIES013149] web image!)
+</materialsCitation>
+;
+</paragraph>
+<paragraph blockId="1.[182,1944,1050,2772]" pageId="1" pageNumber="132">
+A liana with petioles and petiolules prominent, leaflets vernicose in the adaxial surface, the base of the leaflets round to subcordate; the calyx tubular with rim truncated or irregularly split; dark purple to bordeaux. It is morphologically close to 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalogs" _step="species1" authority="(DC.) L. G. Lohmann" authorityName="L. G. Lohmann" baseAuthorityName="DC." box="[309,996,1147,1181]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="craterophora">
+<emphasis box="[309,670,1147,1181]" italics="true" pageId="1" pageNumber="132">Fridericia craterophora</emphasis>
+(DC.) L.G. Lohmann
+</taxonomicName>
+in 
+<bibRefCitation author="Lohmann, L. G. &amp; Taylor, C. M." box="[1050,1523,1147,1181]" journalOrPublisher="Annals of the Missouri Botanical Garden" pageId="1" pageNumber="132" pagination="348 - 489" part="99" publicationUrl="https://doi.org/10.3417/2003187" refId="ref2846" refString="Lohmann, L. G. &amp; Taylor, C. M. (2014) A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies. Annals of the Missouri Botanical Garden 99: 348 - 489. https: // doi. org / 10.3417 / 2003187" title="A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies" type="journal article" year="2014">Lohmann &amp; Taylor (2014: 436)</bibRefCitation>
+because of the shape of the calyx and corolla. They can be distinguished by petioles (0.5-) 1.
+<quantity box="[1169,1306,1195,1229]" metricMagnitude="-2" metricUnit="m" metricValue="1.65" metricValueMax="3.3" metricValueMin="0.0" pageId="1" pageNumber="132" unit="cm" value="1.65" valueMax="3.3" valueMin="0.0">0-3.3 cm</quantity>
+long and petiolules 
+<quantity box="[1621,1786,1195,1229]" metricMagnitude="-2" metricUnit="m" metricValue="1.3" metricValueMax="1.8" metricValueMin="0.8" pageId="1" pageNumber="132" unit="cm" value="1.3" valueMax="1.8" valueMin="0.8">0.8-1.8 cm</quantity>
+long in 
+<emphasis italics="true" pageId="1" pageNumber="132">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="resinosa">F. resinosa</taxonomicName>
+(vs.
+</emphasis>
+petiole 
+<quantity box="[489,650,1243,1277]" metricMagnitude="-3" metricUnit="m" metricValue="5.5" metricValueMax="8.0" metricValueMin="3.0" pageId="1" pageNumber="132" unit="cm" value="0.55" valueMax="0.8" valueMin="0.3">0.3-0.8 cm</quantity>
+long and petiolules 
+<quantity box="[952,1112,1243,1277]" metricMagnitude="-3" metricUnit="m" metricValue="3" metricValueMax="4.0" metricValueMin="2.0" pageId="1" pageNumber="132" unit="cm" value="0.3" valueMax="0.4" valueMin="0.2">0.2-0.4 cm</quantity>
+long in 
+<emphasis box="[1238,1490,1243,1277]" italics="true" pageId="1" pageNumber="132">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[1238,1474,1243,1277]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="craterophora">F. craterophora</taxonomicName>
+).
+</emphasis>
+the blades adaxially vernicose (vs. never vernicose and frequently hispid in 
+<emphasis box="[853,1109,1292,1327]" italics="true" pageId="1" pageNumber="132">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[853,1094,1292,1327]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="craterophora">F. craterophora</taxonomicName>
+),
+</emphasis>
+the base of the leaflets round to subcordate (vs. cuneate to round in 
+<emphasis box="[356,612,1340,1374]" italics="true" pageId="1" pageNumber="132">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[356,591,1340,1374]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="craterophora">F. craterophora</taxonomicName>
+),
+</emphasis>
+and the calyx 
+<quantity box="[837,997,1340,1374]" metricMagnitude="-2" metricUnit="m" metricValue="1.5" metricValueMax="1.8" metricValueMin="1.2" pageId="1" pageNumber="132" unit="cm" value="1.5" valueMax="1.8" valueMin="1.2">1.2-1.8 cm</quantity>
+long 
+<emphasis box="[1087,1136,1340,1374]" italics="true" pageId="1" pageNumber="132">(vs.</emphasis>
+<quantity box="[1152,1314,1340,1374]" metricMagnitude="-2" metricUnit="m" metricValue="2.0" metricValueMax="2.5" metricValueMin="1.5" pageId="1" pageNumber="132" unit="cm" value="2.0" valueMax="2.5" valueMin="1.5">1.5-2.5 cm</quantity>
+in 
+<emphasis box="[1364,1618,1340,1374]" italics="true" pageId="1" pageNumber="132">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[1364,1603,1340,1374]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="craterophora">F. craterophora</taxonomicName>
+).
+</emphasis>
+</paragraph>
+<paragraph blockId="1.[182,1944,1050,2772]" pageId="1" pageNumber="132">
+<emphasis box="[253,341,1388,1423]" italics="true" pageId="1" pageNumber="132">Liana</emphasis>
+up to 
+<quantity box="[447,511,1388,1423]" metricMagnitude="0" metricUnit="m" metricValue="3.0" pageId="1" pageNumber="132" unit="m" value="3.0">3 m</quantity>
+; branches terete, striate, sparsely lenticellate, brown, glabrous, without an interpetiolar ridge, with an interpetiolar gland field; prophylls linear, 
+<quantity box="[943,1090,1436,1470]" metricMagnitude="-3" metricUnit="m" metricValue="1.1" metricValueMax="1.2" metricValueMin="1.0" pageId="1" pageNumber="132" unit="mm" value="1.1" valueMax="1.2" valueMin="1.0">1 -1.2 mm</quantity>
+long. 
+<emphasis box="[1189,1293,1436,1470]" italics="true" pageId="1" pageNumber="132">Leaves</emphasis>
+1-2-foliolate with a simple tendril; petiole 
+<quantity box="[184,439,1485,1520]" metricMagnitude="-2" metricUnit="m" metricValue="1.65" metricValueMax="3.3" metricValueMin="0.0" pageId="1" pageNumber="132" unit="cm" value="1.65" valueMax="3.3" valueMin="0.0">(0.5-) 1.0-3.3 cm</quantity>
+long, glabrous (sparsely puberulent in the canalicule with simple trichomes); lateral petiolules 
+<quantity metricMagnitude="-2" metricUnit="m" metricValue="1.3" metricValueMax="1.8" metricValueMin="0.8" pageId="1" pageNumber="132" unit="cm" value="1.3" valueMax="1.8" valueMin="0.8">0.8- 1.8 cm</quantity>
+long, glabrous or puberulent only in the canalicule; blades smooth, chartaceous or coriaceous, concolour, abaxial surface dull, adaxial surface vernicose, glabrous throughout (sometimes glabrescent with trichomes only at the veins), lateral leaflets 
+<quantity box="[574,985,1629,1664]" metricMagnitude="-2" metricUnit="m" metricValue="3.25" metricValueMax="6.5" metricValueMin="0.0" pageId="1" pageNumber="132" unit="cm" value="3.25" valueMax="6.5" valueMin="0.0">7.5-11 × (2.9-)5.0-6.5 cm</quantity>
+, ovate to lanceolate, base round or subcordate, apex acuminate, primary venation pinnate, raised on the abaxial surface. 
+<emphasis box="[1007,1208,1678,1712]" italics="true" pageId="1" pageNumber="132">Inflorescence</emphasis>
+thyrsoid with abortion oflateral buds (sometimes resembling a raceme), axilar or terminal, two orders of ramification, peduncle 
+<quantity box="[1354,1515,1726,1760]" pageId="1" pageNumber="132">1.3-6.0 cm</quantity>
+long, second order axis 
+<quantity metricMagnitude="-2" metricUnit="m" metricValue="1.65" metricValueMax="2.9" metricValueMin="0.4" pageId="1" pageNumber="132" unit="cm" value="1.65" valueMax="2.9" valueMin="0.4">0.4- 2.9 cm</quantity>
+long, glabrous; bracts linear, caducous, 0.8-2.0 mm long; bracteoles triangular, persistent, 
+<quantity box="[1675,1854,1774,1809]" metricMagnitude="-3" metricUnit="m" metricValue="1.0" metricValueMax="1.2" metricValueMin="0.8" pageId="1" pageNumber="132" unit="mm" value="1.0" valueMax="1.2" valueMin="0.8">0.8-1.2 mm</quantity>
+long; pedicel 
+<quantity box="[301,464,1822,1856]" metricMagnitude="-3" metricUnit="m" metricValue="3.5" metricValueMax="5.0" metricValueMin="2.0" pageId="1" pageNumber="132" unit="cm" value="0.35" valueMax="0.5" valueMin="0.2">0.2-0.5 cm</quantity>
+long. 
+<emphasis box="[562,647,1822,1856]" italics="true" pageId="1" pageNumber="132">Calyx</emphasis>
+tubular, rim truncate (sometimes irregularly split), 
+<quantity box="[1416,1743,1822,1856]" metricMagnitude="-3" metricUnit="m" metricValue="6.5" metricValueMax="8.0" metricValueMin="5.0" pageId="1" pageNumber="132" unit="cm" value="0.65" valueMax="0.8" valueMin="0.5">1.2-1.8 × 0.5-0.8 cm</quantity>
+, chartaceous, yellowish green, glabrous, with glandular peltate trichomes clustered close to the rim and a few scattered through the surface. 
+<emphasis box="[313,426,1918,1953]" italics="true" pageId="1" pageNumber="132">Corolla</emphasis>
+infundibular with abrupt widening above the calyx, pleated, 
+<quantity box="[1357,1496,1918,1953]" metricMagnitude="-2" metricUnit="m" metricValue="4.4" metricValueMax="5.0" metricValueMin="3.8" pageId="1" pageNumber="132" unit="cm" value="4.4" valueMax="5.0" valueMin="3.8">3.8 -5 cm</quantity>
+long, 
+<quantity box="[1597,1763,1918,1953]" metricMagnitude="-2" metricUnit="m" metricValue="1.6" metricValueMax="2.4" metricValueMin="0.8" pageId="1" pageNumber="132" unit="cm" value="1.6" valueMax="2.4" valueMin="0.8">0.8 - 2.4 cm</quantity>
+wide at the mouth of the tube, dark purple to bordeaux, outside pubescent with simple and glandular capitate trichomes, without glands, inside villous with glandular capitate long-stalked trichomes at the base and puberulous with glandular capitate short-stalked trichomes at the tube, lobes 
+<quantity box="[801,1123,2063,2098]" pageId="1" pageNumber="132">0.6 - 1.1 × 0.6 - 1.0 cm</quantity>
+. 
+<emphasis box="[1142,1264,2063,2098]" italics="true" pageId="1" pageNumber="132">Stamens</emphasis>
+included, larger pair 
+<quantity box="[1588,1753,2063,2098]" metricMagnitude="-2" metricUnit="m" metricValue="1.5" metricValueMax="1.9" metricValueMin="1.1" pageId="1" pageNumber="132" unit="cm" value="1.5" valueMax="1.9" valueMin="1.1">1.1 - 1.9 cm</quantity>
+, smaller pair 
+<quantity box="[184,347,2111,2146]" metricMagnitude="-2" metricUnit="m" metricValue="1.1" metricValueMax="1.3" metricValueMin="0.9" pageId="1" pageNumber="132" unit="cm" value="1.1" valueMax="1.3" valueMin="0.9">0.9 - 1.3 cm</quantity>
+; staminode 
+<quantity box="[534,713,2111,2146]" metricMagnitude="-3" metricUnit="m" metricValue="2.5" metricValueMax="3.3" metricValueMin="1.7" pageId="1" pageNumber="132" unit="mm" value="2.5" valueMax="3.3" valueMin="1.7">1.7 - 3.3 mm</quantity>
+; anthers 
+<quantity box="[845,999,2111,2146]" metricMagnitude="-3" metricUnit="m" metricValue="2.95" metricValueMax="3.9" metricValueMin="2.0" pageId="1" pageNumber="132" unit="mm" value="2.95" valueMax="3.9" valueMin="2.0">2- 3.9 mm</quantity>
+, divergent, connective protruding 
+<quantity box="[1511,1725,2111,2146]" metricMagnitude="-4" metricUnit="m" metricValue="7.9" metricValueMax="8.299999999999999" metricValueMin="7.5" pageId="1" pageNumber="132" unit="mm" value="0.79" valueMax="0.83" valueMin="0.75">0.75-0.83 mm</quantity>
+. 
+<emphasis box="[1743,1824,2111,2146]" italics="true" pageId="1" pageNumber="132">Pistil</emphasis>
+<quantity metricMagnitude="-2" metricUnit="m" metricValue="4.1" pageId="1" pageNumber="132" unit="cm" value="4.1">
+<emphasis box="[1832,1861,2111,2146]" italics="true" pageId="1" pageNumber="132">3.</emphasis>
+7- 4.1 cm
+</quantity>
+, ovary cylindrical, 
+<quantity box="[530,920,2159,2195]" metricMagnitude="-4" metricUnit="m" metricValue="9.549999999999999" metricValueMax="11.6" metricValueMin="7.5" pageId="1" pageNumber="132" unit="mm" value="0.955" valueMax="1.16" valueMin="0.75">2.1 - 2.3 × 0.75 - 1.16 mm</quantity>
+, furrowed, lepidote, with two series of ovules in each locule, style 
+<quantity box="[184,353,2207,2242]" metricMagnitude="-2" metricUnit="m" metricValue="3.25" metricValueMax="3.8" metricValueMin="2.7" pageId="1" pageNumber="132" unit="cm" value="3.25" valueMax="3.8" valueMin="2.7">2.7 - 3.8 cm</quantity>
+, stigma oval, 
+<quantity box="[562,651,2207,2242]" metricMagnitude="-3" metricUnit="m" metricValue="2.0" pageId="1" pageNumber="132" unit="mm" value="2.0">2 mm</quantity>
+, glabrous, disk annular, 
+<quantity box="[1018,1225,2207,2242]" metricMagnitude="-3" metricUnit="m" metricValue="1.1" pageId="1" pageNumber="132" unit="mm" value="1.1">0.2 × 1.1 mm</quantity>
+. Fruit not seen.
+</paragraph>
+<paragraph blockId="1.[182,1944,1050,2772]" box="[255,1443,2256,2292]" pageId="1" pageNumber="132">
+<emphasis bold="true" box="[255,471,2256,2292]" pageId="1" pageNumber="132">Phenology:-</emphasis>
+Flowering in February, June, and October. Fruits were not found.
+</paragraph>
+<paragraph blockId="1.[182,1944,1050,2772]" pageId="1" pageNumber="132">
+<emphasis bold="true" box="[255,682,2304,2339]" pageId="1" pageNumber="132">Distribution and habitat:-</emphasis>
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[683,970,2304,2339]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[683,970,2304,2339]" italics="true" pageId="1" pageNumber="132">Fridericia resinosa</emphasis>
+</taxonomicName>
+is distributed in transitional areas between 
+<emphasis box="[1602,1740,2304,2339]" italics="true" pageId="1" pageNumber="132">Caatinga</emphasis>
+and 
+<emphasis box="[1810,1943,2304,2339]" italics="true" pageId="1" pageNumber="132">Cerrado,</emphasis>
+and 
+<emphasis box="[249,372,2352,2387]" italics="true" pageId="1" pageNumber="132">Cerrado</emphasis>
+and Amazon rainforest, from 
+<collectingRegion box="[832,981,2352,2387]" country="Brazil" name="Maranhao" pageId="1" pageNumber="132">Maranhao</collectingRegion>
+to western 
+<collectingRegion box="[1160,1250,2352,2387]" country="Brazil" name="Bahia" pageId="1" pageNumber="132">Bahia</collectingRegion>
+, in 
+<collectingCountry box="[1307,1396,2352,2387]" name="Brazil" pageId="1" pageNumber="132">Brazil</collectingCountry>
+(
+<figureCitation box="[1421,1506,2352,2387]" captionStart="FIGURE 2" captionStartId="3.[215,356,2303,2338]" captionTargetBox="[244,2230,310,2257]" captionTargetPageId="3" captionText="FIGURE 2. Geographic distribution ofFridericia resinosa (black triangles) in Brazil (inset). Amazon rainforest is represented by dashed lines, Cerrado by dark gray, and Caatinga by light gray." pageId="1" pageNumber="132">Fig. 2</figureCitation>
+). At the eastern border of its distribution, this species was collected in shrubby Caatinga, whereas in the western border, it was collected in an area of &quot;terra 
+<emphasis box="[323,419,2449,2484]" italics="true" pageId="1" pageNumber="132">firme&quot;</emphasis>
+forest within the mosaic of open woodlands and shrublands from the 
+<collectingRegion box="[1469,1619,2449,2484]" country="Brazil" name="Maranhao" pageId="1" pageNumber="132">Maranhao</collectingRegion>
+Babacu ecoregion.
+</paragraph>
+<paragraph blockId="1.[182,1944,1050,2772]" pageId="1" pageNumber="132">
+<emphasis bold="true" box="[255,612,2497,2532]" pageId="1" pageNumber="132">Conservation status:-</emphasis>
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[612,899,2497,2532]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="132" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[612,899,2497,2532]" italics="true" pageId="1" pageNumber="132">Fridericia resinosa</emphasis>
+</taxonomicName>
+is considered as Least Concern (LC) based on its Extent of Occurrence (214,935 Km2). However, it is known from only five localities until now, suggesting it is Endangered (EN) based on its area of occupancy (
+<quantity box="[523,614,2593,2628]" metricMagnitude="4" metricUnit="m" metricValue="2.0" pageId="1" pageNumber="132" unit="km" value="20.0">20 km</quantity>
+2). EN: B2 a+b(ii,iv).
+</paragraph>
+<paragraph blockId="1.[182,1944,1050,2772]" box="[255,1848,2642,2677]" pageId="1" pageNumber="132">
+<emphasis bold="true" box="[255,474,2642,2677]" pageId="1" pageNumber="132">Etymology:-</emphasis>
+Gentry (in sched.) probably chose the epithet because of the vernicose aspect of the leaflets.
+</paragraph>
+<paragraph blockId="1.[182,1944,1050,2772]" lastBlockId="2.[214,2267,247,456]" lastPageId="2" lastPageNumber="133" pageId="1" pageNumber="132">
+<emphasis bold="true" box="[254,1000,2690,2724]" pageId="1" pageNumber="132">
+Aditional specimens examined (
+<typeStatus box="[779,945,2690,2724]" pageId="1" pageNumber="132" type="paratype">Paratypes</typeStatus>
+):-
+</emphasis>
+<materialsCitation collectingDate="1981-10-10" collectorName="G. G. Hatschbach" country="Brazil" location="Cristopolis" pageId="1" pageNumber="132" specimenCount="1" stateProvince="Bahia">
+<collectingCountry box="[1002,1134,2690,2724]" name="Brazil" pageId="1" pageNumber="132">BRAZIL</collectingCountry>
+. 
+<collectingRegion box="[1161,1247,2690,2724]" country="Brazil" name="Bahia" pageId="1" pageNumber="132">Bahia</collectingRegion>
+: 
+<location box="[1275,1441,2690,2724]" country="Brazil" name="Cristopolis" pageId="1" pageNumber="132" stateProvince="Bahia">Cristopolis</location>
+, rod. BR 242, 
+<date box="[1688,1938,2690,2724]" pageId="1" pageNumber="132" value="1981-10-10">
+<collectingDate box="[1688,1938,2690,2724]" pageId="1" pageNumber="132" value="1981-10-10">10 October 1981</collectingDate>
+</date>
+[A], 
+<emphasis box="[250,517,2738,2772]" italics="true" pageId="1" pageNumber="132">
+<collectorName box="[250,517,2738,2772]" pageId="1" pageNumber="132">G. G. Hatschbach</collectorName>
+</emphasis>
+44129 (MBM!, CEPEC web image!, MO!, RB!)
+</materialsCitation>
+. 
+<materialsCitation collectingDate="1991-06-11" collectingDateMax="1991-07-11" collectingDateMin="1991-06-11" collectorName="de Buriticupu &amp; da Rodovia Buriticupu-Arame &amp; G. dos Santos &amp; Sao Luis &amp; February-March &amp; R. de Lemos Froes" country="Brazil" lastPageId="2" lastPageNumber="133" location="Reserva Florestal de Buriticupu" municipality="Santa Luzia" pageId="1" pageNumber="132" specimenCount="1" stateProvince="Maranhao">
+<collectingRegion box="[1272,1421,2738,2772]" country="Brazil" name="Maranhao" pageId="1" pageNumber="132">Maranhao</collectingRegion>
+: 
+<collectingMunicipality box="[1444,1623,2738,2772]" pageId="1" pageNumber="132">Santa Luzia</collectingMunicipality>
+, 
+<location country="Brazil" lastPageId="2" lastPageNumber="133" municipality="Santa Luzia" name="Reserva Florestal de Buriticupu" pageId="1" pageNumber="132" stateProvince="Maranhao">Reserva Florestal de Buriticupu</location>
+, 
+<quantity box="[425,532,247,287]" metricMagnitude="4" metricUnit="m" metricValue="5.2" pageId="2" pageNumber="133" unit="km" value="52.0">52 km</quantity>
+<collectorName box="[547,790,247,287]" pageId="2" pageNumber="133">de Buriticupu</collectorName>
+, margem direita 
+<collectorName box="[1088,1625,247,287]" pageId="2" pageNumber="133">da Rodovia Buriticupu-Arame</collectorName>
+, 
+<date box="[1650,1873,247,287]" pageId="2" pageNumber="133" value="1991-06-11">
+<collectingDate box="[1650,1873,247,287]" pageId="2" pageNumber="133" value="1991-06-11">11 June 1991</collectingDate>
+</date>
+[fl], 
+<emphasis box="[1970,2266,247,287]" italics="true" pageId="2" pageNumber="133">
+<collectorName box="[1970,2211,247,287]" pageId="2" pageNumber="133">G. dos Santos</collectorName>
+33
+</emphasis>
+(MO!), 
+<date box="[353,566,304,344]" pageId="2" pageNumber="133" value="1991-07-11">
+<collectingDate box="[353,566,304,344]" pageId="2" pageNumber="133" value="1991-07-11">11 July 1991</collectingDate>
+</date>
+[st] 
+<emphasis box="[654,947,304,344]" italics="true" pageId="2" pageNumber="133">
+<collectorName box="[654,892,304,344]" pageId="2" pageNumber="133">G. dos Santos</collectorName>
+54
+</emphasis>
+(MO!). 
+<collectorName box="[1097,1252,304,344]" pageId="2" pageNumber="133">Sao Luis</collectorName>
+, 
+<collectorName box="[1271,1555,304,344]" pageId="2" pageNumber="133">February-March</collectorName>
+1989 [bud, fallen fl], 
+<emphasis italics="true" pageId="2" pageNumber="133">
+<collectorName box="[1939,2265,304,344]" pageId="2" pageNumber="133">R. de Lemos Froes</collectorName>
+11778
+</emphasis>
+(MO!, NY!)
+</materialsCitation>
+. 
+<materialsCitation collectingDate="1984-02-02" collectorName="Parque Nacional da Serra das Capivaras &amp; L. Emperaire" country="Brazil" location="Chapada da Serra Branca-Sao Raimundo" municipality="Sao Raimundo Nonato" pageId="2" pageNumber="133" specimenCount="1" stateProvince="Piaui">
+<collectingRegion box="[563,649,360,400]" country="Brazil" name="Piaui" pageId="2" pageNumber="133">Piaui</collectingRegion>
+: 
+<collectingMunicipality box="[676,1073,360,400]" pageId="2" pageNumber="133">Sao Raimundo Nonato</collectingMunicipality>
+, 
+<location box="[1092,1801,360,400]" country="Brazil" municipality="Sao Raimundo Nonato" name="Chapada da Serra Branca-Sao Raimundo" pageId="2" pageNumber="133" stateProvince="Piaui">Chapada da Serra Branca-Sao Raimundo</location>
+[
+<collectorName pageId="2" pageNumber="133">Parque Nacional da Serra das Capivaras</collectorName>
+], 
+<date box="[495,781,416,456]" pageId="2" pageNumber="133" value="1984-02-02">
+<collectingDate box="[495,781,416,456]" pageId="2" pageNumber="133" value="1984-02-02">2 February 1984</collectingDate>
+</date>
+[fl], 
+<emphasis box="[870,1200,416,456]" italics="true" pageId="2" pageNumber="133">
+<collectorName box="[870,1101,416,456]" pageId="2" pageNumber="133">L. Emperaire</collectorName>
+2184
+</emphasis>
+(MO!, P!, RB!, TEPB!)
+</materialsCitation>
+.
+</paragraph>
+<caption pageId="2" pageNumber="133" startId="2.[214,356,2994,3029]" targetBox="[424,2054,527,2941]" targetPageId="2" targetType="figure">
+<paragraph blockId="2.[213,2268,2994,3256]" pageId="2" pageNumber="133">
+<emphasis bold="true" box="[214,394,2994,3029]" pageId="2" pageNumber="133">FIGURE 1.</emphasis>
+<emphasis bold="true" box="[406,707,2994,3029]" italics="true" pageId="2" pageNumber="133">
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[406,698,2994,3029]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="2" pageNumber="133" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis bold="true" box="[406,561,2994,3029]" pageId="2" pageNumber="133">Fridericia</emphasis>
+resinosa
+</taxonomicName>
+.
+</emphasis>
+A. Habit and details showing the lenticellate branch (bottom detail) and the raised venation on abaxial surface of a 1 -foliolate leaf (upper detail). B. Branch showing a 2-foliolate leaf with a simple tendril between two lateral leaflets. C. Old thyreoid inflorescence and detail showing the calyx rim with patelliform glandular trichomes. D. Flower with detail showing the corolla pubescent. E. Bud in longitudinal section with detail of the glandular capitate trichomes in the inner surface of the corolla. A from 
+<emphasis bold="true" italics="true" pageId="2" pageNumber="133">Queiroz s.n.</emphasis>
+(VIES- 13149); B, D, and E from 
+<emphasis bold="true" box="[777,981,3218,3256]" italics="true" pageId="2" pageNumber="133">Queiroz 4067</emphasis>
+(NY); C from 
+<emphasis bold="true" box="[1203,1429,3218,3256]" italics="true" pageId="2" pageNumber="133">Emperaire 220</emphasis>
+(RB). Artist: Diana Cameiro.
+</paragraph>
+</caption>
+<caption pageId="3" pageNumber="134" startId="3.[215,356,2303,2338]" targetBox="[244,2230,310,2257]" targetPageId="3" targetType="figure">
+<paragraph blockId="3.[215,2268,2303,2394]" pageId="3" pageNumber="134">
+<emphasis bold="true" box="[215,392,2303,2338]" pageId="3" pageNumber="134">FIGURE 2.</emphasis>
+Geographic distribution 
+<emphasis bold="true" box="[771,805,2303,2338]" italics="true" pageId="3" pageNumber="134">of</emphasis>
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[810,1099,2303,2338]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis bold="true" box="[810,1099,2303,2338]" italics="true" pageId="3" pageNumber="134">Fridericia resinosa</emphasis>
+</taxonomicName>
+(black triangles) in Brazil (inset). Amazon rainforest is represented by dashed lines, 
+<emphasis bold="true" box="[303,429,2359,2394]" italics="true" pageId="3" pageNumber="134">Cerrado</emphasis>
+by dark gray, and 
+<emphasis bold="true" box="[709,847,2359,2394]" italics="true" pageId="3" pageNumber="134">Caatinga</emphasis>
+by light gray.
+</paragraph>
+</caption>
+<paragraph blockId="3.[213,2268,2468,3183]" pageId="3" pageNumber="134">
+<emphasis bold="true" box="[297,458,2468,2508]" pageId="3" pageNumber="134">Notes:-</emphasis>
+The flowers of 
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[721,1057,2468,2508]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[721,1057,2468,2508]" italics="true" pageId="3" pageNumber="134">Fridericia resinosa</emphasis>
+</taxonomicName>
+resemble the flowers of 
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[1482,1754,2468,2508]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="craterophora">
+<emphasis box="[1482,1754,2468,2508]" italics="true" pageId="3" pageNumber="134">F. craterophora</emphasis>
+</taxonomicName>
+and 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalog+fontStyle" _step="styledSpecies" authority="(A. H. Gentry) L. G. Lohmann" authorityName="L. G. Lohmann" baseAuthorityName="A. H. Gentry" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="simplex">
+<emphasis box="[1838,2013,2468,2508]" italics="true" pageId="3" pageNumber="134">F. simplex</emphasis>
+(A.H. Gentry) L. G. Lohmann
+</taxonomicName>
+in 
+<bibRefCitation author="Lohmann, L. G. &amp; Taylor, C. M." box="[531,1088,2524,2564]" journalOrPublisher="Annals of the Missouri Botanical Garden" pageId="3" pageNumber="134" pagination="348 - 489" part="99" publicationUrl="https://doi.org/10.3417/2003187" refId="ref2846" refString="Lohmann, L. G. &amp; Taylor, C. M. (2014) A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies. Annals of the Missouri Botanical Garden 99: 348 - 489. https: // doi. org / 10.3417 / 2003187" title="A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies" type="journal article" year="2014">Lohmann &amp; Taylor (2014: 444)</bibRefCitation>
+, with a long, tubular calyx sometimes with an irregularly split rim, and the infundibular corolla with abrupt narrowing above the calyx. 
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[1437,1778,2580,2620]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[1437,1778,2580,2620]" italics="true" pageId="3" pageNumber="134">Fridericia resinosa</emphasis>
+</taxonomicName>
+can be easily distinguished by its longer petioles 
+<quantity box="[602,916,2636,2678]" metricMagnitude="-2" metricUnit="m" metricValue="1.65" metricValueMax="3.3" metricValueMin="0.0" pageId="3" pageNumber="134" unit="cm" value="1.65" valueMax="3.3" valueMin="0.0">((0.5-) 1. 0-3.3 cm</quantity>
+long) and petiolules (
+<quantity box="[1315,1510,2636,2678]" metricMagnitude="-2" metricUnit="m" metricValue="1.3" metricValueMax="1.8" metricValueMin="0.8" pageId="3" pageNumber="134" unit="cm" value="1.3" valueMax="1.8" valueMin="0.8">0.8 - 1.8 cm</quantity>
+long) 
+<emphasis box="[1631,1740,2636,2678]" italics="true" pageId="3" pageNumber="134">versus</emphasis>
+shorter petioles (
+<quantity box="[2057,2251,2636,2678]" metricMagnitude="-3" metricUnit="m" metricValue="5.5" metricValueMax="8.0" metricValueMin="3.0" pageId="3" pageNumber="134" unit="cm" value="0.55" valueMax="0.8" valueMin="0.3">0.3 - 0.8 cm</quantity>
+) and petiolules (
+<quantity box="[486,679,2692,2734]" metricMagnitude="-3" metricUnit="m" metricValue="3" metricValueMax="4.0" metricValueMin="2.0" pageId="3" pageNumber="134" unit="cm" value="0.3" valueMax="0.4" valueMin="0.2">0.2 - 0.4 cm</quantity>
+) in 
+<emphasis box="[752,1036,2692,2734]" italics="true" pageId="3" pageNumber="134">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[752,1029,2692,2734]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="craterophora">F. craterophora</taxonomicName>
+.
+</emphasis>
+Additionally, the vernicose adaxial surface of the leaflets blades in 
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis italics="true" pageId="3" pageNumber="134">F. resinosa</emphasis>
+</taxonomicName>
+contrasts with the never vernicose and frequently hispid adaxial surface of the leaflets in 
+<emphasis box="[1906,2187,2748,2790]" italics="true" pageId="3" pageNumber="134">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[1906,2180,2748,2790]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="craterophora">F. craterophora</taxonomicName>
+.
+</emphasis>
+The flower morphology is also similar in 
+<emphasis box="[862,1049,2804,2846]" italics="true" pageId="3" pageNumber="134">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[862,1043,2804,2846]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="simplex">F. simplex</taxonomicName>
+,
+</emphasis>
+which also has vernicose leaves. However, they can be distinguished by the shrubby habit, the 1 -foliolated and lanceolate blades with attenuate apex of the leaves, and white, pale pink, or pale lilac corolla in 
+<emphasis box="[566,755,2918,2958]" italics="true" pageId="3" pageNumber="134">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[566,749,2918,2958]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="simplex">F. simplex</taxonomicName>
+,
+</emphasis>
+whereas 
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[924,1118,2918,2958]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[924,1118,2918,2958]" italics="true" pageId="3" pageNumber="134">F. resinosa</emphasis>
+</taxonomicName>
+is a liana, with 1 - or 2-foliolated leaves with ovate to lanceolate leaflet shape with apex acuminate, and the corolla dark purple to bordeaux.
+</paragraph>
+<paragraph blockId="3.[213,2268,2468,3183]" pageId="3" pageNumber="134">
+Molecular data is yet not available for this rare species. However, the large, tubular, and irregularly split calyx with scattered glands of 
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="AH. Gentry ex Kaehler" authorityYear="2020" box="[637,975,3087,3127]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="resinosa">
+<emphasis box="[637,975,3087,3127]" italics="true" pageId="3" pageNumber="134">Fridericia resinosa</emphasis>
+</taxonomicName>
+are diagnostic features of the &quot;Neomacfadya clade&quot; (
+<bibRefCitation author="Kaehler, M. &amp; Michelangeli, F. A. &amp; Lohmann, L. G." box="[1910,2248,3087,3127]" journalOrPublisher="Taxon" pageId="3" pageNumber="134" pagination="751 - 770" part="68" publicationUrl="https://doi.org/l0.1002/tax.12121" refId="ref2792" refString="Kaehler, M., Michelangeli, F. A. &amp; Lohmann, L. G. (2019) Fine tuning the circumscription of Fridericia (Bignonieae, Bignoniaceae). Taxon 68: 751 - 770. https: // doi. org / l 0.1 002 / tax. 12121" title="Fine tuning the circumscription of Fridericia (Bignonieae, Bignoniaceae)" type="journal article" year="2019">
+Kaehler 
+<emphasis box="[2058,2138,3087,3127]" italics="true" pageId="3" pageNumber="134">et al.</emphasis>
+2019
+</bibRefCitation>
+), the clade where 
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[497,773,3143,3183]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="craterophora">
+<emphasis box="[497,773,3143,3183]" italics="true" pageId="3" pageNumber="134">F. craterophora</emphasis>
+</taxonomicName>
+and 
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[857,1035,3143,3183]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="3" pageNumber="134" phylum="Tracheophyta" rank="species" species="simplex">
+<emphasis box="[857,1035,3143,3183]" italics="true" pageId="3" pageNumber="134">F. simplex</emphasis>
+</taxonomicName>
+are also nested.
+</paragraph>
+<paragraph blockId="4.[188,2001,237,620]" box="[188,521,237,275]" pageId="4" pageNumber="135">
+<heading bold="true" box="[188,521,237,275]" fontSize="9" level="1" pageId="4" pageNumber="135" reason="0">
+<emphasis bold="true" box="[188,521,237,275]" pageId="4" pageNumber="135">Acknowledgements</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="4.[188,2001,237,620]" pageId="4" pageNumber="135">
+I thank the staff of the herbaria of the collections analyzed, Diana Cameiro for the line drawing, and two anonymous reviewers forthe helpful comments. I also thank &quot;Conselho National de Desenvolvimento Cientifico e Tecnologico&quot; for my post-doctoral fellowship at The New York Botanical Garden (CNPq process 232621/2014-4) and at &quot;Universidade de 
+<collectingRegion box="[244,401,485,521]" country="Brazil" name="Sao Paulo" pageId="4" pageNumber="135">Sao Paulo</collectingRegion>
+&quot; (CNPq process 151281/2013-0) which allowed visiting most of the herbarium consulted; and to &quot;Fundacao de Amparo a Pesquisa do Estado de Sao Paulo'' for funding two broader projects coordinated by Lucia G. Lohmann, where 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Martius" authorityYear="1827" box="[458,618,585,620]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="4" pageNumber="135" phylum="Tracheophyta" rank="genus">
+<emphasis box="[458,618,585,620]" italics="true" pageId="4" pageNumber="135">Fridericia</emphasis>
+</taxonomicName>
+is part of their research scopes (Fapesp 11 /50859-2; Fapesp/NSF 12/50260-6).
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[189,374,766,804]" pageId="4" pageNumber="135">
+<heading bold="true" box="[189,374,766,804]" fontSize="9" level="1" pageId="4" pageNumber="135" reason="0">
+<emphasis bold="true" box="[189,374,766,804]" pageId="4" pageNumber="135">References</emphasis>
+</heading>
+</paragraph>
+<bibRef _evidence="authorList|year" author="Bachman, S. &amp; Moat, J. &amp; Hill, A. W. &amp; de la Torre, J. &amp; Scott, B." journalOrPublisher="ZooKeys" pageId="4" pageNumber="135" pagination="117 - 126" part="150" publicationUrl="https://doi.org/10.3897/zookeys.150.2109" refId="ref2476" title="Supporting Red List threat assessments with GeoCAT: geospatial conservation assessment tool" type="journal article" year="2011">
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<author box="[188,360,870,901]" case="TC" fns="I" in="S ." ins="D" ln="Bachman" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Bachman, S.</author>
+, 
+<author box="[377,489,870,901]" case="TC" fns="I" in="J ." ins="D" ln="Moat" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Moat, J.</author>
+, 
+<author box="[506,645,870,901]" case="TC" fns="I" in="A .W ." ins="D" ln="Hill" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Hill, A.W.</author>
+, 
+<author box="[663,847,870,901]" case="TC" fns="I" in="J." ins="D" ln="Torre" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">de la Torre, J.</author>
+&amp; 
+<author box="[897,1012,870,901]" case="TC" fns="I" in="B ." ins="D" ln="Scott" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Scott, B.</author>
+(
+<year box="[1035,1096,870,901]" pageId="4" pageNumber="135">2011</year>
+) 
+<title pageId="4" pageNumber="135">Supporting Red List threat assessments with GeoCAT: geospatial conservation assessment tool</title>
+. 
+<journalOrPublisher box="[662,777,919,950]" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[662,777,919,950]" italics="true" pageId="4" pageNumber="135">ZooKeys</emphasis>
+</journalOrPublisher>
+<part box="[791,834,919,950]" pageId="4" pageNumber="135" type="volume">150</part>
+: 
+<pagination box="[858,966,919,950]" pageId="4" pageNumber="135" type="pageRange">117-126</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[262,813,969,1000]" pageId="4" pageNumber="135">
+<DOI box="[262,813,969,1000]" pageId="4" pageNumber="135">https://doi. org/10.3897/zookeys. 150.2109</DOI>
+</paragraph>
+</bibRef>
+<bibRef _evidence="authorList|year" author="Bletter, N. &amp; Janovec, J. &amp; Brosi, B. &amp; Daly, D. C." journalOrPublisher="Taxon" pageId="4" pageNumber="135" pagination="469 - 477" part="53" publicationUrl="https://doi.org/10.2307/4135624" refId="ref2539" title="A digital Base Map for studying the Neotropical Flora" type="journal article" year="2004">
+<paragraph blockId="4.[187,2001,766,2687]" box="[188,1900,1018,1049]" pageId="4" pageNumber="135">
+<author box="[188,328,1018,1049]" case="TC" fns="I" in="N ." ins="D" ln="Bletter" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Bletter, N.</author>
+, 
+<author box="[342,488,1018,1049]" case="TC" fns="I" in="J ." ins="D" ln="Janovec" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Janovec, J.</author>
+, 
+<author box="[502,619,1018,1049]" case="TC" fns="I" in="B." ins="D" ln="Brosi" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Brosi, B.</author>
+&amp; 
+<author box="[664,802,1018,1049]" case="TC" fns="I" in="D .C ." ins="D" ln="Daly" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Daly, D.C.</author>
+(
+<year box="[824,888,1018,1049]" pageId="4" pageNumber="135">2004</year>
+) 
+<title box="[906,1623,1018,1049]" pageId="4" pageNumber="135">A digital Base Map for studying the Neotropical Flora</title>
+. 
+<journalOrPublisher box="[1642,1719,1018,1049]" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[1642,1719,1018,1049]" italics="true" pageId="4" pageNumber="135">Taxon</emphasis>
+</journalOrPublisher>
+<part box="[1730,1759,1018,1049]" pageId="4" pageNumber="135" type="volume">53</part>
+: 
+<pagination box="[1779,1894,1018,1049]" pageId="4" pageNumber="135" type="pageRange">469-477</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[261,687,1068,1099]" pageId="4" pageNumber="135">
+<DOI box="[261,687,1068,1099]" pageId="4" pageNumber="135">https://doi. org/10.2307/4135624</DOI>
+</paragraph>
+</bibRef>
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<bibRef _evidence="authorList|year" author="Ellis, B. &amp; Daly, D. C. &amp; Hickey, L. J. &amp; Johnson, K. R. &amp; Mitchell, J. D. &amp; Wilf, P. &amp; Wing, S. L." bookContentInfo="190 pp." journalOrPublisher="Cornell University Press, Ithaca" pageId="4" pageNumber="135" refId="ref2590" title="Manual of leafarchitecture" type="book" year="2009">
+<author box="[188,301,1118,1149]" case="TC" fns="I" in="B ." ins="D" ln="Ellis" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Ellis, B.</author>
+, 
+<author box="[321,468,1118,1149]" case="TC" fns="I" in="D .C ." ins="D" ln="Daly" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Daly, D.C.</author>
+, 
+<author box="[487,652,1118,1149]" case="TC" fns="I" in="L .J ." ins="D" ln="Hickey" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Hickey, L.J.</author>
+, 
+<author box="[672,865,1118,1149]" case="TC" fns="I" in="K .R ." ins="D" ln="Johnson" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Johnson, K.R.</author>
+, 
+<author box="[884,1072,1118,1149]" case="TC" fns="I" in="J .D ." ins="D" ln="Mitchell" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Mitchell, J.D.</author>
+, 
+<author box="[1091,1192,1118,1149]" case="TC" fns="I" in="P." ins="D" ln="Wilf" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Wilf, P.</author>
+&amp; 
+<author box="[1244,1390,1118,1149]" case="TC" fns="I" in="S .L." ins="D" ln="Wing" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Wing, S.L.</author>
+(
+<year box="[1416,1480,1118,1149]" pageId="4" pageNumber="135">2009</year>
+) 
+<title box="[1503,1879,1118,1149]" jopScore="0.09204488" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[1503,1879,1118,1149]" italics="true" pageId="4" pageNumber="135">Manual of leafarchitecture</emphasis>
+</title>
+. 
+<journalOrPublisher jopScore="2.4918973" pageId="4" pageNumber="135">Cornell University Press, Ithaca</journalOrPublisher>
+, 
+<bookContentInfo box="[597,689,1167,1198]" pageId="4" pageNumber="135">190 pp.</bookContentInfo>
+</bibRef>
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<bibRef _evidence="authorList|year" accessDate="2020-09-24" author="IUCN" journalOrPublisher="Prepared by the Standards and Petitions Committee." pageId="4" pageNumber="135" publicationUrl="Availablefrom:https://www.iucnredlist.org/resources/redlistguidelines" refId="ref2650" title="Guidelines for using the IUCN Red List Categories and Criteria. Version 14" type="book" year="2019">
+<author box="[190,266,1217,1248]" fns="*" inm="true" npo="*" pageId="4" pageNumber="135">IUCN</author>
+. 
+<year box="[290,354,1217,1248]" pageId="4" pageNumber="135">2019</year>
+. 
+<title box="[377,1430,1217,1248]" jopScore="0.07527527" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[377,1270,1217,1248]" italics="true" pageId="4" pageNumber="135">Guidelines for using the IUCN Red List Categories and Criteria.</emphasis>
+Version 14
+</title>
+. 
+<journalOrPublisher pageId="4" pageNumber="135">Prepared by the Standards and Petitions Committee.</journalOrPublisher>
+<publicationUrl box="[422,1361,1267,1298]" pageId="4" pageNumber="135">Available from: https: //www. iucnredlist.org/resources/redlistguidelines</publicationUrl>
+(
+<accessDate box="[1382,1761,1267,1298]" pageId="4" pageNumber="135">accessed 24 September 2020</accessDate>
+)
+</bibRef>
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<bibRef _evidence="authorList|year" accessDate="2020-04-20" author="Kaehler, M." journalOrPublisher="Jardim Botanico do Rio de Janeiro" pageId="4" pageNumber="135" publicationUrl="http://reflora.jbrj.gov.br/reflora/floradobrasil/FB113348" refId="ref2697" title="Fridericia" type="url" volumeTitle="Flora do Brasil 2020 em construcao" year="2020">
+<author box="[188,343,1316,1348]" case="TC" fns="I" in="M." ins="D" ln="Kaehler" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Kaehler, M.</author>
+(
+<year box="[365,437,1316,1348]" pageId="4" pageNumber="135">2020</year>
+) 
+<emphasis bold="true" box="[448,638,1316,1348]" italics="true" pageId="4" pageNumber="135">
+<title box="[448,585,1316,1348]" jopScore="0.08051782" pageId="4" pageNumber="135">Fridericia</title>
+. In:
+</emphasis>
+<volumeTitle box="[649,1120,1316,1348]" jopScore="0.16302732" pageId="4" pageNumber="135">Flora do Brasil 2020 em construcao</volumeTitle>
+. 
+<journalOrPublisher box="[1138,1593,1316,1348]" jopScore="0.88370436" pageId="4" pageNumber="135">Jardim Botanico do Rio de Janeiro</journalOrPublisher>
+. Available from: 
+<publicationUrl pageId="4" pageNumber="135">http://reflora. jbrj.gov. br /reflora/floradobrasil/FB 113348</publicationUrl>
+(accessed 
+<accessDate box="[966,1146,1366,1397]" pageId="4" pageNumber="135">20 April 2020</accessDate>
+)
+</bibRef>
+</paragraph>
+<bibRef _evidence="authorList|year" author="Kaehler, M. &amp; Lohmann, L. G." journalOrPublisher="Systematic Botany" pageId="4" pageNumber="135" pagination="620 - 637" part="45" publicationUrl="https://doi.org/10.1600/036364420X15935295449899" refId="ref2748" title="Taxonomic revision of Xylophragma (Bignonieae, Bignoniaceae)" type="journal article" year="2020">
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<author box="[188,347,1415,1446]" case="TC" fns="I" in="M." ins="D" ln="Kaehler" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Kaehler, M.</author>
+&amp; 
+<author box="[399,604,1415,1446]" case="TC" fns="I" in="L .G." ins="D" ln="Lohmann" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Lohmann, L.G.</author>
+(
+<year box="[629,693,1415,1446]" pageId="4" pageNumber="135">2020</year>
+) 
+<title box="[718,1600,1415,1446]" pageId="4" pageNumber="135">
+Taxonomic revision of 
+<emphasis bold="true" box="[1032,1216,1415,1446]" italics="true" pageId="4" pageNumber="135">Xylophragma</emphasis>
+(Bignonieae, Bignoniaceae)
+</title>
+. 
+<journalOrPublisher box="[1621,1869,1415,1446]" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[1621,1869,1415,1446]" italics="true" pageId="4" pageNumber="135">Systematic Botany</emphasis>
+</journalOrPublisher>
+<part box="[1880,1911,1415,1446]" pageId="4" pageNumber="135" type="volume">45</part>
+: 
+<pagination pageId="4" pageNumber="135" type="pageRange">620- 637</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[261,976,1515,1546]" pageId="4" pageNumber="135">
+<DOI box="[261,976,1515,1546]" pageId="4" pageNumber="135">https://doi. org/10.1600 /036364420X15935295449899</DOI>
+</paragraph>
+</bibRef>
+<bibRef _evidence="authorList|year" author="Kaehler, M. &amp; Michelangeli, F. A. &amp; Lohmann, L. G." journalOrPublisher="Taxon" pageId="4" pageNumber="135" pagination="751 - 770" part="68" publicationUrl="https://doi.org/l0.1002/tax.12121" refId="ref2792" title="Fine tuning the circumscription of Fridericia (Bignonieae, Bignoniaceae)" type="journal article" year="2019">
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<author box="[188,352,1564,1595]" case="TC" fns="I" in="M ." ins="D" ln="Kaehler" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Kaehler, M.</author>
+, 
+<author box="[370,619,1564,1595]" case="TC" fns="I" in="F .A ." ins="D" ln="Michelangeli" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Michelangeli, F.A.</author>
+&amp; 
+<author box="[671,877,1564,1595]" case="TC" fns="I" in="L .G." ins="D" ln="Lohmann" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Lohmann, L.G.</author>
+(
+<year box="[902,966,1564,1595]" pageId="4" pageNumber="135">2019</year>
+) 
+<title box="[991,1992,1564,1595]" pageId="4" pageNumber="135">
+Fine tuning the circumscription of 
+<emphasis bold="true" box="[1469,1607,1564,1595]" italics="true" pageId="4" pageNumber="135">Fridericia</emphasis>
+(Bignonieae, Bignoniaceae)
+</title>
+. 
+<journalOrPublisher box="[264,339,1615,1643]" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[264,339,1615,1643]" italics="true" pageId="4" pageNumber="135">Taxon</emphasis>
+</journalOrPublisher>
+<part box="[350,380,1615,1643]" pageId="4" pageNumber="135" type="volume">68</part>
+: 
+<pagination box="[393,506,1615,1643]" pageId="4" pageNumber="135" type="pageRange">751 - 770</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[261,700,1664,1695]" pageId="4" pageNumber="135">
+<DOI box="[261,700,1664,1695]" pageId="4" pageNumber="135">https://doi.org/ l 0.1 002/tax. 12121</DOI>
+</paragraph>
+</bibRef>
+<bibRef _evidence="authorList|year" author="Lohmann, L. G. &amp; Taylor, C. M." journalOrPublisher="Annals of the Missouri Botanical Garden" pageId="4" pageNumber="135" pagination="348 - 489" part="99" publicationUrl="https://doi.org/10.3417/2003187" refId="ref2846" title="A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies" type="journal article" year="2014">
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<author box="[188,390,1713,1744]" case="TC" fns="I" in="L .G." ins="D" ln="Lohmann" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Lohmann, L.G.</author>
+&amp; 
+<author box="[436,602,1713,1744]" case="TC" fns="I" in="C .M." ins="D" ln="Taylor" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Taylor, C.M.</author>
+(
+<year box="[624,689,1713,1744]" pageId="4" pageNumber="135">2014</year>
+) 
+<title pageId="4" pageNumber="135">A new generic classification of Bignonieae (Bignoniaceae) based on molecular phylogenetic data and morphological synapomorphies</title>
+. 
+<journalOrPublisher box="[749,1296,1763,1794]" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[749,1296,1763,1794]" italics="true" pageId="4" pageNumber="135">Annals of the Missouri Botanical Garden</emphasis>
+</journalOrPublisher>
+<part box="[1308,1338,1763,1794]" pageId="4" pageNumber="135" type="volume">99</part>
+: 
+<pagination box="[1358,1471,1763,1794]" pageId="4" pageNumber="135" type="pageRange">348-489</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[261,688,1812,1843]" pageId="4" pageNumber="135">
+<DOI box="[261,688,1812,1843]" pageId="4" pageNumber="135">https://doi. org/10.3417/2003187</DOI>
+</paragraph>
+</bibRef>
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<bibRef _evidence="authorList|year" accessDate="2020-04-20" author="Lohmann, L. G. &amp; Ulloa Ulloa, C." journalOrPublisher="Available from: http: // www. iplants. org" pageId="4" pageNumber="135" refId="ref2902" title="Bignoniaceae" type="book" volumeTitle="iPlants prototype Checklist" year="2020">
+<author box="[188,389,1862,1893]" case="TC" fns="I" in="L .G." ins="D" ln="Lohmann" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Lohmann, L.G.</author>
+&amp; 
+<author box="[433,633,1862,1893]" case="TC" fns="I" in="C ." ins="D" ln="Ulloa Ulloa" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Ulloa Ulloa, C.</author>
+<emphasis bold="true" box="[643,963,1862,1893]" italics="true" pageId="4" pageNumber="135">
+(
+<year box="[654,718,1862,1893]" pageId="4" pageNumber="135">2020</year>
+) 
+<title box="[737,919,1862,1893]" jopScore="0.0018280542" pageId="4" pageNumber="135">Bignoniaceae</title>
+. In
+</emphasis>
+<volumeTitle box="[973,1329,1862,1893]" jopScore="0.0025839794" pageId="4" pageNumber="135">iPlants prototype Checklist</volumeTitle>
+. 
+<journalOrPublisher box="[1344,1858,1862,1893]" pageId="4" pageNumber="135">Available from: http://www.iplants.org</journalOrPublisher>
+/ (accessed 
+<accessDate box="[261,444,1912,1943]" pageId="4" pageNumber="135">20 April 2020</accessDate>
+)
+</bibRef>
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<bibRef _evidence="authorList|year" author="Martius, C. F." journalOrPublisher="Nova Acta Physico-medica Academiae Caesareae Leopoldino-Carolinae Naturae Curiosorum Exhibentia Ephemerides sive Observationes Historias et Experimenta" pageId="4" pageNumber="135" pagination="7 - 12" part="13" refId="ref2942" title="Fridericia, novum plantarum genus" type="journal article" year="1827">
+<author box="[188,366,1961,1992]" case="TC" fns="I" in="C .F." ins="D" ln="Martius" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Martius, C.F.</author>
+(
+<year box="[399,460,1961,1992]" pageId="4" pageNumber="135">1827</year>
+) 
+<title box="[485,978,1961,1992]" jopScore="0.062496133" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[485,630,1961,1992]" italics="true" pageId="4" pageNumber="135">Fridericia,</emphasis>
+novum plantarum genus
+</title>
+. 
+<journalOrPublisher jopScore="0.33276662" pageId="4" pageNumber="135">
+<emphasis bold="true" italics="true" pageId="4" pageNumber="135">Nova Acta Physico-medica Academiae Caesareae Leopoldino-Carolinae Naturae Curiosorum Exhibentia Ephemerides sive Observationes Historias et Experimenta</emphasis>
+</journalOrPublisher>
+<part box="[1484,1510,2011,2042]" pageId="4" pageNumber="135" type="volume">13</part>
+(
+<part box="[1532,1545,2011,2042]" pageId="4" pageNumber="135" type="issue">2</part>
+): 
+<pagination box="[1577,1640,2011,2042]" pageId="4" pageNumber="135" type="pageRange">7- 12</pagination>
+.
+</bibRef>
+</paragraph>
+<bibRef _evidence="authorList|year" author="Miller, J. S." journalOrPublisher="Annals of the Missouri Botanical Garden" pageId="4" pageNumber="135" pagination="433 - 460" part="83" publicationUrl="https://www.jstor.org/stable/2399988" refId="ref2981" title="Alwyn Howard Gentry, 1945 - 1993: a tribute" type="journal article" year="1996">
+<paragraph blockId="4.[187,2001,766,2687]" box="[188,1775,2061,2092]" pageId="4" pageNumber="135">
+<author box="[188,331,2061,2092]" case="TC" fns="I" in="J.S." ins="D" ln="Miller" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Miller, J.S.</author>
+(
+<year box="[357,417,2061,2092]" pageId="4" pageNumber="135">1996</year>
+) 
+<title box="[435,1030,2061,2092]" jopScore="0.113936454" pageId="4" pageNumber="135">Alwyn Howard Gentry, 1945-1993: a tribute</title>
+. 
+<journalOrPublisher box="[1046,1592,2061,2092]" jopScore="0.8978405" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[1046,1592,2061,2092]" italics="true" pageId="4" pageNumber="135">Annals of the Missouri Botanical Garden</emphasis>
+</journalOrPublisher>
+<part box="[1603,1632,2061,2092]" pageId="4" pageNumber="135" type="volume">83</part>
+: 
+<pagination box="[1652,1757,2061,2092]" pageId="4" pageNumber="135" type="pageRange">433-460</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[261,749,2110,2141]" pageId="4" pageNumber="135">
+<publicationUrl box="[261,749,2110,2141]" pageId="4" pageNumber="135">https://www.jstor. org/stable/2399988</publicationUrl>
+</paragraph>
+</bibRef>
+<bibRef _evidence="authorList|year" author="Nogueira, A. &amp; El Ottra, J. H. L. &amp; Guimaraes, E. &amp; Machado, S. R. &amp; Lohmann, L. G." journalOrPublisher="Annals ofBotany" pageId="4" pageNumber="135" pagination="1331 - 1350" part="112" publicationUrl="https://doi.org/10.1093/aob/mct201" refId="ref3025" title="Trichome structure and evolution in Neotropical lianas" type="journal article" year="2013">
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<author box="[187,362,2160,2191]" case="TC" fns="I" in="A ." ins="D" ln="Nogueira" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Nogueira, A.</author>
+, 
+<author box="[376,585,2160,2191]" case="TC" fns="I" in="J.H .L ." ins="D" ln="El Ottra" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">El Ottra, J.H.L.</author>
+, 
+<author box="[600,790,2160,2191]" case="TC" fns="I" in="E ." ins="D" ln="Guimaraes" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Guimaraes, E.</author>
+, 
+<author box="[806,1000,2160,2191]" case="TC" fns="I" in="S.R." ins="D" ln="Machado" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Machado, S.R.</author>
+&amp; 
+<author box="[1047,1249,2160,2191]" case="TC" fns="I" in="L .G." ins="D" ln="Lohmann" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Lohmann, L.G.</author>
+(
+<year box="[1272,1336,2160,2191]" pageId="4" pageNumber="135">2013</year>
+) 
+<title pageId="4" pageNumber="135">Trichome structure and evolution in Neotropical lianas</title>
+. 
+<journalOrPublisher box="[352,583,2209,2240]" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[352,583,2209,2240]" italics="true" pageId="4" pageNumber="135">Annals ofBotany</emphasis>
+</journalOrPublisher>
+<part box="[596,642,2209,2240]" pageId="4" pageNumber="135" type="volume">112</part>
+: 
+<pagination box="[661,804,2209,2240]" pageId="4" pageNumber="135" type="pageRange">1331-1350</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[261,725,2259,2290]" pageId="4" pageNumber="135">
+<DOI box="[261,725,2259,2290]" pageId="4" pageNumber="135">https://doi. org/10.1093/aob/mct201</DOI>
+</paragraph>
+</bibRef>
+<bibRef author="Olson, D. M. &amp; Dinerstein, E. &amp; Wikramanayake, E. D. &amp; Burgess, N. D. &amp; Powell, G. V. N. &amp; Underwood, E. C. &amp; D ' Amico, J. A. &amp; Itoua, I. &amp; Strand, H. E. &amp; Morrison, J. C. &amp; Loucks, C. J. &amp; Allnutt, T. F. &amp; Ricketts, T. H. &amp; Kura, Y &amp; Lamoreux, J. F. &amp; Wettengel, W. W. &amp; Hedao, P. &amp; Kassem, K. R." journalOrPublisher="Bioscience" pageId="4" pageNumber="135" pagination="933 - 938" part="51" publicationUrl="https://doi.org/10.1641/0006-3568(2001)051[0933:TEOTWA]2.0.CO;2" refId="ref3090" title="Terrestrial ecoregions of the world: a new map of life on Earth" type="journal article" year="2001">
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<author box="[189,358,2309,2340]" pageId="4" pageNumber="135">Olson, D.M.</author>
+, 
+<author box="[373,561,2309,2340]" pageId="4" pageNumber="135">Dinerstein, E.</author>
+, 
+<author box="[575,872,2309,2340]" pageId="4" pageNumber="135">Wikramanayake, E.D.</author>
+, 
+<author box="[889,1079,2309,2340]" pageId="4" pageNumber="135">Burgess, N.D.</author>
+, 
+<author box="[1095,1299,2309,2340]" pageId="4" pageNumber="135">Powell, G.V.N.</author>
+, 
+<author box="[1316,1553,2309,2340]" pageId="4" pageNumber="135">Underwood, E.C.</author>
+, 
+<author box="[1567,1768,2309,2340]" pageId="4" pageNumber="135">D 'Amico, J.A.</author>
+, 
+<author box="[1782,1890,2309,2340]" case="TC" fns="I" in="I ." ins="D" ln="Itoua" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Itoua, I.</author>
+, 
+<author case="TC" fns="I" in="H .E ." ins="D" ln="Strand" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Strand, H.E.</author>
+, 
+<author box="[341,536,2358,2389]" case="TC" fns="I" in="J.C ." ins="D" ln="Morrison" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Morrison, J.C.</author>
+, 
+<author box="[552,722,2358,2389]" case="TC" fns="I" in="C .J ." ins="D" ln="Loucks" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Loucks, C.J.</author>
+, 
+<author box="[737,902,2358,2389]" case="TC" fns="I" in="T .F ." ins="D" ln="Allnutt" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Allnutt, T.F.</author>
+, 
+<author box="[918,1105,2358,2389]" case="TC" fns="I" in="T .H ." ins="D" ln="Ricketts" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Ricketts, T.H.</author>
+, 
+<author box="[1121,1229,2358,2389]" case="TC" fns="I" in="Y" ins="U" ln="Kura" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Kura, Y</author>
+, 
+<author box="[1252,1454,2358,2389]" case="TC" fns="I" in="J.F ." ins="D" ln="Lamoreux" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Lamoreux, J.F.</author>
+, 
+<author box="[1470,1697,2358,2389]" case="TC" fns="I" in="W .W ." ins="D" ln="Wettengel" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Wettengel, W.W.</author>
+, 
+<author box="[1713,1838,2358,2389]" case="TC" fns="I" in="P." ins="D" ln="Hedao" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Hedao, P.</author>
+&amp; 
+<author case="TC" fns="I" in="K.R." ins="D" ln="Kassem" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Kassem, K.R.</author>
+(
+<year box="[344,405,2408,2439]" pageId="4" pageNumber="135">2001</year>
+) 
+<title box="[434,1255,2408,2439]" jopScore="0.15027793" pageId="4" pageNumber="135" type="_" typeScore="3">Terrestrial ecoregions of the world: a new map of life on Earth</title>
+. 
+<journalOrPublisher box="[1270,1413,2408,2439]" jopScore="2.5" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[1270,1413,2408,2439]" italics="true" pageId="4" pageNumber="135">Bioscience</emphasis>
+</journalOrPublisher>
+<part box="[1425,1452,2408,2439]" pageId="4" pageNumber="135" type="volume">51</part>
+: 
+<pagination box="[1475,1588,2408,2439]" pageId="4" pageNumber="135" type="pagination">933 - 938</pagination>
+.
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[261,1206,2458,2489]" pageId="4" pageNumber="135">
+<DOI box="[261,1206,2458,2489]" pageId="4" pageNumber="135">https://doi.org/10.1641/0006-3568(2001)051 [0933:TEOTWA]2.0.CO;2</DOI>
+</paragraph>
+</bibRef>
+<paragraph blockId="4.[187,2001,766,2687]" box="[189,1968,2507,2540]" pageId="4" pageNumber="135">
+<bibRef author="QGis Development Team" box="[189,1968,2507,2540]" journalOrPublisher="Open SourceGeospatial Foundation Project" pageId="4" pageNumber="135" refId="ref3260" title="QGIS - Geographic Information System, v. 2.6 Brighton" type="url" year="2014">
+<author box="[189,524,2507,2540]" pageId="4" pageNumber="135">QGis Development Team</author>
+(
+<year box="[544,613,2507,2540]" pageId="4" pageNumber="135">2014</year>
+) 
+<title box="[630,1369,2507,2540]" jopScore="0.13032034" pageId="4" pageNumber="135" type="_" typeScore="3">
+<emphasis bold="true" box="[630,1163,2507,2540]" italics="true" pageId="4" pageNumber="135">QGIS-Geographic Information System,</emphasis>
+v. 
+<emphasis bold="true" box="[1205,1369,2507,2540]" italics="true" pageId="4" pageNumber="135">2.6 Brighton</emphasis>
+</title>
+. 
+<journalOrPublisher box="[1389,1961,2507,2540]" jopScore="0.28304598" pageId="4" pageNumber="135">Open SourceGeospatial Foundation Project</journalOrPublisher>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" pageId="4" pageNumber="135">
+<bibRef accessDate="2020-03-31" author="Thiers, B." journalOrPublisher="New York Botanical Garden's Virtual Herbarium" pageId="4" pageNumber="135" publicationUrl="http://sweetgum.nybg.org/science/ih/" refId="ref3282" title="Index Herbariorum: A global directory of public herbaria and associated staff." type="url" year="2020">
+<author box="[189,322,2557,2588]" case="TC" fns="I" in="B ." ins="D" ln="Thiers" lnc="TC" npo="LnFn" pageId="4" pageNumber="135">Thiers, B.</author>
+(
+<year box="[347,412,2557,2588]" pageId="4" pageNumber="135">2020</year>
+[continuously updated]) 
+<title box="[759,1848,2557,2588]" pageId="4" pageNumber="135">
+<emphasis bold="true" box="[759,1848,2557,2588]" italics="true" pageId="4" pageNumber="135">Index Herbariorum: A global directory of public herbaria and associated staff.</emphasis>
+</title>
+<journalOrPublisher jopScore="0.5496454" pageId="4" pageNumber="135">New York Botanical Garden's Virtual Herbarium</journalOrPublisher>
+. Available from: 
+<publicationUrl box="[998,1488,2606,2637]" pageId="4" pageNumber="135">http://sweetgum.nybg. org/science/ih/</publicationUrl>
+(accessed 
+<accessDate box="[1633,1832,2606,2637]" pageId="4" pageNumber="135">31 March 2020</accessDate>
+)
+</bibRef>
+</paragraph>
+<paragraph blockId="4.[187,2001,766,2687]" box="[188,1698,2657,2687]" pageId="4" pageNumber="135">
+<bibRef author="Weberling, F." bookContentInfo="423 pp" box="[188,1698,2657,2687]" journalOrPublisher="Cambridge University Press, Cambridge" pageId="4" pageNumber="135" refId="ref3335" title="Morphology of flowers and inflorescences" type="book" year="1981">
+<author box="[188,363,2657,2687]" pageId="4" pageNumber="135">Weberling, F.</author>
+(
+<year box="[389,446,2657,2687]" pageId="4" pageNumber="135">1981</year>
+) 
+<title box="[471,1031,2657,2687]" jopScore="0.105593085" pageId="4" pageNumber="135" type="_" typeScore="3">Morphology of flowers and inflorescences</title>
+. 
+<journalOrPublisher box="[1050,1588,2657,2687]" jopScore="2.6684723" pageId="4" pageNumber="135">Cambridge University Press, Cambridge</journalOrPublisher>
+, 
+<bookContentInfo box="[1602,1692,2657,2687]" pageId="4" pageNumber="135">423 pp</bookContentInfo>
+.
+</bibRef>
+</paragraph>
+</document>

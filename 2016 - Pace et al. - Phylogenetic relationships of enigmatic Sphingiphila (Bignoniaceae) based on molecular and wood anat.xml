@@ -1,0 +1,961 @@
+<document IM.bibliography_requiresApprovalFor="$userName" IM.materialsCitations_requiresApprovalFor="$userName" IM.metadata_requiresApprovalFor="$userName" IM.taxonomicNames_requiresApprovalFor="$userName" IM.treatmentCitations_requiresApprovalFor="$userName" IM.treatments_requiresApprovalFor="$userName" docAuthor="Pace, Marcelo R. &amp; Zuntini, Alexandre R. &amp; Lohmann, Lúcia G. &amp; Angyalossy, Veronica" docDate="2016" docId="F463FFB8FFC2E970FF91FFB8FFCEFFB2" docName="2016 - Pace et al. - Phylogenetic relationships of enigmatic Sphingiphila (Bignoniaceae) based on molecular and wood anat.pdf.imf" docOrigin="Taxon 65, No. 5" docTitle="Phylogenetic relationships of enigmatic Sphingiphila (Bignoniaceae) based on molecular and wood anatomical data" lastPageNumber="1063" mods:ID="10.12705/655.7" mods:ID-DOI="10.12705/655.7" mods:ID-ISSN="0000000303682" mods:author="Pace, Marcelo R. &amp; Zuntini, Alexandre R. &amp; Lohmann, Lúcia G. &amp; Angyalossy, Veronica" mods:issue="65" mods:journal="Taxon" mods:numero="5" mods:pagination="1050-1063" mods:title="Phylogenetic relationships of enigmatic Sphingiphila (Bignoniaceae) based on molecular and wood anatomical data" mods:type="journal article" mods:year="2016" pageNumber="1050">
+<subSection _generate="retained" pageId="0" pageNumber="1059" type="multiple">
+<paragraph blockId="0.[170,1089,264,2514]" pageId="0" pageNumber="1059">
+<emphasis box="[170,382,264,298]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="genera" box="[170,378,264,298]" class="Magnoliopsida" family="Bignoniaceae" genus="Xylophragma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">Xylophragma</taxonomicName>
+,
+</emphasis>
+twice in 
+<taxonomicName _authorityPlausibility="0.8552551" _evidence="catalogs" _step="genera" authority="Mart. ex Meisn." authorityName="Mart. ex Meisn." box="[527,1016,264,298]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[527,758,264,298]" italics="true" pageId="0" pageNumber="1059">Adenocalymma</emphasis>
+Mart. ex Meisn.
+</taxonomicName>
+, and five times in 
+<taxonomicName _evidence="catalogs" _step="genera" box="[371,526,308,343]" class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[371,526,308,343]" italics="true" pageId="0" pageNumber="1059">Fridericia</emphasis>
+</taxonomicName>
+(
+<bibRefCitation box="[548,915,308,343]" pageId="0" pageNumber="1059">Sousa-Baena &amp; al., 2104</bibRefCitation>
+). Similarly, the unusual loss of androecium parts is also observed in 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalogs" _step="species1" authority="(Standl.) L. G. Lohmann" authorityName="L. G. Lohmann" baseAuthorityName="Standl." class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="caudiculatum">
+<emphasis italics="true" pageId="0" pageNumber="1059">Tanaecium caudiculatum</emphasis>
+(Standl.) L.G.Lohmann
+</taxonomicName>
+, a species with only two anthers (
+<bibRefCitation box="[366,737,441,476]" pageId="0" pageNumber="1059">Lohmann &amp; Taylor, 2014</bibRefCitation>
+). The tetramerous, actinomorphic flowers are undoubtedly the most unique characters of 
+<emphasis box="[213,409,529,564]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[213,403,529,564]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">Sphingiphila</taxonomicName>
+.
+</emphasis>
+However, changes in the expression of single genes can alter each of these traits, either as nucleotidic mutations affecting the number of sepals/petals per whorl (
+<bibRefCitation pageId="0" pageNumber="1059">Running &amp; Meyerowitz, 1996</bibRefCitation>
+), mutations mediated by transposable elements (
+<bibRefCitation box="[281,508,706,738]" pageId="0" pageNumber="1059">Luo &amp; al., 1996</bibRefCitation>
+), or methylation (
+<bibRefCitation author="Cubas" box="[761,1019,706,738]" etAl="&amp; al." firstAuthor="Cubas" journalOrPublisher="Nature" pageId="0" pageNumber="1059" pagination="157 - 161" part="401" publicationUrl="http://dx.doi.org/10.1038/43657" refId="ref2621" refString="Cubas, P., Vincent, C. &amp; Coen, E. 1999. An epigenic mutation responsible for natural variation in flower symmetry. Nature 401: 157 - 161. http: // dx. doi. org / 10.1038 / 43657" title="An epigenic mutation responsible for natural variation in flower symmetry" type="journal article" year="1999">Cubas &amp; al., 1999</bibRefCitation>
+), the last two also affecting flower symmetry. In this case, mutations in a few genes could be responsible for the highly divergent flower morphology of 
+<emphasis box="[510,700,840,875]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[510,695,840,875]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera">S. tetramera</taxonomicName>
+.
+</emphasis>
+</paragraph>
+<paragraph blockId="0.[170,1089,264,2514]" pageId="0" pageNumber="1059">
+<emphasis bold="true" box="[239,747,884,918]" pageId="0" pageNumber="1059">
+Wood anatomy of 
+<emphasis bold="true" box="[510,747,884,918]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[510,700,884,918]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">Sphingiphila</taxonomicName>
+. -
+</emphasis>
+</emphasis>
+Regarding wood anatomy, 
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[253,596,928,963]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera">
+<emphasis box="[253,596,928,963]" italics="true" pageId="0" pageNumber="1059">Sphingiphila tetramera</emphasis>
+</taxonomicName>
+has a very typical Bignoniaceous wood, unlike its very unique and unusual macro-morphology. 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[174,368,1017,1053]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[174,368,1017,1053]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+shares several anatomical features with other shrubby to arboreal 
+<taxonomicName _evidence="catalogs" _step="family" box="[493,705,1061,1096]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+, namely narrow vessels, vasicentric to aliform parenchyma forming short to long unilateral confluences, growth rings marked by a marginal band of axial parenchyma and occasional crystals in rays. Distinctive features of 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[407,596,1238,1273]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[407,596,1238,1273]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+are the diagonally arranged vessels (also present in some species of 
+<taxonomicName _authorityPlausibility="0.99923605" _evidence="catalogs" _step="genera" authority="Mart." authorityName="Mart." box="[712,940,1283,1318]" class="Magnoliopsida" family="Bignoniaceae" genus="Zeyheria" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">Zeyheria Mart.</taxonomicName>
+), grouped in multiples of 3 - 7, quite frequent vessels (284 ± 34 vessels/ mm2, while most 
+<taxonomicName _evidence="catalogs" _step="family" box="[426,625,1372,1407]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+do not exceed 50 vessels/mm2), non-storied heterocellular rays and the presence of perforated ray cells.
+</paragraph>
+<paragraph blockId="0.[170,1089,264,2514]" pageId="0" pageNumber="1059">
+Some of the distinctive features of 
+<emphasis box="[767,965,1505,1540]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[767,961,1505,1540]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">Sphingiphila</taxonomicName>
+.
+</emphasis>
+such as the highly dense, multiple vessels arranged diagonally, are all features that can be attributed to its occurrence in xeric environment, something well established in ecological wood anatomy (
+<bibRefCitation author="Baas" box="[325,573,1682,1717]" etAl="&amp; al." firstAuthor="Baas" journalOrPublisher="I. A. W. A. Bull." pageId="0" pageNumber="1059" pagination="2 - 3" part="4" publicationUrl="http://dx.doi.org/10.1163/22941932-90000407" refId="ref2310" refString="Baas, P., Werker, E. &amp; Fahn, A. 1983. Some ecological trends in vessel characters. I. A. W. A. Bull. 4: 2 - 3. http: // dx. doi. org / 10.1163 / 22941932 - 90000407" title="Some ecological trends in vessel characters" type="journal article" year="1983">Baas &amp; al., 1983</bibRefCitation>
+, 
+<bibRefCitation author="Baas" box="[589,663,1682,1717]" editor="Stuessy, T. F. &amp; Mayer, V. &amp; Horandl, E." firstAuthor="Baas" journalOrPublisher="Ruggell: Gantner" pageId="0" pageNumber="1059" pagination="221 - 239" refId="ref2363" refString="Baas, P., Jansen, S. &amp; Wheeler, E. A. 2003. Ecological adaptations and deep phylogenetic splits - Evidence and questions from the secondary xylem. Pp. 221 - 239 in: Stuessy, T. F., Mayer, V. &amp; Horandl, E. (eds.), Deep morphology: Toward a renaissance of morphology in plant systematics. Ruggell: Gantner." title="Ecological adaptations and deep phylogenetic splits - Evidence and questions from the secondary xylem. Pp" type="book chapter" volumeTitle="Deep morphology: Toward a renaissance of morphology in plant systematics" year="2003">2003</bibRefCitation>
+). Other 
+<taxonomicName _evidence="catalogs" _step="family" box="[785,986,1682,1717]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+which grow in xeric environments, such as 
+<taxonomicName _authorityPlausibility="0.99923605" _evidence="catalogs" _step="species1" authority="Mart." authorityName="Mart." box="[715,1079,1726,1761]" class="Magnoliopsida" family="Bignoniaceae" genus="Zeyheria" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="montana">
+<emphasis box="[715,986,1726,1761]" italics="true" pageId="0" pageNumber="1059">Zeyheria montana</emphasis>
+Mart.
+</taxonomicName>
+, abundant in the Cerrado, and 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalog+fontStyle" _step="styledSpecies" authority="D. Don" authorityName="D. Don" box="[616,1085,1770,1805]" class="Magnoliopsida" family="Bignoniaceae" genus="Catophractes" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="alexandrii">
+<emphasis box="[616,977,1770,1805]" italics="true" pageId="0" pageNumber="1059">Catophractes alexandrii</emphasis>
+D.Don
+</taxonomicName>
+from the African savannahs, also share these same features (
+<bibRefCitation box="[187,563,1859,1894]" pageId="0" pageNumber="1059">Pace &amp; Angyalossy, 2013</bibRefCitation>
+).
+</paragraph>
+<paragraph blockId="0.[170,1089,264,2514]" pageId="0" pageNumber="1059">
+The set of wood anatomical features of 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[825,1015,1904,1939]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[825,1015,1904,1939]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+suggests a placement either in tribe 
+<taxonomicName _evidence="label" _plausibility="0.97249675" _step="labeledHigher" box="[646,794,1947,1983]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="tribe" tribe="Tecomeae">Tecomeae</taxonomicName>
+s.str. or 
+<taxonomicName _evidence="document" _plausibility="0.97254527" _step="document" box="[918,1085,1947,1983]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Bignonieae">Bignonieae</taxonomicName>
+(
+<bibRefCitation box="[188,425,1992,2027]" pageId="0" pageNumber="1059">Pace &amp; al., 2015</bibRefCitation>
+). One of the main reasons is the presence of perforated ray cells in 
+<emphasis box="[520,699,2036,2071]" italics="true" pageId="0" pageNumber="1059">Spingiphila.</emphasis>
+Perforated ray cells have only been recorded within lianoid lineages ofBignoniaceae, being particularly frequent in some lianas ofboth 
+<taxonomicName _evidence="document" _plausibility="0.97249675" _step="document" box="[864,1009,2125,2160]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Tecomeae">Tecomeae</taxonomicName>
+s. str. (e.g., 
+<taxonomicName _evidence="catalogs" _step="species1" box="[251,508,2169,2204]" class="Magnoliopsida" family="Bignoniaceae" genus="Campsis" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="radicans">
+<emphasis box="[251,508,2169,2204]" italics="true" pageId="0" pageNumber="1059">Campsis radicans</emphasis>
+</taxonomicName>
+(L.) Bureau) and 
+<taxonomicName _evidence="document" _plausibility="0.97254527" _step="document" box="[759,922,2169,2204]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Bignonieae">Bignonieae</taxonomicName>
+<emphasis box="[933,943,2169,2204]" italics="true" pageId="0" pageNumber="1059">(</emphasis>
+<taxonomicName _authorityPlausibility="0.99905586" _evidence="catalogs" _step="species1" authority="(Kunth) Sandwith" authorityName="Sandwith" baseAuthorityName="Kunth" class="Magnoliopsida" family="Bignoniaceae" genus="Stizophyllum" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="riparium">
+<emphasis italics="true" pageId="0" pageNumber="1059">Stizophyllum riparium</emphasis>
+(Kunth) Sandwith
+</taxonomicName>
+). Interestingly, perforated ray cells have also been found in shrubs with lianoid ancestors (Pace &amp; Angyalossy, 2013; Pace &amp; al., 2015).
+</paragraph>
+<paragraph blockId="0.[170,1089,264,2514]" lastBlockId="0.[1149,2064,264,1982]" pageId="0" pageNumber="1059">
+On the other hand, the absence of a cambial variant, a synapomorphy ofBignonieae, would suggest that 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[898,1086,2391,2426]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[898,1086,2391,2426]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+would be best placed in 
+<taxonomicName _evidence="document" _plausibility="0.97249675" _step="document" box="[559,709,2436,2471]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Tecomeae">Tecomeae</taxonomicName>
+s. str. In fact, all known species of 
+<taxonomicName _evidence="document" _plausibility="0.97254527" _step="document" box="[333,500,2479,2514]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Bignonieae">Bignonieae</taxonomicName>
+share four to multiples of four phloem wedges that furrow the xylem 
+<bibRefCitation box="[1590,1791,264,299]" pageId="0" pageNumber="1059">(Gentry, 1980</bibRefCitation>
+; 
+<bibRefCitation author="Dos Santos" box="[1805,2053,264,299]" firstAuthor="Dos Santos" journalOrPublisher="Dissertation, University of Reading, Reading, U. K" pageId="0" pageNumber="1059" refId="ref2723" refString="Dos Santos, G. M. A. 1995. Wood anatomy, chloroplast DNA, and flavonoids of the tribe Bignonieae (Bignoniaceae). Dissertation, University of Reading, Reading, U. K." title="Wood anatomy, chloroplast DNA, and flavonoids of the tribe Bignonieae (Bignoniaceae)" type="book" year="1995">Dos Santos, 1995</bibRefCitation>
+; 
+<bibRefCitation box="[1151,1392,308,343]" pageId="0" pageNumber="1059">Lohmann, 2006</bibRefCitation>
+). Even the shrubby and treelet species of 
+<taxonomicName _evidence="document" _plausibility="0.97254527" _step="document" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Bignonieae">Bignonieae</taxonomicName>
+for which the wood anatomy is known (e.g., 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalogs" _step="species1" authority="(Sandwith) L. G. Lohmann" authorityName="L. G. Lohmann" baseAuthorityName="Sandwith" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="cladotrichum">
+<emphasis italics="true" pageId="0" pageNumber="1059">Adenocalymma cladotrichum</emphasis>
+(Sandwith) L.G.Lohmann
+</taxonomicName>
+, 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalogs" _step="species1" authority="(Vell.) Stellfeld ex J. F. Souza" authorityName="Stellfeld ex J. F. Souza" baseAuthorityName="Vell." class="Magnoliopsida" family="Bignoniaceae" genus="Anemopaegma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="arvense">
+<emphasis italics="true" pageId="0" pageNumber="1059">Anemopaegma arvense</emphasis>
+(Vell.) Stellfeld ex J.F. Souza
+</taxonomicName>
+, 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalogs" _step="species1" authority="(Cham.) L. G. Lohmann" authorityName="L. G. Lohmann" baseAuthorityName="Cham." class="Magnoliopsida" family="Bignoniaceae" genus="Cuspidaria" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="pulchra">
+<emphasis box="[1758,2063,441,475]" italics="true" pageId="0" pageNumber="1059">Cuspidaria pulchra</emphasis>
+(Cham.) L.G. Lohmann
+</taxonomicName>
+, and 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalogs" _step="species1" authority="(Cham.) L. G. Lohmann" authorityName="L. G. Lohmann" baseAuthorityName="Cham." class="Magnoliopsida" family="Bignoniaceae" genus="Fridericia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="platyphylla">
+<emphasis box="[1588,1929,485,520]" italics="true" pageId="0" pageNumber="1059">Fridericia platyphylla</emphasis>
+(Cham.) L. G. Lohmann
+</taxonomicName>
+), have a cambial variant, although reduced (
+<bibRefCitation pageId="0" pageNumber="1059">Pace &amp; al., 2009</bibRefCitation>
+), and never lack it completely as does 
+<emphasis box="[1872,2060,574,608]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[1872,2055,574,608]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera">S. tetramera</taxonomicName>
+.
+</emphasis>
+Within 
+<taxonomicName _evidence="document" _plausibility="0.97254527" _step="document" box="[1265,1436,618,653]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Bignonieae">Bignonieae</taxonomicName>
+, 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[1452,1642,618,653]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[1452,1642,618,653]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+may represent the only species to lack a cambial variant completely, thus representing a case of total loss of cambial variants associated with the evolution of liana to a self-supporting habit. On the other hand, no 
+<taxonomicName _evidence="document" _plausibility="0.97249675" _step="document" box="[1152,1298,795,830]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Tecomeae">Tecomeae</taxonomicName>
+s. str. has as abundant parenchyma as 
+<emphasis box="[1869,2062,795,830]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[1869,2055,795,830]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">Sphingiphila</taxonomicName>
+.
+</emphasis>
+whereas abundant parenchyma and the presence of vasicentric to aliform parenchyma with short confluences is common in the 
+<emphasis box="[1209,1391,928,963]" italics="true" pageId="0" pageNumber="1059">'Arrabidaea</emphasis>
+and allies&quot; clade of the 
+<taxonomicName _evidence="document" _plausibility="0.97254527" _step="document" box="[1761,1928,928,963]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1060" phylum="Tracheophyta" rank="tribe" tribe="Bignonieae">Bignonieae</taxonomicName>
+(
+<bibRefCitation pageId="0" pageNumber="1059">Pace &amp; Angyalossy, 2013</bibRefCitation>
+; 
+<bibRefCitation box="[1428,1658,973,1007]" pageId="0" pageNumber="1059">Pace &amp; al, 2015</bibRefCitation>
+), within which 
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[1881,2064,973,1007]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera">
+<emphasis box="[1881,2064,973,1007]" italics="true" pageId="0" pageNumber="1059">S. tetramera</emphasis>
+</taxonomicName>
+has here been placed based on molecular data.
+</paragraph>
+<paragraph blockId="0.[1149,2064,264,1982]" pageId="0" pageNumber="1059">
+Our molecular phylogenetic results indicate that 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+and 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Sw., Prodr." box="[1324,1481,1105,1140]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[1324,1481,1105,1140]" italics="true" pageId="0" pageNumber="1059">Tanaecium</emphasis>
+</taxonomicName>
+form a strongly supported yet internally unresolved clade. Anatomically, although 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[1767,1957,1150,1185]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[1767,1957,1150,1185]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+lacks a very strong diagnostic feature of tribe 
+<taxonomicName _evidence="label" _plausibility="0.97254527" _step="labeledHigher" box="[1710,1881,1195,1230]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="tribe" tribe="Bignonieae">Bignonieae</taxonomicName>
+, the cambial variant, it shares with 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Sw., Prodr." box="[1468,1624,1238,1273]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[1468,1624,1238,1273]" italics="true" pageId="0" pageNumber="1059">Tanaecium</emphasis>
+</taxonomicName>
+the presence of abundant vasicentric to aliform confluent parenchyma, septate fibers, perforated ray cells and heterocellular non-storied rays 3 ± 1 cells in width (
+<bibRefCitation box="[1259,1639,1372,1406]" pageId="0" pageNumber="1059">Pace &amp; Angyalossy, 2013</bibRefCitation>
+; 
+<bibRefCitation box="[1656,1900,1372,1406]" pageId="0" pageNumber="1059">Pace &amp; al., 2015</bibRefCitation>
+). 
+<emphasis italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="species1" class="Magnoliopsida" family="Bignoniaceae" genus="Tabebuia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="nodosa">Tabebuia nodosa</taxonomicName>
+,
+</emphasis>
+another 
+<taxonomicName _evidence="catalogs" _step="family" box="[1393,1593,1415,1450]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+from the Chaco, also has highly unique morphological and anatomical features, representing another rare example of a taxon that could not be placed in any of the three major wood anatomical groups described by 
+<bibRefCitation author="Dos Santos &amp; Miller" box="[1151,1576,1590,1628]" editor="Gentry, A. H." firstAuthor="Dos Santos" journalOrPublisher="Flora Neotropica Monograph" pageId="0" pageNumber="1059" pagination="336 - 358" part="25" refId="ref2762" refString="Dos Santos, G. M. A. &amp; Miller, R. B. 1992. Wood anatomy ofTecomeae. Pp. 336 - 358 in: Gentry, A. H. (ed.), Bignoniaceae, Part II (Tribe Tecomeae). Flora Neotropica Monograph 25 (2). New York: New York Botanical Garden." title="Wood anatomy ofTecomeae. Pp" type="journal volume" volumeTitle="Bignoniaceae, Part II (Tribe Tecomeae)" year="1992">Dos Santos &amp; Miller (1992)</bibRefCitation>
+. The extreme isolation of these species in the Chaco, a hot semi-arid lowland region, may have been the driver of these remarkable cases of morphological and anatomical divergence. Further studies including more species from the Chaco are needed to test this hypothesis.
+</paragraph>
+<paragraph blockId="0.[1149,2064,264,1982]" pageId="0" pageNumber="1059">
+Following the criteria used by 
+<bibRefCitation pageId="0" pageNumber="1059">Lohmann &amp; Taylor (2014: 358</bibRefCitation>
+), who recognize genera as well-supported clades diagnosed by one or more morphological synapomorphies, we propose the synonymization of 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[1438,1628,1947,1982]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[1438,1628,1947,1982]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+with 
+<emphasis box="[1715,1881,1947,1982]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Sw., Prodr." box="[1715,1875,1947,1982]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">Tanaecium</taxonomicName>
+.
+</emphasis>
+</paragraph>
+</subSection>
+<treatment _generate="retained" lastPageId="1" lastPageNumber="1060" pageId="0" pageNumber="1059">
+<subSubSection _generate="added" box="[1215,1737,2079,2115]" pageId="0" pageNumber="1059" type="nomenclature">
+<paragraph blockId="0.[1152,2063,2079,2518]" box="[1215,1737,2079,2115]" pageId="0" pageNumber="1059">
+<heading allCaps="true" bold="true" box="[1215,1737,2079,2115]" fontSize="9" level="1" pageId="0" pageNumber="1059" reason="0">
+<emphasis bold="true" box="[1215,1737,2079,2115]" pageId="0" pageNumber="1059">■ TAXONOMIC TREATMENT</emphasis>
+</heading>
+</paragraph>
+</subSubSection>
+<subSubSection _generate="added" pageId="0" pageNumber="1059" type="reference_group">
+<paragraph blockId="0.[1152,2063,2079,2518]" pageId="0" pageNumber="1059">
+<treatmentCitationGroup pageId="0" pageNumber="1059">
+<treatmentCitation author="Tanaecium Sw." box="[1154,1656,2169,2204]" page="91" pageId="0" pageNumber="1059" volumeTitle="Prodr." year="1788">
+<taxonomicName ID-CoL="99K7P" _authorityPlausibility="0.9999824" _evidence="catalogs" _step="genera" authority="Sw., Prodr." authorityName="Sw., Prodr." box="[1154,1506,2169,2204]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis bold="true" box="[1154,1326,2169,2204]" italics="true" pageId="0" pageNumber="1059">Tanaecium</emphasis>
+Sw., Prodr.
+</taxonomicName>
+: 91. 1788
+</treatmentCitation>
+, emend. 
+<bibRefCitation pageId="0" pageNumber="1059">
+<treatmentCitation author="" page="463.2014" pageId="0" pageNumber="1059">
+L.G. Lohmann in Ann. 
+<collectingRegion box="[1297,1426,2214,2248]" country="United States of America" name="Missouri" pageId="0" pageNumber="1059">Missouri</collectingRegion>
+Bot. Gard. 99: 463.2014
+</treatmentCitation>
+</bibRefCitation>
+- 
+<typeStatus box="[1816,1886,2214,2248]" pageId="0" pageNumber="1059">Type</typeStatus>
+: 
+<taxonomicName ID-CoL="99VL4" _authorityPlausibility="1.0" _evidence="catalogs" _step="species1" authority="Sw." authorityName="Sw." class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="jaroba">
+<emphasis italics="true" pageId="0" pageNumber="1059">Tanaecium jaroba</emphasis>
+Sw.
+</taxonomicName>
+<emphasis box="[1152,1171,2302,2336]" italics="true" pageId="0" pageNumber="1059">=</emphasis>
+<taxonomicName ID-CoL="99K72" _authorityPlausibility="NaN" _evidence="catalogs" _step="genera" authority="A. H. Gentry in Syst. Bot. 15: 277. 1990" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[1181,1944,2302,2336]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[1181,1371,2302,2336]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+<bibRefCitation box="[1380,1944,2302,2336]" pageId="0" pageNumber="1059">
+<bibCitation author="A. H. Gentry" box="[1380,1944,2302,2336]" journal="Syst. Bot." page="277" pageId="0" pageNumber="1059" score="18.017871028361014" volume="15" year="1990">
+<treatmentCitation author="A. H. Gentry" box="[1380,1944,2302,2336]" journal="Syst. Bot." page="277" pageId="0" pageNumber="1059" score="18.017871028361014" volume="15" year="1990">
+A.H. Gentry in 
+<bibCitation box="[1604,1944,2302,2336]" journal="Syst. Bot." page="277" pageId="0" pageNumber="1059" score="18.017871028361014" volume="15" year="1990">Syst. Bot. 15: 277. 1990</bibCitation>
+</treatmentCitation>
+</bibCitation>
+</bibRefCitation>
+</taxonomicName>
+- 
+<typeStatus box="[1981,2053,2302,2336]" pageId="0" pageNumber="1059">Type</typeStatus>
+: 
+<taxonomicName ID-CoL="99TMD" _authorityPlausibility="NaN" _evidence="statusLabel" _step="species1" authority="A.H. Gentry" authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[1216,1748,2346,2381]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera" status="syn. nov.">
+<emphasis box="[1216,1562,2346,2381]" italics="true" pageId="0" pageNumber="1059">Sphingiphila tetramera</emphasis>
+A.H. Gentry
+</taxonomicName>
+, 
+<emphasis bold="true" box="[1765,1897,2346,2381]" pageId="0" pageNumber="1059">
+<taxonomicNameLabel box="[1765,1897,2346,2381]" pageId="0" pageNumber="1059">syn. nov.</taxonomicNameLabel>
+</emphasis>
+</treatmentCitationGroup>
+</paragraph>
+<paragraph blockId="0.[1152,2063,2079,2518]" pageId="0" pageNumber="1059">
+<taxonomicName ID-CoL="99VLJ" _authorityPlausibility="NaN" _evidence="statusLabel" _step="species1" authority="(A. H. Gentry) Zuntini &amp; L. G. Lohmann" authorityName="Zuntini &amp; L. G. Lohmann" authorityYear="2016" baseAuthorityName="A. H. Gentry" box="[1154,2055,2436,2466]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramerum" status="comb. nov.">
+<emphasis bold="true" box="[1154,1501,2436,2466]" italics="true" pageId="0" pageNumber="1059">Tanaecium tetramerum</emphasis>
+(A.H.Gentry) Zuntini &amp; L. G. Lohmann
+</taxonomicName>
+, comb. nov. ≡ 
+<taxonomicName _authorityPlausibility="NaN" _evidence="catalogs" _step="species1" authority="A. H. Gentry in Syst." authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[1417,2060,2467,2518]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera">
+<emphasis box="[1417,1763,2467,2518]" italics="true" pageId="0" pageNumber="1059">Sphingiphila tetramera</emphasis>
+<bibRefCitation box="[1771,2060,2467,2518]" pageId="0" pageNumber="1059">A.H. Gentry in Syst.</bibRefCitation>
+</taxonomicName>
+</paragraph>
+</subSubSection>
+<taxonomicNameLabel box="[1216,1379,2467,2518]" pageId="0" pageNumber="1059" rank="species">
+<paragraph blockId="0.[1152,2063,2079,2518]" box="[1216,1303,2467,2518]" pageId="0" pageNumber="1059">
+<emphasis bold="true" box="[1216,1410,2467,2518]" pageId="0" pageNumber="1059">comb</emphasis>
+</paragraph>
+<paragraph blockId="0.[1152,2063,2079,2518]" box="[1374,1379,2467,2518]" pageId="0" pageNumber="1059">.</paragraph>
+</taxonomicNameLabel>
+<subSubSection _generate="added" lastPageId="1" lastPageNumber="1060" pageId="0" pageNumber="1059" type="description">
+<paragraph lastBlockId="0.[1152,2063,2079,2518]" lastPageId="1" lastPageNumber="1060" pageId="0" pageNumber="1059">
+<materialsCitation collectingDate="1983-08-12" collectionCode="W, MO, G, MBM, NY, PY" country="Paraguay" lastPageId="1" lastPageNumber="1060" latitude="-19.333334" location="Alto" longLatPrecision="1272" longitude="-59.083332" municipality="Chovoreca" pageId="0" pageNumber="1059" specimenCode="G00094221, MBM1" specimenCount="2" stateProvince="Alto Paraguay" typeStatus="holotype">
+<materialsCitation country="Paraguay" lastPageId="1" lastPageNumber="1060" location="Alto" pageId="0" pageNumber="1059" specimenCount="1" typeStatus="holotype">
+◄ Bot. 15: 277-279, fig. 1. 1990 - 
+<typeStatus box="[763,908,272,307]" pageId="1" pageNumber="1060" type="holotype">Holotype</typeStatus>
+: 
+<collectingCountry box="[936,1081,272,307]" name="Paraguay" pageId="1" pageNumber="1060" value="Paraguay">Paraguay</collectingCountry>
+: 
+<location box="[220,287,318,354]" country="Paraguay" latitude="-19.333334" longLatPrecision="1272" longitude="-59.083332" municipality="Chovoreca" name="Alto" pageId="1" pageNumber="1060" stateProvince="Alto Paraguay">
+<collectingRegion box="[220,287,318,354]" country="Paraguay" name="Alto Paraguay" pageId="1" pageNumber="1060">Alto</collectingRegion>
+</location>
+</materialsCitation>
+<materialsCitation collectingDate="1983-08-12" collectionCode="W, MO" country="Paraguay" latitude="-19.333334" location="Cerrado" longLatPrecision="1272" longitude="-59.083332" municipality="Chovoreca" pageId="1" pageNumber="1060" specimenCount="1" typeStatus="holotype">
+Paraguay, 
+<collectingMunicipality box="[467,635,318,354]" pageId="1" pageNumber="1060">Chovoreca</collectingMunicipality>
+, moist sandy soil along pond in open 
+<location box="[354,479,363,398]" country="Paraguay" latitude="-19.333334" longLatPrecision="1272" longitude="-59.083332" municipality="Chovoreca" name="Cerrado" pageId="1" pageNumber="1060" stateProvince="Alto Paraguay">Cerrado</location>
+vegetation, 
+<geoCoordinate box="[683,803,363,398]" degrees="19" direction="south" minutes="20" orientation="latitude" pageId="1" pageNumber="1060" precision="925" value="-19.333334">19°20'S</geoCoordinate>
+<geoCoordinate box="[819,958,363,398]" degrees="59" direction="west" minutes="05" orientation="longitude" pageId="1" pageNumber="1060" precision="925" value="-59.083332">59°05' W</geoCoordinate>
+, 
+<date pageId="1" pageNumber="1060" value="1983-08-12">
+<collectingDate pageId="1" pageNumber="1060" value="1983-08-12">12 Aug 1983</collectingDate>
+</date>
+, 
+<emphasis box="[324,556,409,444]" italics="true" pageId="1" pageNumber="1060">
+<collectionCode box="[324,352,409,444]" country="Austria" lsid="urn:lsid:biocol.org:col:15588" name="Naturhistorisches Museum Wien" pageId="1" pageNumber="1060" type="Herbarium">W</collectionCode>
+. 
+<location box="[374,461,409,444]" country="Paraguay" latitude="-19.333334" longLatPrecision="1272" longitude="-59.083332" municipality="Chovoreca" name="Hahn" pageId="1" pageNumber="1060" stateProvince="Alto Paraguay">Hahn</location>
+1600
+</emphasis>
+(
+<collectionCode box="[585,646,409,444]" country="USA" lsid="urn:lsid:biocol.org:col:15859" name="Missouri Botanical Garden" pageId="1" pageNumber="1060" type="Herbarium">MO</collectionCode>
+barcode MO-077156! [No. 3208626]
+</materialsCitation>
+; 
+<materialsCitation collectionCode="G, MBM, MO, NY, PY" country="Paraguay" pageId="1" pageNumber="1060" specimenCode="G00094221, MBM1" specimenCount="1" typeStatus="isotype">
+<typeStatus box="[383,507,455,490]" pageId="1" pageNumber="1060" type="isotype">isotypes</typeStatus>
+: 
+<collectionCode box="[530,555,455,490]" country="Switzerland" lsid="urn:lsid:biocol.org:col:15706" name="Conservatoire et Jardin botaniques de la Ville de Genève" pageId="1" pageNumber="1060" type="Herbarium">G</collectionCode>
+barcode 
+<specimenCode box="[697,870,455,490]" collectionCode="G" country="Switzerland" lsid="urn:lsid:biocol.org:col:15706" name="Conservatoire et Jardin botaniques de la Ville de Genève" pageId="1" pageNumber="1060" type="Herbarium">G00094221</specimenCode>
+[web image!], 
+<collectionCode box="[219,313,501,536]" collectionName="Myanmar, Yangon, Hlawga Park, Forest Department, Biodiversity Museum" country="0" httpUri="http://grbio.org/cool/fc7c-p25f" name="San Jose State University, Museum of Birds and Mammals" pageId="1" pageNumber="1060">MBM</collectionCode>
+barcode 
+<specimenCode box="[463,570,501,536]" collectionCode="MBM" country="0" httpUri="http://grbio.org/cool/fc7c-p25f" name="San Jose State University, Museum of Birds and Mammals" pageId="1" pageNumber="1060">MBM1</specimenCode>
+17809, 
+<collectionCode box="[686,746,501,536]" country="USA" lsid="urn:lsid:biocol.org:col:15859" name="Missouri Botanical Garden" pageId="1" pageNumber="1060" type="Herbarium">MO</collectionCode>
+barcode MO-077155! [No. 3520050], 
+<collectionCode box="[462,516,546,581]" country="USA" lsid="urn:lsid:biocol.org:col:15556" name="William and Lynda Steere Herbarium of the New York Botanical Garden" pageId="1" pageNumber="1060" type="Herbarium">NY</collectionCode>
+barcode 00328929!, 
+<collectionCode box="[847,895,546,581]" country="Paraguay" lsid="urn:lsid:biocol.org:col:12776" name="Centro de Estudios y Colecciones Biológicas para la Conservación" pageId="1" pageNumber="1060" type="Herbarium">PY</collectionCode>
+</materialsCitation>
+, 
+<materialsCitation collectionCode="US" country="United States of America" location="US" pageId="1" pageNumber="1060" specimenCount="1" typeStatus="isotype">US barcode 00432848 [No. 3289925] [web image!])</materialsCitation>
+.
+</materialsCitation>
+</paragraph>
+<footnote pageId="0" pageNumber="1059">
+<paragraph pageId="0" pageNumber="1059">
+<emphasis bold="true" box="[175,251,2590,2620]" pageId="0" pageNumber="1059">Fig. 3.</emphasis>
+Macromorphological characterization of 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="A. H. Gentry in Syst. Bot. 15: 277." authorityYear="1990" box="[801,968,2590,2620]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="genus">
+<emphasis box="[801,968,2590,2620]" italics="true" pageId="0" pageNumber="1059">Sphingiphila</emphasis>
+</taxonomicName>
+and related taxa. 
+<emphasis bold="true" box="[1208,1346,2590,2620]" pageId="0" pageNumber="1059">A, B, D &amp; F,</emphasis>
+<emphasis box="[1357,1794,2590,2620]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[1357,1665,2590,2620]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera">Sphingiphila tetramera</taxonomicName>
+(Pace 31,
+</emphasis>
+SPF); 
+<emphasis bold="true" box="[1887,1909,2590,2620]" pageId="0" pageNumber="1059">C,</emphasis>
+<emphasis italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalogs" _step="species1" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="bilabiatum">Tanaecium bilabiatum</taxonomicName>
+(Centeno 151,
+</emphasis>
+SPF); 
+<emphasis bold="true" box="[588,608,2630,2660]" pageId="0" pageNumber="1059">E,</emphasis>
+<emphasis box="[618,905,2630,2660]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[618,736,2630,2660]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="jaroba">T. jaroba</taxonomicName>
+(Gomes 598,
+</emphasis>
+SPF); 
+<emphasis bold="true" box="[995,1020,2630,2660]" pageId="0" pageNumber="1059">G,</emphasis>
+<emphasis box="[1028,1319,2630,2660]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" authorityName="A. H. Gentry in Syst. Bot. 15: 277-279, fig. 1. 1990" authorityYear="1990" box="[1028,1192,2630,2660]" class="Magnoliopsida" family="Bignoniaceae" genus="Sphingiphila" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="tetramera">S. tetramera</taxonomicName>
+(Pace 32,
+</emphasis>
+SPF); 
+<emphasis bold="true" box="[1409,1434,2630,2660]" pageId="0" pageNumber="1059">H,</emphasis>
+<emphasis box="[1442,1835,2630,2660]" italics="true" pageId="0" pageNumber="1059">
+<taxonomicName _evidence="catalog+fontStyle" _step="styledSpecies" box="[1442,1651,2630,2660]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="1059" phylum="Tracheophyta" rank="species" species="caudiculatum">T. caudiculatum</taxonomicName>
+(Gently 8216,
+</emphasis>
+MO). 
+<emphasis bold="true" box="[1921,1945,2630,2660]" pageId="0" pageNumber="1059">A,</emphasis>
+Shrubby habit; 
+<emphasis bold="true" box="[259,332,2669,2699]" pageId="0" pageNumber="1059">B &amp;C,</emphasis>
+Interpetiolar region with bromeliad-like prophylls; 
+<emphasis bold="true" box="[1021,1045,2669,2699]" pageId="0" pageNumber="1059">D,</emphasis>
+Flowering branch; 
+<emphasis bold="true" box="[1309,1330,2669,2699]" pageId="0" pageNumber="1059">E,</emphasis>
+Flowers; 
+<emphasis bold="true" box="[1465,1476,2669,2699]" pageId="0" pageNumber="1059">F,</emphasis>
+Detail ofthe bud apex, showing the villose indument; 
+<emphasis bold="true" box="[325,403,2709,2739]" pageId="0" pageNumber="1059">G &amp; H,</emphasis>
+Fruit. - Image credits: A, D &amp; G, 
+<docAuthor box="[878,1097,2709,2739]" pageId="0" pageNumber="1059">Marcelo R. Pace</docAuthor>
+; B, C &amp; F, Alexandre Zuntini; E, Beatriz Goines; H, Alwyn Gentry from tropicos.org. Images B, C and F obtained from multiple shots in stereoscope and processed with focus stacking.
+</paragraph>
+</footnote>
+<paragraph blockId="0.[1152,2063,2079,2518]" pageId="1" pageNumber="1060">
+<materialsCitation country="United States of America" elevation="5" pageId="1" pageNumber="1060" specimenCount="1" specimenCount-juvenile="1">
+<emphasis box="[219,471,637,673]" italics="true" pageId="1" pageNumber="1060">Shrub or treelet</emphasis>
+up to 
+<quantity box="[573,629,637,673]" metricMagnitude="0" metricUnit="m" metricValue="5.0" pageId="1" pageNumber="1060" unit="m" value="5.0">
+<elevation box="[573,629,637,673]" metricMagnitude="0" metricUnit="m" metricValue="5.0" pageId="1" pageNumber="1060" unit="m" value="5.0">5 m</elevation>
+</quantity>
+tall, without dimorphic 
+<specimenCount count="1" pageId="1" pageNumber="1060" type="juvenile">juvenile</specimenCount>
+growth
+</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">stems without phloem wedges in cross section, without hollow pith</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">branchlets cylindrical to slightly angular, puberulous and lepidote, with or without lenticels, without interpetiolar glands, without interpetiolar ridge</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">prophylls of axillary buds bromeliad-like, caducous</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">
+the short-shoot of lateral branches conspicuously thorn-tipped. 
+<emphasis box="[912,1019,898,952]" italics="true" pageId="1" pageNumber="1060">Leaves</emphasis>
+sessile or with petioles &lt;
+<quantity box="[506,600,957,993]" metricMagnitude="-3" metricUnit="m" metricValue="2.0" pageId="1" pageNumber="1060" unit="mm" value="2.0">2 mm</quantity>
+, simple or 3 -foliolate, terminal leaflets never replaced by tendrils
+</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">
+leaflets chartaceous to coriaceous, narrowly elliptic or oblong-elliptic or oblongoblanceolate, apex rounded or minutely apiculate, base cuneate, 1.0-
+<quantity box="[321,433,1136,1176]" metricMagnitude="-2" metricUnit="m" metricValue="4.2" pageId="1" pageNumber="1060" unit="cm" value="4.2">4.2 cm</quantity>
+long, 
+<quantity box="[536,708,1136,1176]" metricMagnitude="-3" metricUnit="m" metricValue="7.0" metricValueMax="12.0" metricValueMin="2.0" pageId="1" pageNumber="1060" unit="cm" value="0.7" valueMax="1.2" valueMin="0.2">0.2-1.2 cm</quantity>
+wide, without glands or pellucid punctations over blade, without domatia, lepidote on both sides, margin involute
+</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">
+petiole never modified into a tendril. 
+<emphasis box="[224,434,1277,1309]" italics="true" pageId="1" pageNumber="1060">Inflorescence</emphasis>
+an axillary, few-flowered fascicle, with the axis reduced. 
+<emphasis box="[363,488,1310,1362]" italics="true" pageId="1" pageNumber="1060">Flowers</emphasis>
+actinomorphic, tetramerous
+</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">
+calyx narrowly cupular, 4 - 5- denticulate, coriaceous, 
+<quantity box="[836,1008,1369,1405]" metricMagnitude="-3" metricUnit="m" metricValue="4.5" metricValueMax="6.0" metricValueMin="3.0" pageId="1" pageNumber="1060" unit="cm" value="0.44999999999999996" valueMax="0.6" valueMin="0.3">0.3 - 0.6 cm</quantity>
+long, 
+<quantity box="[154,259,1415,1451]" metricMagnitude="-3" metricUnit="m" metricValue="2.0" pageId="1" pageNumber="1060" unit="cm" value="0.2">0.2 cm</quantity>
+wide, lepidote or puberulous externally, with glands along ribs
+</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">
+corolla white, without nectar guides, narrow and tubular, straight, membranous, 
+<quantity box="[641,826,1506,1541]" metricMagnitude="-1" metricUnit="m" metricValue="1.075" metricValueMax="1.43" metricValueMin="0.72" pageId="1" pageNumber="1060" unit="cm" value="10.75" valueMax="14.3" valueMin="7.2">7.2-14.3 cm</quantity>
+long, 
+<quantity box="[922,1094,1506,1541]" metricMagnitude="-3" metricUnit="m" metricValue="3" metricValueMax="4.0" metricValueMin="2.0" pageId="1" pageNumber="1060" unit="cm" value="0.3" valueMax="0.4" valueMin="0.2">0.2-0.4 cm</quantity>
+wide, glabrous externally, without glands, lobes imbricate
+</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">stamens without filaments, with anthers inserted directly into the corolla tube, partially included, anthers glabrous, thecae straight</materialsCitation>
+; 
+<materialsCitation box="[297,984,1688,1726]" country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">pollen in monads, colpate, exine reticulate</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">ovary sessile, bilocular, with two series of ovules on each placenta, smooth and lepidote, occasionally with simple trichomes</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">
+disk annular. 
+<emphasis box="[367,492,1825,1861]" italics="true" pageId="1" pageNumber="1060">Capsule</emphasis>
+dehiscing parallel to the septum (septicidal), narrow and linear, flattened, straight, coriaceous, 
+<quantity box="[154,343,1917,1953]" metricMagnitude="-2" metricUnit="m" metricValue="7.25" metricValueMax="10.3" metricValueMin="4.2" pageId="1" pageNumber="1060" unit="cm" value="7.25" valueMax="10.3" valueMin="4.2">4.2-10.3 cm</quantity>
+long, 
+<quantity box="[443,613,1917,1953]" metricMagnitude="-2" metricUnit="m" metricValue="1.05" metricValueMax="1.6" metricValueMin="0.5" pageId="1" pageNumber="1060" unit="cm" value="1.05" valueMax="1.6" valueMin="0.5">0.5-1.6 cm</quantity>
+wide, valves lepidote, without lenticels, with glands, without ridges or wings, smooth, calyx deciduous
+</materialsCitation>
+; 
+<materialsCitation country="United States of America" pageId="1" pageNumber="1060" specimenCount="1">seeds winged, seed body smooth and glabrous, wings hyaline, rounded</materialsCitation>
+.
+</paragraph>
+<paragraph blockId="0.[1152,2063,2079,2518]" pageId="1" pageNumber="1060">
+<materialsCitation country="Bolivia" location="Bolivia" pageId="1" pageNumber="1060" specimenCount="1">
+<emphasis box="[218,643,2100,2135]" italics="true" pageId="1" pageNumber="1060">Habitat and distribution. -</emphasis>
+Only known from dry areas (Chaco) of 
+<collectingCountry box="[323,432,2146,2182]" name="Bolivia" pageId="1" pageNumber="1060" value="Bolivia">Bolivia</collectingCountry>
+and
+</materialsCitation>
+<materialsCitation box="[509,650,2146,2182]" country="Paraguay" location="Paraguay" pageId="1" pageNumber="1060" specimenCount="1">
+<collectingCountry box="[509,650,2146,2182]" name="Paraguay" pageId="1" pageNumber="1060" value="Paraguay">Paraguay</collectingCountry>
+</materialsCitation>
+.
+</paragraph>
+<paragraph blockId="0.[1152,2063,2079,2518]" pageId="1" pageNumber="1060">
+<emphasis box="[219,547,2191,2227]" italics="true" pageId="1" pageNumber="1060">Specimens examined.</emphasis>
+- 
+<collectingCountry box="[591,748,2191,2227]" name="Bolivia" pageId="1" pageNumber="1060" value="Bolivia">BOLIVIA</collectingCountry>
+. 
+<collectingRegion box="[770,966,2191,2227]" country="Bolivia" name="Cochabamba" pageId="1" pageNumber="1060">Cochabamba</collectingRegion>
+: Campero. 
+<collectingRegion box="[218,774,2237,2273]" pageId="1" pageNumber="1060">Bajada de Buena Vista al Rio Grande</collectingRegion>
+, 
+<collectingRegion box="[788,898,2237,2273]" pageId="1" pageNumber="1060">Grande</collectingRegion>
+(
+<geoCoordinate box="[923,1083,2237,2273]" degrees="18" direction="south" minutes="37" orientation="latitude" pageId="1" pageNumber="1060" precision="15" seconds="16" value="-18.62111">18°37 ' 16&quot; S</geoCoordinate>
+, 
+<geoCoordinate box="[154,341,2283,2318]" degrees="63" direction="west" minutes="32" orientation="longitude" pageId="1" pageNumber="1060" precision="15" seconds="52" value="-63.54778">63°32'52 &quot; W</geoCoordinate>
+), 
+<date box="[372,551,2283,2318]" pageId="1" pageNumber="1060" value="1993-01-27">27 Jan 1993</date>
+, 
+<emphasis box="[563,878,2283,2318]" italics="true" pageId="1" pageNumber="1060">
+Antezana 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Mohamadzade" authorityYear="2016" box="[721,818,2283,2318]" class="Insecta" family="Tephritidae" genus="Valera" kingdom="Animalia" order="Diptera" pageId="1" pageNumber="1060" phylum="Arthropoda" rank="genus">Valera</taxonomicName>
+619
+</emphasis>
+(BOLV, MO); 
+<date box="[154,348,2329,2364]" pageId="1" pageNumber="1060" value="1999-11-24">24 Nov 1999</date>
+, 
+<emphasis box="[358,693,2329,2364]" italics="true" pageId="1" pageNumber="1060">
+Antezana 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Mohamadzade" authorityYear="2016" box="[516,613,2329,2364]" class="Insecta" family="Tephritidae" genus="Valera" kingdom="Animalia" order="Diptera" pageId="1" pageNumber="1060" phylum="Arthropoda" rank="genus">Valera</taxonomicName>
+1327
+</emphasis>
+(BOLV, MO). 
+<collectingRegion box="[917,1082,2329,2364]" country="Bolivia" name="Santa Cruz" pageId="1" pageNumber="1060">Santa Cruz</collectingRegion>
+: Cordillera, Tatiana, 
+<quantity box="[474,573,2374,2410]" metricMagnitude="4" metricUnit="m" metricValue="5.0" pageId="1" pageNumber="1060" unit="km" value="50.0">50 km</quantity>
+southwest from Robore, 
+<date pageId="1" pageNumber="1060" value="1997-08-30">30 Aug 1997</date>
+, 
+<emphasis box="[245,632,2420,2455]" italics="true" pageId="1" pageNumber="1060">
+<taxonomicName _authorityPlausibility="0.8439468" _evidence="catalogs" _step="genera" authority="Navarro 2107" authorityName="Peckham &amp; Peckham" authorityYear="1894" box="[245,365,2420,2455]" class="Arachnida" family="Salticidae" genus="Fuentes" kingdom="Animalia" order="Araneae" pageId="1" pageNumber="1060" phylum="Arthropoda" rank="genus">Fuentes</taxonomicName>
+&amp; 
+<collectingRegion box="[417,547,2420,2455]" pageId="1" pageNumber="1060">Navarro</collectingRegion>
+2107
+</emphasis>
+(MO, USZ); 
+<collectingRegion pageId="1" pageNumber="1060">Parque Nacional Kaa-Iya del Gran Chaco</collectingRegion>
+, 
+<collectingRegion box="[543,721,2461,2496]" pageId="1" pageNumber="1060">Paleodunas</collectingRegion>
+, 
+<quantity box="[737,831,2461,2496]" metricMagnitude="4" metricUnit="m" metricValue="2.5" pageId="1" pageNumber="1060" unit="km" value="25.0">25 km</quantity>
+NE from Palmar de Las Islas (
+<geoCoordinate box="[359,523,2497,2552]" degrees="19" direction="south" minutes="15" orientation="latitude" pageId="1" pageNumber="1060" precision="15" seconds="39" value="-19.260834">19°15'39&quot; S</geoCoordinate>
+, 
+<geoCoordinate box="[546,742,2497,2552]" degrees="60" direction="west" minutes="25" orientation="longitude" pageId="1" pageNumber="1060" precision="15" seconds="30" value="-60.425003">60°25'30&quot; W</geoCoordinate>
+), 
+<date box="[775,958,2497,2552]" pageId="1" pageNumber="1060" value="1998-02-12">12 Feb 1998</date>
+, 
+<emphasis italics="true" pageId="1" pageNumber="1060">
+<taxonomicName _authorityPlausibility="0.8439468" _evidence="catalogs" _step="genera" authority="Navarro 2272" authorityName="Peckham &amp; Peckham" authorityYear="1894" box="[972,1090,2497,2552]" class="Arachnida" family="Salticidae" genus="Fuentes" kingdom="Animalia" order="Araneae" pageId="1" pageNumber="1060" phylum="Arthropoda" rank="genus">Fuentes</taxonomicName>
+&amp; 
+<collectingRegion box="[195,327,2557,2592]" pageId="1" pageNumber="1060">Navarro</collectingRegion>
+2272
+</emphasis>
+(MO, USZ); 
+<collectingRegion pageId="1" pageNumber="1060">Parque Nacional Kaa-Iya del Gran Chaco</collectingRegion>
+, 
+<quantity box="[377,470,2602,2638]" metricMagnitude="4" metricUnit="m" metricValue="1.1" pageId="1" pageNumber="1060" unit="km" value="11.0">11 km</quantity>
+NW from Cerro Ustarez (
+<geoCoordinate box="[912,1083,2602,2638]" degrees="19" direction="south" minutes="56" orientation="latitude" pageId="1" pageNumber="1060" precision="15" seconds="44" value="-19.945555">19°56'44&quot; S</geoCoordinate>
+, 
+<geoCoordinate box="[154,333,2648,2684]" degrees="61" direction="west" minutes="51" orientation="longitude" pageId="1" pageNumber="1060" precision="15" seconds="43" value="-61.861942">61°51'43&quot; W</geoCoordinate>
+), 
+<date box="[366,528,2648,2684]" pageId="1" pageNumber="1060" value="1998-07-15">15 Jul 1998</date>
+, 
+<emphasis box="[546,919,2648,2684]" italics="true" pageId="1" pageNumber="1060">
+<taxonomicName _authorityPlausibility="0.8439468" _evidence="catalogs" _step="genera" authority="Navarro 2564" authorityName="Peckham &amp; Peckham" authorityYear="1894" box="[546,665,2648,2684]" class="Arachnida" family="Salticidae" genus="Fuentes" kingdom="Animalia" order="Araneae" pageId="1" pageNumber="1060" phylum="Arthropoda" rank="genus">Fuentes</taxonomicName>
+&amp; 
+<collectingRegion box="[710,838,2648,2684]" pageId="1" pageNumber="1060">Navarro</collectingRegion>
+2564
+</emphasis>
+(LPB, MO, USZ); 
+<collectingRegion box="[253,454,2694,2730]" pageId="1" pageNumber="1060">Valle Grande</collectingRegion>
+, A 
+<quantity box="[502,594,2694,2730]" metricMagnitude="4" metricUnit="m" metricValue="3.0" pageId="1" pageNumber="1060" unit="km" value="30.0">30 km</quantity>
+do Pueblo de Pucara (
+<geoCoordinate box="[928,1083,2694,2730]" degrees="18" direction="south" minutes="42.88" orientation="latitude" pageId="1" pageNumber="1060" precision="9" value="-18.714666">18°42.88' S</geoCoordinate>
+, 
+<geoCoordinate box="[154,350,2739,2775]" degrees="64" direction="west" minutes="18.113" orientation="longitude" pageId="1" pageNumber="1060" precision="1" value="-64.30188">64° 18.113 'W</geoCoordinate>
+), 
+<date box="[380,563,2739,2775]" pageId="1" pageNumber="1060" value="2004-04-19">19 Apr 2004</date>
+, 
+<emphasis box="[576,774,2739,2775]" italics="true" pageId="1" pageNumber="1060">Pace &amp; al. 31</emphasis>
+(SPF); 
+<collectingRegion box="[887,1084,2739,2775]" pageId="1" pageNumber="1060">Valle Grande</collectingRegion>
+, A 
+<quantity box="[194,288,2785,2820]" metricMagnitude="4" metricUnit="m" metricValue="3.0" pageId="1" pageNumber="1060" unit="km" value="30.0">30 km</quantity>
+do Pueblo de Pucara (
+<geoCoordinate box="[649,806,2785,2820]" degrees="18" direction="south" minutes="42.88" orientation="latitude" pageId="1" pageNumber="1060" precision="9" value="-18.714666">18°42.88 'S</geoCoordinate>
+, 
+<geoCoordinate box="[831,1029,2785,2820]" degrees="64" direction="west" minutes="18.113" orientation="longitude" pageId="1" pageNumber="1060" precision="1" value="-64.30188">64° 18.113 'W</geoCoordinate>
+), 
+<date pageId="1" pageNumber="1060" value="2004-04-19">19 Apr 2004</date>
+, 
+<emphasis box="[317,526,2831,2867]" italics="true" pageId="1" pageNumber="1060">Pace &amp; al. 32</emphasis>
+(MO, SPF).
+</paragraph>
+</subSubSection>
+</treatment>
+<subSection _generate="retained" pageId="1" pageNumber="1060" type="acknowledgments">
+<paragraph blockId="1.[1161,2103,270,1129]" box="[1226,1695,270,308]" pageId="1" pageNumber="1060">
+<heading allCaps="true" bold="true" box="[1226,1695,270,308]" fontSize="9" level="1" pageId="1" pageNumber="1060" reason="0">
+<emphasis bold="true" box="[1226,1695,270,308]" pageId="1" pageNumber="1060">■ ACKNOWLEDGMENTS</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="1.[1161,2103,270,1129]" pageId="1" pageNumber="1060">
+We are very grateful to Daniel Villavoel and Luzmilla Arroyo for their support during fieldwork in 
+<collectingCountry box="[1635,1738,412,443]" name="Bolivia" pageId="1" pageNumber="1060">Bolivia</collectingCountry>
+; Alex Wiedenhoeft, Mike Wiemann and Regis Miller from the Forest Products Laboratory in Madison (Wisconsin) for allowing us to study the wood slide collection hosted in that Institute; Richard Olmstead and an anonymous reviewer for valuable suggestions on the manuscript; Dewey Litwiller for English editing; the Missouri Botanical Garden for allowing us to extract DNA from a Herbarium specimen 
+<emphasis box="[1655,1983,687,718]" italics="true" pageId="1" pageNumber="1060">
+(Antezana 
+<taxonomicName _evidence="catalogs" _step="genera" authorityName="Mohamadzade" authorityYear="2016" box="[1808,1895,687,718]" class="Insecta" family="Tephritidae" genus="Valera" kingdom="Animalia" order="Diptera" pageId="1" pageNumber="1060" phylum="Arthropoda" rank="genus">Valera</taxonomicName>
+1327)
+</emphasis>
+and use images 
+<emphasis box="[1266,1643,732,763]" italics="true" pageId="1" pageNumber="1060">
+ofTanaecium 
+<taxonomicName _evidence="document" _step="nonLabeled1" box="[1456,1643,732,763]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="1060" phylum="Tracheophyta" rank="species" species="caudiculatum">caudiculatum</taxonomicName>
+</emphasis>
+from TROPICOS; Beatriz Gomes for kindly providing images 
+<emphasis box="[1543,1572,778,809]" italics="true" pageId="1" pageNumber="1060">of</emphasis>
+<emphasis box="[1577,1827,778,809]" italics="true" pageId="1" pageNumber="1060">
+<taxonomicName _evidence="catalogs" _step="species1" box="[1577,1821,778,809]" class="Magnoliopsida" family="Bignoniaceae" genus="Tanaecium" kingdom="Plantae" order="Lamiales" pageId="1" pageNumber="1060" phylum="Tracheophyta" rank="species" species="jaroba">Tanaecium jaroba</taxonomicName>
+.
+</emphasis>
+Funds for this study were provided by the Conselho Nacional de Desenvolvimento Cientifico e Tecnologico (CNPq, grants 481034 /2007-2; 486971 /2012-0) and Fundacao de Amparo a Pesquisa do Estado de Sao Paulo (FAPESP, grants 2011 /50859-2; 2012 /50260-6; 2012 /01099-8; 2013 /09160-5; 2013 /10679-0). LGL and VA are supported by CNPq 307781 /2013 -5 and 308441 /2012-5, respectively and MRP is supported by the Peter Buck fellowship at the Smithsonian Institution.
+</paragraph>
+</subSection>
+<subSection _generate="retained" pageId="1" pageNumber="1060" type="multiple">
+<paragraph blockId="1.[1161,2105,1230,2866]" box="[1226,1633,1230,1268]" pageId="1" pageNumber="1060">
+<heading allCaps="true" bold="true" box="[1226,1633,1230,1268]" fontSize="9" level="1" pageId="1" pageNumber="1060" reason="0">
+<emphasis bold="true" box="[1226,1633,1230,1268]" pageId="1" pageNumber="1060">■ LITERATURE CITED</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Alcantara, S. &amp; Lohmann, L. G." journalOrPublisher="Amer. J. Bot." pageId="1" pageNumber="1060" pagination="782 - 796" part="97" publicationUrl="http://dx.doi.org/10.3732/ajb.0900182" refId="ref2258" title="Evolution of floral morphology and pollination system in Bignonieae (Bignoniaceae)" type="journal article" year="2010">
+<emphasis bold="true" box="[1161,1603,1318,1349]" pageId="1" pageNumber="1060">
+<author box="[1161,1344,1318,1349]" case="TC" fns="I" in="S." ins="D" ln="Alcantara" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Alcantara, S.</author>
+&amp; 
+<author box="[1389,1603,1318,1349]" case="TC" fns="I" in="L. G." ins="D" ln="Lohmann" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Lohmann, L. G.</author>
+</emphasis>
+<year box="[1613,1673,1318,1349]" pageId="1" pageNumber="1060">2010</year>
+. 
+<title pageId="1" pageNumber="1060">Evolution of floral morphology and pollination system in Bignonieae (Bignoniaceae)</title>
+. 
+<journalOrPublisher box="[1931,2097,1357,1388]" pageId="1" pageNumber="1060">
+<emphasis box="[1931,2097,1357,1388]" italics="true" pageId="1" pageNumber="1060">Amer. J. Bot.</emphasis>
+</journalOrPublisher>
+<part box="[1228,1259,1395,1427]" pageId="1" pageNumber="1060" type="volume">97</part>
+: 
+<pagination box="[1277,1388,1395,1427]" pageId="1" pageNumber="1060" type="pagination">782 -796</pagination>
+. 
+<DOI box="[1408,1903,1395,1427]" pageId="1" pageNumber="1060">http://dx. doi. org/ 10.3732/ ajb. 0900182</DOI>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Baas, P. &amp; Werker, E. &amp; Fahn, A." journalOrPublisher="I. A. W. A. Bull." pageId="1" pageNumber="1060" pagination="2 - 3" part="4" publicationUrl="http://dx.doi.org/10.1163/22941932-90000407" refId="ref2310" title="Some ecological trends in vessel characters" type="journal article" year="1983">
+<emphasis bold="true" box="[1163,1593,1435,1466]" pageId="1" pageNumber="1060">
+<author box="[1163,1272,1435,1466]" case="TC" fns="I" in="P." ins="D" ln="Baas" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Baas, P.</author>
+, 
+<author box="[1285,1433,1435,1466]" case="TC" fns="I" in="E ." ins="D" ln="Werker" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Werker, E.</author>
+&amp; 
+<author box="[1478,1593,1435,1466]" case="TC" fns="I" in="A." ins="D" ln="Fahn" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Fahn, A.</author>
+</emphasis>
+<year box="[1605,1662,1435,1466]" pageId="1" pageNumber="1060">1983</year>
+. 
+<title pageId="1" pageNumber="1060">Some ecological trends in vessel characters</title>
+. 
+<journalOrPublisher box="[1380,1586,1474,1504]" pageId="1" pageNumber="1060">
+<emphasis box="[1380,1586,1474,1504]" italics="true" pageId="1" pageNumber="1060">I. A. W. A. Bull.</emphasis>
+</journalOrPublisher>
+<part box="[1597,1613,1474,1504]" pageId="1" pageNumber="1060" type="volume">4</part>
+: 
+<pagination box="[1630,1678,1474,1504]" pageId="1" pageNumber="1060" type="pagination">2 -3</pagination>
+. 
+<DOI box="[1228,1833,1513,1544]" pageId="1" pageNumber="1060">http://dx. doi.org/10.1163/ 22941932-90000407</DOI>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Baas, P. &amp; Jansen, S. &amp; Wheeler, E. A." editor="Stuessy, T. F. &amp; Mayer, V. &amp; Horandl, E." journalOrPublisher="Ruggell: Gantner" pageId="1" pageNumber="1060" pagination="221 - 239" refId="ref2363" title="Ecological adaptations and deep phylogenetic splits - Evidence and questions from the secondary xylem. Pp" type="book chapter" volumeTitle="Deep morphology: Toward a renaissance of morphology in plant systematics" year="2003">
+<emphasis bold="true" box="[1163,1659,1548,1583]" pageId="1" pageNumber="1060">
+<author box="[1163,1272,1548,1583]" case="TC" fns="I" in="P." ins="D" ln="Baas" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Baas, P.</author>
+, 
+<author box="[1285,1422,1548,1583]" case="TC" fns="I" in="S." ins="D" ln="Jansen" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Jansen, S.</author>
+&amp; 
+<author box="[1464,1659,1548,1583]" case="TC" fns="I" in="E.A." ins="D" ln="Wheeler" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Wheeler, E.A.</author>
+</emphasis>
+<year box="[1668,1735,1548,1583]" pageId="1" pageNumber="1060">2003</year>
+. 
+<title jopScore="0.20470761" pageId="1" pageNumber="1060">Ecological adaptations and deep phylogenetic splits - Evidence and questions from the secondary xylem. Pp</title>
+. 
+<quantity box="[1430,1575,1629,1660]" metricMagnitude="0" metricUnit="m" metricValue="5.842" metricValueMax="6.0706" metricValueMin="5.6134" pageId="1" pageNumber="1060" unit="in" value="230.0" valueMax="239.0" valueMin="221.0">
+<pagination box="[1430,1540,1629,1660]" pageId="1" pageNumber="1060" type="pagination">221 - 239</pagination>
+in
+</quantity>
+: 
+<editor box="[1594,1762,1629,1660]" case="TC" fns="I" in="T .F." ins="D" ln="Stuessy" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Stuessy, T.F.</editor>
+, 
+<editor box="[1777,1904,1629,1660]" case="TC" fns="I" in="V." ins="D" ln="Mayer" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Mayer, V.</editor>
+&amp; 
+<editor box="[1947,2099,1629,1660]" case="TC" fns="I" in="E." ins="D" ln="Horandl" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Horandl, E.</editor>
+(eds.), 
+<emphasis italics="true" pageId="1" pageNumber="1060">
+<volumeTitle jopScore="0.14648125" pageId="1" pageNumber="1060">Deep morphology: Toward a renaissance of morphology in plant systematics</volumeTitle>
+</emphasis>
+. 
+<journalOrPublisher box="[1477,1704,1707,1738]" jopScore="1.0" pageId="1" pageNumber="1060">Ruggell: Gantner</journalOrPublisher>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Barbosa, A. C. F. &amp; Pace, M. R. &amp; Witovsk, L. &amp; Angyalossy, V." journalOrPublisher="I. A. W. A. J" pageId="1" pageNumber="1060" pagination="373 - 383" part="31" refId="ref2440" title="A new method to obtain good anatomical slides ofheterogeneous plant parts" type="book chapter" year="2010">
+<emphasis bold="true" box="[1163,2018,1747,1777]" pageId="1" pageNumber="1060">
+<author box="[1163,1390,1747,1777]" case="TC" fns="I" in="A. C. F." ins="D" ln="Barbosa" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Barbosa, A. C. F.</author>
+, 
+<author box="[1413,1570,1747,1777]" case="TC" fns="I" in="M.R." ins="D" ln="Pace" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Pace, M.R.</author>
+, 
+<author box="[1591,1759,1747,1777]" case="TC" fns="I" in="L." ins="D" ln="Witovsk" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Witovsk, L.</author>
+&amp; 
+<author box="[1810,2018,1747,1777]" case="TC" fns="I" in="V." ins="D" ln="Angyalossy" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Angyalossy, V.</author>
+</emphasis>
+<year box="[2031,2093,1747,1777]" pageId="1" pageNumber="1060">2010</year>
+. 
+<title pageId="1" pageNumber="1060">A new method to obtain good anatomical slides ofheterogeneous plant parts</title>
+. 
+<journalOrPublisher box="[1384,1544,1823,1854]" pageId="1" pageNumber="1060">
+<emphasis box="[1384,1544,1823,1854]" italics="true" pageId="1" pageNumber="1060">I. A. W. A. J</emphasis>
+</journalOrPublisher>
+. 
+<part box="[1560,1585,1823,1854]" pageId="1" pageNumber="1060">31</part>
+: 
+<pagination box="[1607,1717,1823,1854]" pageId="1" pageNumber="1060" type="pagination">373 - 383</pagination>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Bukatsch, F." journalOrPublisher="Mikrokosmos" pageId="1" pageNumber="1060" pagination="255" part="61" refId="ref2495" title="Bemerkungen zur Doppelfarbung Astrablau-Safranin" type="journal volume" year="1972">
+<emphasis bold="true" box="[1163,1348,1863,1894]" pageId="1" pageNumber="1060">
+<author box="[1163,1348,1863,1894]" case="TC" fns="I" in="F." ins="D" ln="Bukatsch" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Bukatsch, F.</author>
+</emphasis>
+<year box="[1371,1431,1863,1894]" pageId="1" pageNumber="1060">1972</year>
+. 
+<title pageId="1" pageNumber="1060">Bemerkungen zur Doppelfarbung Astrablau-Safranin</title>
+. 
+<journalOrPublisher box="[1358,1541,1901,1932]" pageId="1" pageNumber="1060">
+<emphasis box="[1358,1541,1901,1932]" italics="true" pageId="1" pageNumber="1060">Mikrokosmos</emphasis>
+</journalOrPublisher>
+<part box="[1552,1578,1901,1932]" pageId="1" pageNumber="1060" type="volume">61</part>
+: 
+<pagination box="[1599,1643,1901,1932]" pageId="1" pageNumber="1060">255</pagination>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Burger, W. &amp; Gentry, A. H." editor="Burger, W." journalOrPublisher="Fieldiana, Botany, n. s., 41. Chicago: Field Museum ofNatural History" pageId="1" pageNumber="1060" pagination="77 - 162" publicationUrl="http://dx.doi.org/10.5962/bhl.title.2594" refId="ref2511" title="Bignoniaceae." type="book" volumeTitle="Flora Costaricensis, fam" year="2000">
+<emphasis bold="true" box="[1163,1530,1942,1972]" pageId="1" pageNumber="1060">
+<author box="[1163,1309,1942,1972]" case="TC" fns="I" in="W ." ins="D" ln="Burger" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Burger, W.</author>
+&amp; 
+<author box="[1353,1530,1942,1972]" case="TC" fns="I" in="A. H." ins="D" ln="Gentry" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Gentry, A. H.</author>
+</emphasis>
+<year box="[1538,1604,1942,1972]" pageId="1" pageNumber="1060">2000</year>
+. 
+<title box="[1620,1805,1942,1972]" pageId="1" pageNumber="1060">Bignoniaceae.</title>
+Pp: 
+<quantity box="[1863,1987,1942,1972]" metricMagnitude="0" metricUnit="m" metricValue="3.0353" metricValueMax="4.1148" metricValueMin="1.9558" pageId="1" pageNumber="1060" unit="in" value="119.5" valueMax="162.0" valueMin="77.0">
+<pagination box="[1863,1955,1942,1972]" pageId="1" pageNumber="1060">77 - 162</pagination>
+in
+</quantity>
+: 
+<editor case="TC" fns="I" in="W." ins="D" ln="Burger" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Burger, W.</editor>
+(ed.). 
+<volumeTitle box="[1341,1665,1979,2010]" jopScore="0.25227058" pageId="1" pageNumber="1060">
+<emphasis box="[1341,1608,1979,2010]" italics="true" pageId="1" pageNumber="1060">Flora Costaricensis,</emphasis>
+fam
+</volumeTitle>
+. 
+<pagination box="[1687,1792,1979,2010]" pageId="1" pageNumber="1060">193 - 197</pagination>
+. 
+<journalOrPublisher pageId="1" pageNumber="1060">Fieldiana, Botany, n.s., 41. Chicago: Field Museum ofNatural History</journalOrPublisher>
+. 
+<DOI box="[1228,1743,2057,2088]" pageId="1" pageNumber="1060">http: //dx. doi. org/ 10.5962/bhl. title. 2594</DOI>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Carlquist, S." journalOrPublisher="Springer" pageId="1" pageNumber="1060" part="2" publicationUrl="http://dx.doi.org/10.1007/978-3-662-04578-7" refId="ref2585" title="Comparativewoodanatomy" type="journal volume" year="2001">
+<emphasis bold="true" box="[1162,1335,2094,2128]" pageId="1" pageNumber="1060">
+<author box="[1162,1335,2094,2128]" case="TC" fns="I" in="S." ins="D" ln="Carlquist" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Carlquist, S.</author>
+</emphasis>
+<year box="[1342,1408,2094,2128]" pageId="1" pageNumber="1060">2001</year>
+. 
+<emphasis box="[1421,1797,2094,2128]" italics="true" pageId="1" pageNumber="1060">
+<title box="[1421,1792,2094,2128]" jopScore="0.064171754" pageId="1" pageNumber="1060">Comparativewoodanatomy</title>
+,
+</emphasis>
+ed. 
+<part box="[1851,1870,2094,2128]" pageId="1" pageNumber="1060" type="volume">2</part>
+, Berlin: 
+<journalOrPublisher box="[1982,2091,2094,2128]" pageId="1" pageNumber="1060">Springer</journalOrPublisher>
+. 
+<DOI box="[1228,1819,2135,2166]" pageId="1" pageNumber="1060">http: //dx.doi.org/ 10.1007 /978-3- 662- 04578-7</DOI>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Cubas, P. &amp; Vincent, C. &amp; Coen, E." journalOrPublisher="Nature" pageId="1" pageNumber="1060" pagination="157 - 161" part="401" publicationUrl="http://dx.doi.org/10.1038/43657" refId="ref2621" title="An epigenic mutation responsible for natural variation in flower symmetry" type="journal article" year="1999">
+<emphasis bold="true" box="[1162,1657,2174,2205]" pageId="1" pageNumber="1060">
+<author box="[1162,1300,2174,2205]" case="TC" fns="I" in="P." ins="D" ln="Cubas" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Cubas, P.</author>
+, 
+<author box="[1318,1481,2174,2205]" case="TC" fns="I" in="C." ins="D" ln="Vincent" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Vincent, C.</author>
+&amp; 
+<author box="[1536,1657,2174,2205]" case="TC" fns="I" in="E ." ins="D" ln="Coen" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Coen, E.</author>
+</emphasis>
+<year box="[1675,1734,2174,2205]" pageId="1" pageNumber="1060">1999</year>
+. 
+<title pageId="1" pageNumber="1060">An epigenic mutation responsible for natural variation in flower symmetry</title>
+. 
+<journalOrPublisher box="[1940,2034,2212,2243]" pageId="1" pageNumber="1060">
+<emphasis box="[1940,2034,2212,2243]" italics="true" pageId="1" pageNumber="1060">Nature</emphasis>
+</journalOrPublisher>
+<part box="[2046,2090,2212,2243]" pageId="1" pageNumber="1060" type="volume">401</part>
+: 
+<pagination box="[1231,1331,2251,2283]" pageId="1" pageNumber="1060" type="pagination">157 - 161</pagination>
+. 
+<DOI box="[1352,1763,2251,2283]" pageId="1" pageNumber="1060">http://dx. doi. org/ 10.1038/ 43657</DOI>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList" author="Darriba, D. &amp; Taboada, G. L. &amp; Doallo, R. &amp; Posada, D." journalOrPublisher="Nature, Meth." pageId="1" pageNumber="1060" pagination="772" part="9" publicationUrl="http://dx.doi.org/10.1038/nmeth.2109" refId="ref2667" title="jModelTest 2: More models, new heuristics and parallel computing" type="journal volume" year="2012">
+<emphasis bold="true" box="[1162,1868,2290,2321]" pageId="1" pageNumber="1060">
+<author box="[1162,1320,2290,2321]" case="TC" fns="I" in="D." ins="D" ln="Darriba" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Darriba, D.</author>
+, 
+<author box="[1337,1536,2290,2321]" case="TC" fns="I" in="G. L." ins="D" ln="Taboada" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Taboada, G. L.</author>
+<author box="[1546,1682,2290,2321]" case="TC" fns="I" in="R." ins="D" ln="Doallo" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Doallo, R.</author>
+&amp; 
+<author box="[1725,1868,2290,2321]" case="TC" fns="I" in="D." ins="D" ln="Posada" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Posada, D.</author>
+</emphasis>
+<year box="[1877,1939,2290,2321]" pageId="1" pageNumber="1060">2012</year>
+. 
+<title jopScore="0.20680593" pageId="1" pageNumber="1060">jModelTest 2: More models, new heuristics and parallel computing</title>
+. 
+<journalOrPublisher jopScore="0.5690608" pageId="1" pageNumber="1060">
+<emphasis italics="true" pageId="1" pageNumber="1060">Nature, Meth.</emphasis>
+</journalOrPublisher>
+<part box="[1313,1328,2368,2399]" pageId="1" pageNumber="1060" type="volume">9</part>
+: 
+<pagination box="[1347,1393,2368,2399]" pageId="1" pageNumber="1060">772</pagination>
+. 
+<DOI box="[1413,1903,2368,2399]" pageId="1" pageNumber="1060">http://dx. doi. org/ 10.1038/nmeth. 2109</DOI>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Dos Santos, G. M. A." journalOrPublisher="Dissertation, University of Reading, Reading, U. K" pageId="1" pageNumber="1060" refId="ref2723" title="Wood anatomy, chloroplast DNA, and flavonoids of the tribe Bignonieae (Bignoniaceae)" type="book" year="1995">
+<emphasis bold="true" box="[1162,1459,2403,2439]" pageId="1" pageNumber="1060">
+<author box="[1162,1459,2403,2439]" case="TC" fns="I" in="G. M.A." ins="D" ln="Dos Santos" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Dos Santos, G. M.A.</author>
+</emphasis>
+<year box="[1477,1541,2403,2439]" pageId="1" pageNumber="1060">1995</year>
+. 
+<title jopScore="0.064434595" pageId="1" pageNumber="1060">
+<emphasis italics="true" pageId="1" pageNumber="1060">Wood anatomy, chloroplast DNA, and flavonoids of the tribe Bignonieae (Bignoniaceae)</emphasis>
+</title>
+. 
+<journalOrPublisher jopScore="0.8792827" pageId="1" pageNumber="1060">Dissertation, University of Reading, Reading, U.K</journalOrPublisher>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Dos Santos, G. M. A. &amp; Miller, R. B." editor="Gentry, A. H." journalOrPublisher="Flora Neotropica Monograph" pageId="1" pageNumber="1060" pagination="336 - 358" part="25" refId="ref2762" title="Wood anatomy ofTecomeae. Pp" type="journal volume" volumeTitle="Bignoniaceae, Part II (Tribe Tecomeae)" year="1992">
+<emphasis bold="true" box="[1162,1638,2524,2554]" pageId="1" pageNumber="1060">
+<author box="[1162,1432,2524,2554]" case="TC" fns="I" in="G. M. A." ins="D" ln="Dos Santos" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Dos Santos, G. M. A.</author>
+&amp; 
+<author box="[1476,1638,2524,2554]" case="TC" fns="I" in="R. B." ins="D" ln="Miller" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Miller, R. B.</author>
+</emphasis>
+<year box="[1650,1709,2524,2554]" pageId="1" pageNumber="1060">1992</year>
+. 
+<title jopScore="0.03662883" pageId="1" pageNumber="1060">Wood anatomy ofTecomeae. Pp</title>
+. 
+<quantity box="[1282,1429,2562,2593]" metricMagnitude="0" metricUnit="m" metricValue="8.8138" metricValueMax="9.0932" metricValueMin="8.5344" pageId="1" pageNumber="1060" unit="in" value="347.0" valueMax="358.0" valueMin="336.0">
+<pagination box="[1282,1392,2562,2593]" pageId="1" pageNumber="1060">336 - 358</pagination>
+in
+</quantity>
+: 
+<editor box="[1451,1624,2562,2593]" case="TC" fns="I" in="A.H." ins="D" ln="Gentry" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Gentry, A.H.</editor>
+(ed.), 
+<emphasis italics="true" pageId="1" pageNumber="1060">
+<volumeTitle jopScore="0.022676837" pageId="1" pageNumber="1060">Bignoniaceae, Part II (Tribe Tecomeae)</volumeTitle>
+</emphasis>
+. 
+<journalOrPublisher box="[1390,1784,2602,2632]" jopScore="0.44749793" pageId="1" pageNumber="1060">Flora Neotropica Monograph</journalOrPublisher>
+<part box="[1795,1830,2602,2632]" pageId="1" pageNumber="1060" type="volume">25</part>
+(
+<part box="[1840,1853,2602,2632]" pageId="1" pageNumber="1060" type="issue">2</part>
+). New York: New York Botanical Garden.
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Dugand, A." journalOrPublisher="Caldasia" pageId="1" pageNumber="1060" pagination="29 - 35" part="1" refId="ref2827" title="Dos nuevas Bignoniaceas del valle del Magdalena" type="journal article" year="1942">
+<emphasis bold="true" box="[1162,1322,2679,2710]" pageId="1" pageNumber="1060">
+<author box="[1162,1322,2679,2710]" case="TC" fns="I" in="A." ins="D" ln="Dugand" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Dugand, A.</author>
+</emphasis>
+<year box="[1338,1397,2679,2710]" pageId="1" pageNumber="1060">1942</year>
+. 
+<title box="[1417,2092,2679,2710]" pageId="1" pageNumber="1060">Dos nuevas Bignoniaceas del valle del Magdalena</title>
+. 
+<journalOrPublisher box="[1228,1349,2718,2748]" pageId="1" pageNumber="1060">
+<emphasis box="[1228,1349,2718,2748]" italics="true" pageId="1" pageNumber="1060">Caldasia</emphasis>
+</journalOrPublisher>
+<part box="[1360,1369,2718,2748]" pageId="1" pageNumber="1060" type="volume">1</part>
+: 
+<pagination box="[1390,1468,2718,2748]" pageId="1" pageNumber="1060" type="pagination">29 - 35</pagination>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[1161,2105,1230,2866]" pageId="1" pageNumber="1060">
+<bibRef _evidence="authorList|year" author="Edgar, R. C." journalOrPublisher="Nucl. Acids Res." pageId="1" pageNumber="1060" pagination="1792 - 1797" part="32" publicationUrl="http://dx.doi.org/10.1093/nar/gkh340" refId="ref2848" title="MUSCLE: Multiple sequence alignment with high accuracy and high throughput" type="journal article" year="2004">
+<emphasis bold="true" box="[1163,1328,2757,2788]" pageId="1" pageNumber="1060">
+<author box="[1163,1328,2757,2788]" case="TC" fns="I" in="R.C." ins="D" ln="Edgar" lnc="TC" npo="LnFn" pageId="1" pageNumber="1060">Edgar, R.C.</author>
+</emphasis>
+<year box="[1339,1405,2757,2788]" pageId="1" pageNumber="1060">2004</year>
+. 
+<title jopScore="0.014956812" pageId="1" pageNumber="1060">MUSCLE: Multiple sequence alignment with high accuracy and high throughput</title>
+. 
+<journalOrPublisher box="[1652,1863,2796,2827]" jopScore="0.52307695" pageId="1" pageNumber="1060">
+<emphasis box="[1652,1863,2796,2827]" italics="true" pageId="1" pageNumber="1060">Nucl. Acids Res.</emphasis>
+</journalOrPublisher>
+<part box="[1876,1905,2796,2827]" pageId="1" pageNumber="1060" type="volume">32</part>
+: 
+<pagination box="[1928,2065,2796,2827]" pageId="1" pageNumber="1060" type="pagination">1792 - 1797</pagination>
+. 
+<DOI box="[1228,2071,2833,2866]" pageId="1" pageNumber="1060">http: //dx.doi. org/1 0.1093/ nar/ gkh340</DOI>
+</bibRef>
+</paragraph>
+</subSection>
+</document>

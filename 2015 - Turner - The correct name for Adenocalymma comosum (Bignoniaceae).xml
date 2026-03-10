@@ -1,0 +1,425 @@
+<document IM.bibliography_requiresApprovalFor="$userName" IM.metadata_requiresApprovalFor="$userName" IM.taxonomicNames_requiresApprovalFor="$userName" IM.treatments_requiresApprovalFor="$userName" docAuthor="Turner, Ian" docDate="2015" docId="AE576B2E3F21FFDBFFE3BA35FFDDE636" docName="2015 - Turner - The correct name for Adenocalymma comosum (Bignoniaceae).pdf.imf" docOrigin="Phytotaxa 222 (2)" docTitle="The correct name for Adenocalymma comosum (Bignoniaceae)" lastPageNumber="168" mods:ID="10.11646/phytotaxa" mods:ID-DOI="10.11646/phytotaxa" mods:ID-ISSN="1179-3163" mods:author="Turner, Ian" mods:issue="2" mods:journal="Phytotaxa" mods:pagination="167-168" mods:pubDate="2015-08-14" mods:title="The correct name for Adenocalymma comosum (Bignoniaceae)" mods:type="journal article" mods:volume="222" mods:year="2015" pageNumber="167">
+<paragraph blockId="0.[212,859,247,386]" box="[212,527,247,300]" pageId="0" pageNumber="167">
+<emphasis bold="true" box="[212,445,247,300]" italics="true" pageId="0" pageNumber="167">
+<docJournal box="[212,445,247,300]" pageId="0" pageNumber="167">Phytotaxa</docJournal>
+</emphasis>
+<docVolume box="[450,527,247,300]" pageId="0" pageNumber="167">222</docVolume>
+</paragraph>
+<paragraph blockId="0.[212,859,247,386]" box="[615,622,247,300]" pageId="0" pageNumber="167">:</paragraph>
+<paragraph blockId="0.[212,859,247,386]" box="[751,855,247,300]" pageId="0" pageNumber="167">168</paragraph>
+<paragraph blockId="0.[212,859,247,386]" box="[406,859,351,386]" pageId="0" pageNumber="167">
+©
+<docYear box="[448,523,351,386]" pageId="0" pageNumber="167">2015</docYear>
+MagnoliaPress
+</paragraph>
+<paragraph blockId="0.[944,1608,303,390]" box="[944,1608,303,390]" pageId="0" pageNumber="167">
+<heading bold="true" box="[944,1608,303,390]" fontSize="19" level="0" pageId="0" pageNumber="167" reason="0">
+<emphasis bold="true" box="[944,1608,303,390]" pageId="0" pageNumber="167">Correspondence</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="0.[940,1629,431,466]" box="[940,1629,431,466]" pageId="0" pageNumber="167">
+http://dx.doi.Org/
+<docID-DOI box="[1190,1491,431,466]" pageId="0" pageNumber="167">10.11646/phytotaxa</docID-DOI>
+. 222.2.13
+</paragraph>
+<paragraph blockId="0.[1719,2266,247,385]" pageId="0" pageNumber="167">
+ISSN1179-3155(print edition) 
+<emphasis bold="true" box="[1720,2261,321,354]" pageId="0" pageNumber="167">PHYTOTAXA</emphasis>
+ISSN 
+<docID-ISSN box="[1814,1984,355,385]" pageId="0" pageNumber="167">1179-3163</docID-ISSN>
+(online edition)
+</paragraph>
+<paragraph blockId="0.[215,1755,531,585]" box="[215,1755,531,585]" pageId="0" pageNumber="167">
+<heading bold="true" box="[215,1755,531,585]" fontSize="12" level="0" pageId="0" pageNumber="167" reason="0">
+<emphasis bold="true" box="[215,1755,531,585]" pageId="0" pageNumber="167">
+<docTitle box="[215,1755,531,585]" pageId="0" pageNumber="167">
+The correct name for 
+<taxonomicName _evidence="catalogs" _step="species1" box="[751,1371,531,585]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosum">
+<emphasis bold="true" box="[751,1371,531,585]" italics="true" pageId="0" pageNumber="167">Adenocalymma comosum</emphasis>
+</taxonomicName>
+(
+<taxonomicName _evidence="catalogs" _step="family" box="[1408,1736,531,585]" class="Magnoliopsida" family="Bignoniaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="family">Bignoniaceae</taxonomicName>
+)
+</docTitle>
+</emphasis>
+</heading>
+</paragraph>
+<paragraph blockId="0.[211,1308,655,784]" box="[215,474,655,693]" pageId="0" pageNumber="167">I.M. TURNER</paragraph>
+<paragraph blockId="0.[211,1308,655,784]" box="[211,1308,702,737]" pageId="0" pageNumber="167">
+<emphasis bold="true" box="[211,1308,702,737]" italics="true" pageId="0" pageNumber="167">Research Associate, Royal Botanic Gardens Kew, Richmond, Sumy, UK.</emphasis>
+</paragraph>
+<paragraph blockId="0.[211,1308,655,784]" box="[211,725,748,783]" pageId="0" pageNumber="167">
+<emphasis bold="true" box="[211,725,748,783]" italics="true" pageId="0" pageNumber="167">Email: turner187 @btinternet.com</emphasis>
+</paragraph>
+<subSection _generate="added" pageId="0" pageNumber="167" type="introduction">
+<paragraph blockId="0.[210,2272,914,2024]" pageId="0" pageNumber="167">
+A large, golden-flowered, bignoniaceous liana native to Brazil and sometimes grown as a tropical ornamental is generally known as 
+<taxonomicName _authorityPlausibility="0.77905405" _evidence="catalogs" _step="species1" authority="(Cham.) DC." authorityName="DC." baseAuthorityName="Cham." box="[565,1251,970,1009]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosum">
+<emphasis box="[565,1013,970,1009]" italics="true" pageId="0" pageNumber="167">Adenocalymma comosum</emphasis>
+(Cham.) DC.
+</taxonomicName>
+in 
+<bibRefCitation author="Candolle, de A." box="[1315,1688,970,1009]" journalOrPublisher="Fortin, Masson et sociorum" pageId="0" pageNumber="167" part="Volume 9" refId="ref680" refString="Candolle, de A. (1845) Prodromus systematis naturalis regni vegetabilis. Volume 9. Fortin, Masson et sociorum, Paris, 573 pp." title="Prodromus systematis naturalis regni vegetabilis" type="book" year="1845">Candolle (1845: 201)</bibRefCitation>
+. The name is based on 
+<taxonomicName _authorityPlausibility="0.84569824" _evidence="catalogs" _step="species1" authority="Chamisso (1833: 691)" authorityName="Chamisso" authorityPageNumber="691" authorityYear="1833" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis italics="true" pageId="0" pageNumber="167">Bignonia comosa</emphasis>
+<bibRefCitation author="Chamisso, A. de" box="[358,740,1026,1065]" journalOrPublisher="Linnaea" pageId="0" pageNumber="167" pagination="689 - 723" part="7" refId="ref708" refString="Chamisso, A. de (1833) De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae. Linnaea 7 (6): 689 - 723." title="De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae" type="journal article" year="1833">Chamisso (1833: 691)</bibRefCitation>
+</taxonomicName>
+. This is homonymous with 
+<taxonomicName _authorityPlausibility="0.99870783" _evidence="catalogs" _step="species1" authority="Roxburgh (1832: 103)" authorityName="Roxburgh" authorityPageNumber="103" authorityYear="1832" box="[1222,1922,1026,1065]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis box="[1222,1526,1026,1065]" italics="true" pageId="0" pageNumber="167">Bignonia comosa</emphasis>
+<bibRefCitation author="Roxburgh, W." bookContentInfo="875 pp." box="[1537,1922,1026,1065]" journalOrPublisher="W. Thacker &amp; Co., Calcutta" pageId="0" pageNumber="167" part="Volume 3" refId="ref787" refString="Roxburgh, W. (1832) Flora indica. Volume 3. W. Thacker &amp; Co., Calcutta, 875 pp." title="Flora indica" type="book" year="1832">Roxburgh (1832: 103)</bibRefCitation>
+</taxonomicName>
+. William Roxburgh first published this binomial in the 
+<emphasis box="[859,1209,1082,1122]" italics="true" pageId="0" pageNumber="167">Hortus Bengalensis</emphasis>
+(
+<bibRefCitation author="Roxburgh, W." bookContentInfo="104 pp." box="[1243,1522,1082,1122]" journalOrPublisher="Mission Press, Serampore" pageId="0" pageNumber="167" refId="ref769" refString="Roxburgh, W. (1814) Hortus bengalensis. Mission Press, Serampore, 104 pp." title="Hortus bengalensis" type="book" year="1814">Roxburgh 1814</bibRefCitation>
+) for a species introduced to the Calcutta Botanic Garden, India, from the Moluccas. Here, the name is a nomen nudum as there was no description included or reference made to a previously published description. Roxburgh's brief description of the species was published posthumously in the third volume of 
+<emphasis box="[881,1107,1250,1290]" italics="true" pageId="0" pageNumber="167">Flora Indica</emphasis>
+(
+<bibRefCitation author="Roxburgh, W." bookContentInfo="875 pp." box="[1138,1418,1250,1290]" journalOrPublisher="W. Thacker &amp; Co., Calcutta" pageId="0" pageNumber="167" part="Volume 3" refId="ref787" refString="Roxburgh, W. (1832) Flora indica. Volume 3. W. Thacker &amp; Co., Calcutta, 875 pp." title="Flora indica" type="book" year="1832">Roxburgh 1832</bibRefCitation>
+). This appeared in late 1832 (
+<bibRefCitation author="Stafleu, F. A. &amp; Cowan, R. S." bookContentInfo="1214 pp." journalOrPublisher="Bohn, Holtema and Scheltema, Utrecht" pageId="0" pageNumber="167" part="Volume iv: P-Sak" refId="ref812" refString="Stafleu, F. A. &amp; Cowan, R. S. (1983) Taxonomic literature. Volume iv: P-Sak. Bohn, Holtema and Scheltema, Utrecht, 1214 pp." title="Taxonomic literature." type="book" year="1983">Stafleu &amp; Cowan 1983: 957</bibRefCitation>
+). Roxburgh's plant was actually 
+<taxonomicName _authorityPlausibility="0.582347" _evidence="catalogs" _step="species1" authority="Blume (1826: 810)" authorityName="Blume" authorityPageNumber="810" authorityYear="1826" box="[974,1809,1307,1348]" class="Magnoliopsida" family="Lamiaceae" genus="Clerodendrum" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="lanuginosum">
+<emphasis box="[974,1461,1307,1348]" italics="true" pageId="0" pageNumber="167">Clerodendrum lanuginosum</emphasis>
+<bibRefCitation author="Blume, C. L." box="[1476,1809,1307,1348]" journalOrPublisher="Lands Drukkerij, Batavia" pageId="0" pageNumber="167" pagination="731 - 850" refId="ref649" refString="Blume, C. L. (1826) Bijdragen tot de flora van Nederlandsch Indie (14). Lands Drukkerij, Batavia, pp. 731 - 850." title="Bijdragen tot de flora van Nederlandsch Indie" type="book chapter" year="1826">Blume (1826: 810)</bibRefCitation>
+</taxonomicName>
+(
+<taxonomicName _evidence="catalogs" _step="family" box="[1838,2024,1307,1348]" class="Magnoliopsida" family="Lamiaceae" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="family">Lamiaceae</taxonomicName>
+) (
+<bibRefCitation author="van Steenis, C. G. G. J." journalOrPublisher="Blumea" pageId="0" pageNumber="167" pagination="145 - 155" part="15" refId="ref960" refString="van Steenis, C. G. G. J. (1967) Miscellaneous botanical notes. XVIII. Blumea 15: 145 - 155." title="Miscellaneous botanical notes. XVIII." type="journal article" year="1967">van Steenis 1967</bibRefCitation>
+).
+</paragraph>
+<paragraph blockId="0.[210,2272,914,2024]" pageId="0" pageNumber="167">
+Adelbert von Chamisso (as Adelberto de Chamisso) described his 
+<taxonomicName _evidence="catalogs" _step="species1" authorityName="Roxburgh" authorityYear="1832" box="[1468,1775,1419,1460]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis box="[1468,1775,1419,1460]" italics="true" pageId="0" pageNumber="167">Bignonia comosa</emphasis>
+</taxonomicName>
+in the third installment of a paper published in volume 7 part 6 of the journal 
+<emphasis box="[1090,1241,1475,1517]" italics="true" pageId="0" pageNumber="167">Linnaea.</emphasis>
+Reasonably accurate dates of publication of most parts of this journal are available (
+<bibRefCitation author="Stafleu, F. A. &amp; Cowan, R. S." bookContentInfo="1066 pp." box="[685,1278,1532,1574]" journalOrPublisher="Bohn, Holtema and Scheltema, Utrecht" pageId="0" pageNumber="167" part="Volume V: Sal-Ste" refId="ref863" refString="Stafleu, F. A. &amp; Cowan, R. S. (1985) Taxonomic literature. Volume V: Sal-Ste. Bohn, Holtema and Scheltema, Utrecht, 1066 pp." title="Taxonomic literature." type="book" year="1985">Stafleu &amp; Cowan 1985: 193-200</bibRefCitation>
+). The part including the relevant section of Chamisso's paper was published in March-April 1833. This is clearly later than the publication 
+<taxonomicName _authorityPlausibility="0.9991781" _evidence="catalogs" _step="species1" authority="Roxb." authorityName="Roxburgh" authorityYear="1832" box="[1699,2119,1587,1630]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis box="[1699,2002,1587,1630]" italics="true" pageId="0" pageNumber="167">Bignonia comosa</emphasis>
+Roxb.
+</taxonomicName>
+, making 
+<taxonomicName _authorityPlausibility="0.5584066" _evidence="catalog+fontStyle" _step="styledSpecies" authority="Cham" authorityName="Chamisso" authorityYear="1833" box="[212,520,1644,1686]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis box="[212,401,1644,1686]" italics="true" pageId="0" pageNumber="167">B. comosa</emphasis>
+Cham
+</taxonomicName>
+, a later homonym and therefore illegitimate. The combination in 
+<taxonomicName _evidence="catalogs" _step="genera" box="[1723,1995,1644,1686]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="genus">
+<emphasis box="[1723,1995,1644,1686]" italics="true" pageId="0" pageNumber="167">Adenocalymma</emphasis>
+</taxonomicName>
+for 
+<taxonomicName _authorityPlausibility="0.5584066" _evidence="catalog+fontStyle" _step="styledSpecies" authority="Cham." authorityName="Chamisso" authorityYear="1833" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis box="[2079,2268,1644,1686]" italics="true" pageId="0" pageNumber="167">B. comosa</emphasis>
+Cham.
+</taxonomicName>
+provided by Augustin de Candolle can therefore be considered an avowed substitute for the illegitimate name. However, following the synonymy presented by 
+<bibRefCitation author="Udulutsch, R. &amp; Assis, M. A. &amp; Dias, P." box="[1093,1512,1757,1799]" journalOrPublisher="Turkish Journal ofBotany" pageId="0" pageNumber="167" pagination="630 - 643" part="37" publicationUrl="http://dx.doi.org/10.3906/bot-1207-55" refId="ref898" refString="Udulutsch, R., Assis, M. A. &amp; Dias, P. (2013) Taxonomic update of Adenocalymma (Bignoniaceae): emendations, new synonyms, typifications, and status change. Turkish Journal ofBotany 37: 630 - 643. http: // dx. doi. org / 10.3906 / bot- 1207 - 55" title="Taxonomic update of Adenocalymma (Bignoniaceae): emendations, new synonyms, typifications, and status change" type="journal article" year="2013">
+Udulutsch 
+<emphasis box="[1290,1377,1757,1799]" italics="true" pageId="0" pageNumber="167">et al.</emphasis>
+(2013)
+</bibRefCitation>
+there is a synonym that has priority over 
+<taxonomicName _authorityPlausibility="0.9997015" _evidence="catalogs" _step="species1" authority="DC." authorityName="DC." box="[210,751,1813,1855]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosum">
+<emphasis box="[210,663,1813,1855]" italics="true" pageId="0" pageNumber="167">Adenocalymma comosum</emphasis>
+DC.
+</taxonomicName>
+in 
+<bibRefCitation author="Candolle, de A." box="[827,1211,1813,1855]" journalOrPublisher="Fortin, Masson et sociorum" pageId="0" pageNumber="167" part="Volume 9" refId="ref680" refString="Candolle, de A. (1845) Prodromus systematis naturalis regni vegetabilis. Volume 9. Fortin, Masson et sociorum, Paris, 573 pp." title="Prodromus systematis naturalis regni vegetabilis" type="book" year="1845">Candolle (1845: 201)</bibRefCitation>
+. This is 
+<taxonomicName _authorityPlausibility="0.84569824" _evidence="catalogs" _step="species1" authority="Chamisso (1833: 693 - 695)" authorityName="Chamisso" authorityPageNumber="693 - 695" authorityYear="1833" box="[1383,2255,1813,1855]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="acutissima">
+<emphasis box="[1383,1749,1813,1855]" italics="true" pageId="0" pageNumber="167">Bignonia acutissima</emphasis>
+<bibRefCitation author="Chamisso, A. de" box="[1769,2255,1813,1855]" journalOrPublisher="Linnaea" pageId="0" pageNumber="167" pagination="689 - 723" part="7" refId="ref708" refString="Chamisso, A. de (1833) De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae. Linnaea 7 (6): 689 - 723." title="De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae" type="journal article" year="1833">Chamisso (1833: 693-695)</bibRefCitation>
+</taxonomicName>
+, which already has a combination in 
+<emphasis box="[861,1142,1869,1911]" italics="true" pageId="0" pageNumber="167">
+<taxonomicName _evidence="catalogs" _step="genera" box="[861,1134,1869,1911]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="genus">Adenocalymma</taxonomicName>
+.
+</emphasis>
+Therefore the correct name for 
+<taxonomicName _evidence="catalogs" _step="species1" box="[1721,2170,1869,1911]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosum">
+<emphasis box="[1721,2170,1869,1911]" italics="true" pageId="0" pageNumber="167">Adenocalymma comosum</emphasis>
+</taxonomicName>
+is 
+<taxonomicName _authorityPlausibility="0.7787442" _evidence="catalog+fontStyle" _step="styledSpecies" authority="(Cham.) Miers (1861: 395)" authorityName="Miers" authorityPageNumber="395" authorityYear="1861" baseAuthorityName="Cham." class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="acutissimum">
+<emphasis italics="true" pageId="0" pageNumber="167">A. acutissimum</emphasis>
+(Cham.) 
+<bibRefCitation author="Miers, J." box="[606,926,1925,1967]" journalOrPublisher="Annals and Magazine of Natural History" pageId="0" pageNumber="167" pagination="386 - 396" part="ser. 3" refId="ref741" refString="Miers, J. (1861) Observations on the Bignoniaceae. Annals and Magazine of Natural History, ser. 3 7: 386 - 396." title="Observations on the Bignoniaceae" type="journal article" year="1861">Miers (1861: 395)</bibRefCitation>
+</taxonomicName>
+. A proposal to conserve 
+<taxonomicName _authorityPlausibility="0.5584066" _evidence="catalogs" _step="species1" authority="Cham." authorityName="Chamisso" authorityYear="1833" box="[1373,1809,1925,1967]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis box="[1373,1682,1925,1967]" italics="true" pageId="0" pageNumber="167">Bignonia comosa</emphasis>
+Cham.
+</taxonomicName>
+against 
+<taxonomicName _authorityPlausibility="0.9991781" _evidence="catalog+fontStyle" _step="styledSpecies" authority="Roxb." authorityName="Roxburgh" authorityYear="1832" box="[1963,2265,1925,1967]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis box="[1963,2148,1925,1967]" italics="true" pageId="0" pageNumber="167">B. comosa</emphasis>
+Roxb.
+</taxonomicName>
+could be made by anyone wanting to maintain the current use of the name 
+<emphasis box="[1514,1930,1982,2024]" italics="true" pageId="0" pageNumber="167">
+<taxonomicName _evidence="species+fontStyle" _step="recombinedSpecies" box="[1514,1919,1982,2024]" class="Magnoliopsida" family="Lamiaceae" genus="Adenolymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosum">Adenolymma comosum</taxonomicName>
+.
+</emphasis>
+</paragraph>
+<paragraph blockId="0.[214,2267,2154,2527]" pageId="0" pageNumber="167">
+<taxonomicName _authorityPlausibility="0.7787442" _evidence="catalogs" _step="species1" authority="(Cham.) Miers (1861: 395)" authorityName="Miers" authorityPageNumber="395" authorityYear="1861" baseAuthorityName="Cham." box="[214,1104,2154,2190]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="acutissimum">
+<emphasis bold="true" box="[214,674,2154,2190]" pageId="0" pageNumber="167">Adenocalymma acutissimum</emphasis>
+(Cham.) 
+<bibRefCitation author="Miers, J." box="[824,1104,2154,2190]" journalOrPublisher="Annals and Magazine of Natural History" pageId="0" pageNumber="167" pagination="386 - 396" part="ser. 3" refId="ref741" refString="Miers, J. (1861) Observations on the Bignoniaceae. Annals and Magazine of Natural History, ser. 3 7: 386 - 396." title="Observations on the Bignoniaceae" type="journal article" year="1861">Miers (1861: 395)</bibRefCitation>
+</taxonomicName>
+. Basionym:-
+<taxonomicName _authorityPlausibility="0.84569824" _evidence="catalogs" _step="species1" authority="Chamisso (1833: 691)" authorityName="Chamisso" authorityPageNumber="691" authorityYear="1833" box="[1321,1980,2154,2190]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="acutissima">
+<emphasis bold="true" box="[1321,1630,2154,2190]" italics="true" pageId="0" pageNumber="167">Bignonia acutissima</emphasis>
+<bibRefCitation author="Chamisso, A. de" box="[1644,1980,2154,2190]" journalOrPublisher="Linnaea" pageId="0" pageNumber="167" pagination="689 - 723" part="7" refId="ref708" refString="Chamisso, A. de (1833) De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae. Linnaea 7 (6): 689 - 723." title="De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae" type="journal article" year="1833">Chamisso (1833: 691)</bibRefCitation>
+</taxonomicName>
+. Type:-BRAZIL. Sao Paulo, Santo Andre, Alto da Serra de Paranapiacaba Biological Reserve, 5 June 1990, 
+<emphasis bold="true" box="[1727,1886,2210,2246]" italics="true" pageId="0" pageNumber="167">Chiea 590</emphasis>
+(neotype, designated by 
+<bibRefCitation author="Udulutsch, R. &amp; Assis, M. A. &amp; Dias, P." box="[296,724,2267,2302]" journalOrPublisher="Turkish Journal ofBotany" pageId="0" pageNumber="167" pagination="630 - 643" part="37" publicationUrl="http://dx.doi.org/10.3906/bot-1207-55" refId="ref898" refString="Udulutsch, R., Assis, M. A. &amp; Dias, P. (2013) Taxonomic update of Adenocalymma (Bignoniaceae): emendations, new synonyms, typifications, and status change. Turkish Journal ofBotany 37: 630 - 643. http: // dx. doi. org / 10.3906 / bot- 1207 - 55" title="Taxonomic update of Adenocalymma (Bignoniaceae): emendations, new synonyms, typifications, and status change" type="journal article" year="2013">
+Udulutsch 
+<emphasis bold="true" box="[460,534,2267,2302]" italics="true" pageId="0" pageNumber="167">et al.</emphasis>
+(2013: 632)
+</bibRefCitation>
+, SP).
+</paragraph>
+<paragraph blockId="0.[214,2267,2154,2527]" pageId="0" pageNumber="167">
+<taxonomicName _authorityPlausibility="0.84569824" _evidence="catalogs" _step="species1" authority="Chamisso (1833: 693 - 695)" authorityName="Chamisso" authorityPageNumber="693 - 695" authorityYear="1833" box="[214,912,2379,2414]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis bold="true" box="[214,478,2379,2414]" italics="true" pageId="0" pageNumber="167">Bignonia comosa</emphasis>
+<bibRefCitation author="Chamisso, A. de" box="[495,912,2379,2414]" journalOrPublisher="Linnaea" pageId="0" pageNumber="167" pagination="689 - 723" part="7" refId="ref708" refString="Chamisso, A. de (1833) De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae. Linnaea 7 (6): 689 - 723." title="De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae" type="journal article" year="1833">Chamisso (1833: 693-695)</bibRefCitation>
+</taxonomicName>
+, 
+<emphasis bold="true" box="[936,1201,2379,2414]" italics="true" pageId="0" pageNumber="167">nom. illegit., non</emphasis>
+<taxonomicName _authorityPlausibility="0.99870783" _evidence="catalog+fontStyle" _step="styledSpecies" authority="Roxburgh (1832: 103)" authorityName="Roxburgh" authorityPageNumber="103" authorityYear="1832" box="[1217,1736,2379,2414]" class="Magnoliopsida" family="Bignoniaceae" genus="Bignonia" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosa">
+<emphasis bold="true" box="[1217,1377,2379,2414]" italics="true" pageId="0" pageNumber="167">B. comosa</emphasis>
+<bibRefCitation author="Roxburgh, W." bookContentInfo="875 pp." box="[1392,1736,2379,2414]" journalOrPublisher="W. Thacker &amp; Co., Calcutta" pageId="0" pageNumber="167" part="Volume 3" refId="ref787" refString="Roxburgh, W. (1832) Flora indica. Volume 3. W. Thacker &amp; Co., Calcutta, 875 pp." title="Flora indica" type="book" year="1832">Roxburgh (1832: 103)</bibRefCitation>
+</taxonomicName>
+. 
+<taxonomicName _authorityPlausibility="0.9997015" _evidence="catalogs" _step="species1" authority="DC." authorityName="DC." box="[1759,2223,2379,2414]" class="Magnoliopsida" family="Bignoniaceae" genus="Adenocalymma" kingdom="Plantae" order="Lamiales" pageId="0" pageNumber="167" phylum="Tracheophyta" rank="species" species="comosum">
+<emphasis bold="true" box="[1759,2147,2379,2414]" italics="true" pageId="0" pageNumber="167">Adenocalymma comosum</emphasis>
+DC.
+</taxonomicName>
+in 
+<bibRefCitation author="Candolle, de A." box="[298,621,2436,2471]" journalOrPublisher="Fortin, Masson et sociorum" pageId="0" pageNumber="167" part="Volume 9" refId="ref680" refString="Candolle, de A. (1845) Prodromus systematis naturalis regni vegetabilis. Volume 9. Fortin, Masson et sociorum, Paris, 573 pp." title="Prodromus systematis naturalis regni vegetabilis" type="book" year="1845">Candolle (1845: 201)</bibRefCitation>
+. Type: -BRAZIL. s.dat., 
+<emphasis bold="true" box="[1020,1180,2436,2471]" italics="true" pageId="0" pageNumber="167">Sellow s.n.</emphasis>
+(lectotype, designated by 
+<bibRefCitation author="Udulutsch, R. &amp; Assis, M. A. &amp; Dias, P." box="[1587,2024,2436,2471]" journalOrPublisher="Turkish Journal ofBotany" pageId="0" pageNumber="167" pagination="630 - 643" part="37" publicationUrl="http://dx.doi.org/10.3906/bot-1207-55" refId="ref898" refString="Udulutsch, R., Assis, M. A. &amp; Dias, P. (2013) Taxonomic update of Adenocalymma (Bignoniaceae): emendations, new synonyms, typifications, and status change. Turkish Journal ofBotany 37: 630 - 643. http: // dx. doi. org / 10.3906 / bot- 1207 - 55" title="Taxonomic update of Adenocalymma (Bignoniaceae): emendations, new synonyms, typifications, and status change" type="journal article" year="2013">
+Udulutsch 
+<emphasis bold="true" box="[1754,1829,2436,2471]" italics="true" pageId="0" pageNumber="167">et al.</emphasis>
+(2013: 632)
+</bibRefCitation>
+, K (barcode no. K000449335), isolectotype NY (barcode no. NY00313142)).
+</paragraph>
+</subSection>
+<subSection _generate="added" lastPageId="1" lastPageNumber="168" pageId="0" pageNumber="167" type="reference_group">
+<paragraph blockId="0.[214,2267,2668,3214]" box="[215,424,2668,2711]" pageId="0" pageNumber="167">
+<heading box="[215,424,2668,2711]" fontSize="10" level="0" pageId="0" pageNumber="167" reason="1">References</heading>
+</paragraph>
+<paragraph blockId="0.[214,2267,2668,3214]" box="[214,1894,2786,2821]" pageId="0" pageNumber="167">
+<bibRef _evidence="authorList|year" author="Blume, C. L." box="[214,1894,2786,2821]" journalOrPublisher="Lands Drukkerij, Batavia" pageId="0" pageNumber="167" pagination="731 - 850" refId="ref649" title="Bijdragen tot de flora van Nederlandsch Indie" type="book chapter" year="1826">
+<author box="[214,398,2786,2821]" case="TC" fns="I" in="C .L ." ins="D" ln="Blume" lnc="TC" npo="LnFn" pageId="0" pageNumber="167">Blume, C.L.</author>
+(
+<year box="[426,494,2786,2821]" pageId="0" pageNumber="167">1826</year>
+) 
+<title box="[516,1214,2786,2821]" pageId="0" pageNumber="167">
+<emphasis bold="true" box="[516,1214,2786,2821]" italics="true" pageId="0" pageNumber="167">Bijdragen tot de flora van Nederlandsch Indie</emphasis>
+</title>
+(14). 
+<journalOrPublisher box="[1301,1685,2786,2821]" pageId="0" pageNumber="167">Lands Drukkerij, Batavia</journalOrPublisher>
+, pp. 
+<pagination box="[1758,1887,2786,2821]" pageId="0" pageNumber="167" type="pagination">731 -850</pagination>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="0.[214,2267,2668,3214]" box="[214,2115,2842,2877]" pageId="0" pageNumber="167">
+<bibRef _evidence="authorList" author="Candolle, de A." box="[214,2115,2842,2877]" journalOrPublisher="Fortin, Masson et sociorum" pageId="0" pageNumber="167" part="Volume 9" refId="ref680" title="Prodromus systematis naturalis regni vegetabilis" type="book" year="1845">
+<author box="[214,445,2842,2877]" pageId="0" pageNumber="167">Candolle, de A.</author>
+<emphasis bold="true" box="[456,555,2842,2877]" italics="true" pageId="0" pageNumber="167">
+(
+<year box="[474,540,2842,2877]" pageId="0" pageNumber="167">1845</year>
+)
+</emphasis>
+<title box="[564,1297,2842,2877]" pageId="0" pageNumber="167">
+<emphasis bold="true" box="[564,1297,2842,2877]" italics="true" pageId="0" pageNumber="167">Prodromus systematis naturalis regni vegetabilis</emphasis>
+</title>
+. 
+<part box="[1317,1458,2842,2877]" pageId="0" pageNumber="167">Volume 9</part>
+. 
+<journalOrPublisher box="[1479,1896,2842,2877]" pageId="0" pageNumber="167">Fortin, Masson et sociorum</journalOrPublisher>
+, Paris, 573 pp.
+</bibRef>
+</paragraph>
+<paragraph blockId="0.[214,2267,2668,3214]" pageId="0" pageNumber="167">
+<bibRef _evidence="authorList|year" author="Chamisso, A. de" journalOrPublisher="Linnaea" pageId="0" pageNumber="167" pagination="689 - 723" part="7" refId="ref708" title="De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae" type="journal article" year="1833">
+<author box="[214,454,2898,2933]" case="TC" fns="I" in="A ." ins="D" ln="Chamisso" lnc="TC" npo="LnFn" pageId="0" pageNumber="167" tsw="true">Chamisso, A. de</author>
+(
+<year box="[480,553,2898,2933]" pageId="0" pageNumber="167">1833</year>
+) 
+<title box="[569,2127,2898,2933]" jopScore="0.21189365" pageId="0" pageNumber="167">De plantis in Expeditione Romanzoffiana et in herbariis regiis observatis disserere pergitur. Bignoniaceae</title>
+. 
+<journalOrPublisher box="[2143,2267,2898,2933]" jopScore="2.0" pageId="0" pageNumber="167">
+<emphasis bold="true" box="[2143,2267,2898,2933]" italics="true" pageId="0" pageNumber="167">Linnaea</emphasis>
+</journalOrPublisher>
+<part box="[298,314,2955,2989]" pageId="0" pageNumber="167" type="volume">7</part>
+(
+<part box="[338,354,2955,2989]" pageId="0" pageNumber="167" type="issue">6</part>
+): 
+<pagination box="[389,516,2955,2989]" pageId="0" pageNumber="167" type="pagination">689 -723</pagination>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="0.[214,2267,2668,3214]" box="[214,1890,3011,3046]" pageId="0" pageNumber="167">
+<bibRef _evidence="authorList|year" author="Miers, J." box="[214,1890,3011,3046]" journalOrPublisher="Annals and Magazine of Natural History" pageId="0" pageNumber="167" pagination="386 - 396" part="ser. 3" refId="ref741" title="Observations on the Bignoniaceae" type="journal article" year="1861">
+<author box="[214,342,3011,3046]" case="TC" fns="I" in="J." ins="D" ln="Miers" lnc="TC" npo="LnFn" pageId="0" pageNumber="167">Miers, J.</author>
+(
+<year box="[370,435,3011,3046]" pageId="0" pageNumber="167">1861</year>
+) 
+<title box="[463,974,3011,3046]" pageId="0" pageNumber="167">Observations on the Bignoniaceae</title>
+. 
+<journalOrPublisher box="[992,1602,3011,3046]" pageId="0" pageNumber="167">
+<emphasis bold="true" box="[992,1602,3011,3046]" italics="true" pageId="0" pageNumber="167">Annals and Magazine of Natural History</emphasis>
+</journalOrPublisher>
+, 
+<emphasis bold="true" box="[1629,1701,3011,3046]" italics="true" pageId="0" pageNumber="167">
+<part box="[1629,1701,3011,3046]" pageId="0" pageNumber="167">ser. 3</part>
+</emphasis>
+<part box="[1714,1730,3011,3046]" pageId="0" pageNumber="167" type="volume">7</part>
+: 
+<pagination box="[1754,1882,3011,3046]" pageId="0" pageNumber="167" type="pagination">386 -396</pagination>
+.
+</bibRef>
+</paragraph>
+<paragraph blockId="0.[214,2267,2668,3214]" box="[214,1370,3067,3102]" pageId="0" pageNumber="167">
+<bibRef _evidence="authorList|year" author="Roxburgh, W." bookContentInfo="104 pp." box="[214,1370,3067,3102]" journalOrPublisher="Mission Press, Serampore" pageId="0" pageNumber="167" refId="ref769" title="Hortus bengalensis" type="book" year="1814">
+<author box="[214,420,3067,3102]" case="TC" fns="I" in="W." ins="D" ln="Roxburgh" lnc="TC" npo="LnFn" pageId="0" pageNumber="167">Roxburgh, W.</author>
+(
+<year box="[448,516,3067,3102]" pageId="0" pageNumber="167">1814</year>
+) 
+<emphasis bold="true" box="[538,841,3067,3102]" italics="true" pageId="0" pageNumber="167">
+<title box="[538,831,3067,3102]" jopScore="0.5" pageId="0" pageNumber="167">Hortus bengalensis</title>
+.
+</emphasis>
+<journalOrPublisher box="[849,1244,3067,3102]" jopScore="0.7529506" pageId="0" pageNumber="167">Mission Press, Serampore</journalOrPublisher>
+, 
+<bookContentInfo box="[1265,1370,3067,3102]" pageId="0" pageNumber="167">104 pp.</bookContentInfo>
+</bibRef>
+</paragraph>
+<paragraph blockId="0.[214,2267,2668,3214]" box="[214,1455,3123,3158]" pageId="0" pageNumber="167">
+<bibRef _evidence="authorList|year" author="Roxburgh, W." bookContentInfo="875 pp." box="[214,1455,3123,3158]" journalOrPublisher="W. Thacker &amp; Co., Calcutta" pageId="0" pageNumber="167" part="Volume 3" refId="ref787" title="Flora indica" type="book" year="1832">
+<author box="[214,420,3123,3158]" case="TC" fns="I" in="W." ins="D" ln="Roxburgh" lnc="TC" npo="LnFn" pageId="0" pageNumber="167">Roxburgh, W.</author>
+(
+<year box="[448,515,3123,3158]" pageId="0" pageNumber="167">1832</year>
+) 
+<emphasis bold="true" box="[538,738,3123,3158]" italics="true" pageId="0" pageNumber="167">
+<title box="[538,728,3123,3158]" pageId="0" pageNumber="167">Flora indica</title>
+.
+</emphasis>
+<part box="[748,888,3123,3158]" pageId="0" pageNumber="167">Volume 3</part>
+. 
+<journalOrPublisher box="[909,1331,3123,3158]" pageId="0" pageNumber="167">W. Thacker &amp; Co., Calcutta</journalOrPublisher>
+, 
+<bookContentInfo box="[1348,1455,3123,3158]" pageId="0" pageNumber="167">875 pp.</bookContentInfo>
+</bibRef>
+</paragraph>
+<paragraph blockId="0.[214,2267,2668,3214]" box="[215,2102,3179,3214]" pageId="0" pageNumber="167">
+<bibRef _evidence="authorList|year" author="Stafleu, F. A. &amp; Cowan, R. S." bookContentInfo="1214 pp." box="[215,2102,3179,3214]" journalOrPublisher="Bohn, Holtema and Scheltema, Utrecht" pageId="0" pageNumber="167" part="Volume iv: P-Sak" refId="ref812" title="Taxonomic literature." type="book" year="1983">
+<author box="[215,401,3179,3214]" case="TC" fns="I" in="F .A ." ins="D" ln="Stafleu" lnc="TC" npo="LnFn" pageId="0" pageNumber="167">Stafleu, F.A.</author>
+&amp; 
+<author box="[450,637,3179,3214]" case="TC" fns="I" in="R .S." ins="D" ln="Cowan" lnc="TC" npo="LnFn" pageId="0" pageNumber="167">Cowan, R.S.</author>
+(
+<year box="[666,733,3179,3214]" pageId="0" pageNumber="167">1983</year>
+) 
+<emphasis bold="true" box="[760,1354,3179,3214]" italics="true" pageId="0" pageNumber="167">
+<title box="[760,1076,3179,3214]" pageId="0" pageNumber="167">Taxonomic literature.</title>
+<part box="[1093,1198,3179,3214]" pageId="0" pageNumber="167">Volume</part>
+iv: P-Sak.
+</emphasis>
+<journalOrPublisher box="[1364,1957,3179,3214]" jopScore="3.3799746" pageId="0" pageNumber="167">Bohn, Holtema and Scheltema, Utrecht</journalOrPublisher>
+, 
+<bookContentInfo box="[1978,2102,3179,3214]" pageId="0" pageNumber="167">1214 pp.</bookContentInfo>
+</bibRef>
+</paragraph>
+<footnote box="[211,1367,3314,3353]" pageId="0" pageNumber="167">
+<paragraph blockId="0.[211,1367,3314,3353]" box="[211,1367,3314,3353]" pageId="0" pageNumber="167">
+<emphasis box="[211,1367,3314,3353]" italics="true" pageId="0" pageNumber="167">Accepted by Lucia Lohmann: 12 Aug. 2015; published: 14 Aug. 2015</emphasis>
+</paragraph>
+</footnote>
+<paragraph blockId="1.[213,2266,247,507]" box="[215,2108,247,282]" pageId="1" pageNumber="168">
+<bibRef _evidence="authorList|year" author="Stafleu, F. A. &amp; Cowan, R. S." bookContentInfo="1066 pp." box="[215,2108,247,282]" journalOrPublisher="Bohn, Holtema and Scheltema, Utrecht" pageId="1" pageNumber="168" part="Volume V: Sal-Ste" refId="ref863" title="Taxonomic literature." type="book" year="1985">
+<author box="[215,400,247,282]" case="TC" fns="I" in="F.A." ins="D" ln="Stafleu" lnc="TC" npo="LnFn" pageId="1" pageNumber="168">Stafleu, F.A.</author>
+&amp; 
+<author box="[450,641,247,282]" case="TC" fns="I" in="R.S." ins="D" ln="Cowan" lnc="TC" npo="LnFn" pageId="1" pageNumber="168">Cowan, R.S.</author>
+(
+<year box="[666,733,247,282]" pageId="1" pageNumber="168">1985</year>
+) 
+<emphasis box="[760,1351,247,282]" italics="true" pageId="1" pageNumber="168">
+<title box="[760,1081,247,282]" pageId="1" pageNumber="168">Taxonomic literature.</title>
+<part box="[1093,1351,247,282]" pageId="1" pageNumber="168">Volume V: Sal-Ste</part>
+</emphasis>
+. 
+<journalOrPublisher box="[1372,1966,247,282]" jopScore="3.3799746" pageId="1" pageNumber="168">Bohn, Holtema and Scheltema, Utrecht</journalOrPublisher>
+, 
+<bookContentInfo box="[1985,2108,247,282]" pageId="1" pageNumber="168">1066 pp.</bookContentInfo>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[213,2266,247,507]" pageId="1" pageNumber="168">
+<bibRef _evidence="authorList|year" author="Udulutsch, R. &amp; Assis, M. A. &amp; Dias, P." journalOrPublisher="Turkish Journal ofBotany" pageId="1" pageNumber="168" pagination="630 - 643" part="37" publicationUrl="http://dx.doi.org/10.3906/bot-1207-55" refId="ref898" title="Taxonomic update of Adenocalymma (Bignoniaceae): emendations, new synonyms, typifications, and status change" type="journal article" year="2013">
+<author box="[213,431,303,338]" case="TC" fns="I" in="R." ins="D" ln="Udulutsch" lnc="TC" npo="LnFn" pageId="1" pageNumber="168">Udulutsch, R.</author>
+, 
+<author box="[452,640,303,338]" case="TC" fns="I" in="M.A." ins="D" ln="Assis" lnc="TC" npo="LnFn" pageId="1" pageNumber="168">Assis, M.A.</author>
+&amp; 
+<author box="[702,824,303,338]" case="TC" fns="I" in="P." ins="D" ln="Dias" lnc="TC" npo="LnFn" pageId="1" pageNumber="168">Dias, P.</author>
+(
+<year box="[852,931,303,338]" pageId="1" pageNumber="168">2013</year>
+) 
+<title jopScore="0.2681318" pageId="1" pageNumber="168">
+Taxonomic update of 
+<emphasis box="[1306,1537,303,338]" italics="true" pageId="1" pageNumber="168">Adenocalymma</emphasis>
+(Bignoniaceae): emendations, new synonyms, typifications, and status change
+</title>
+. 
+<journalOrPublisher box="[787,1178,360,395]" jopScore="0.78206664" pageId="1" pageNumber="168">
+<emphasis box="[787,1178,360,395]" italics="true" pageId="1" pageNumber="168">Turkish Journal ofBotany</emphasis>
+</journalOrPublisher>
+<part box="[1189,1228,360,395]" pageId="1" pageNumber="168" type="volume">37</part>
+: 
+<pagination box="[1246,1373,360,395]" pageId="1" pageNumber="168" type="pagination">630-643</pagination>
+. 
+<DOI box="[296,864,414,452]" pageId="1" pageNumber="168">http://dx.doi.org/10.3906/bot- 1207-55</DOI>
+</bibRef>
+</paragraph>
+<paragraph blockId="1.[213,2266,247,507]" box="[214,1553,472,507]" pageId="1" pageNumber="168">
+<bibRef _evidence="authorList|year" author="van Steenis, C. G. G. J." box="[214,1553,472,507]" journalOrPublisher="Blumea" pageId="1" pageNumber="168" pagination="145 - 155" part="15" refId="ref960" title="Miscellaneous botanical notes. XVIII." type="journal article" year="1967">
+<author box="[214,532,472,507]" case="TC" fns="I" in="C .G.G.J." ins="D" ln="Steenis" lnc="TC" npo="LnFn" pageId="1" pageNumber="168">van Steenis, C.G.G.J.</author>
+(
+<year box="[561,631,472,507]" pageId="1" pageNumber="168">1967</year>
+) 
+<title box="[653,1223,472,507]" pageId="1" pageNumber="168">Miscellaneous botanical notes. XVIII.</title>
+<journalOrPublisher box="[1232,1348,472,507]" jopScore="3.0" pageId="1" pageNumber="168">
+<emphasis box="[1232,1348,472,507]" italics="true" pageId="1" pageNumber="168">Blumea</emphasis>
+</journalOrPublisher>
+<part box="[1363,1393,472,507]" pageId="1" pageNumber="168" type="volume">15</part>
+: 
+<pagination box="[1421,1544,472,507]" pageId="1" pageNumber="168" type="pagination">145-155</pagination>
+.
+</bibRef>
+</paragraph>
+</subSection>
+<footnote box="[216,1054,3314,3352]" pageId="1" pageNumber="168">
+<paragraph blockId="1.[216,1054,3314,3352]" box="[216,1054,3314,3352]" pageId="1" pageNumber="168">
+<emphasis bold="true" box="[216,323,3314,3352]" pageId="1" pageNumber="168">
+<pageNumber ambiguity="8" box="[216,273,3314,3352]" fuzzyness="0" pageId="1" pageNumber="168" score="1.0" value="168">168</pageNumber>
+•
+</emphasis>
+<emphasis box="[350,518,3314,3352]" italics="true" pageId="1" pageNumber="168">Phytotaxa</emphasis>
+222 (2) © 2015 Magnolia Press
+</paragraph>
+</footnote>
+</document>
